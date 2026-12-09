@@ -1,5 +1,6 @@
 import { describe, expect, it, vi } from 'vitest';
 import {
+  authRequestTimeoutMs,
   changePassword,
   loginAccount,
   logoutAccount,
@@ -274,6 +275,23 @@ describe('phone accounts', () => {
     expect(generateMemberId(() => 0)).toBe('m_aaaaaaaaaa');
     expect(generateMemberId(() => 0.999)).toBe('m_9999999999');
     expect(generateMemberId()).toMatch(/^m_[a-z0-9]{10}$/);
+  });
+
+  it('gives auth requests a 30s budget for cross-region round-trips', async () => {
+    expect(authRequestTimeoutMs).toBe(30_000);
+    const timeoutSpy = vi.spyOn(AbortSignal, 'timeout');
+    try {
+      const slowFetch = vi.fn(async () => {
+        await new Promise((resolve) => setTimeout(resolve, 50));
+        return jsonResponse(201, { token: 'tok-slow', expiresAt: '2027-01-08T00:00:00Z' });
+      }) as unknown as typeof fetch;
+      await expect(
+        registerAccount('13911112222', 'correct horse battery', '', slowFetch),
+      ).resolves.toMatchObject({ ok: true, token: 'tok-slow' });
+      expect(timeoutSpy).toHaveBeenCalledWith(30_000);
+    } finally {
+      timeoutSpy.mockRestore();
+    }
   });
 
   it('logs in and registers through the relay without exposing identity fields', async () => {

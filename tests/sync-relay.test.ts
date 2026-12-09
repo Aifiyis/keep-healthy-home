@@ -232,6 +232,35 @@ describe('registration', () => {
     expect(mock.tables.workout_state[0].state).not.toHaveProperty('apiKey');
   });
 
+  it('runs the three registration read checks concurrently', async () => {
+    const mock = mockSupabase();
+    let inFlight = 0;
+    let maxInFlight = 0;
+    const baseFetch = mock.fetchImpl as unknown as (
+      url: string,
+      init?: RequestInit,
+    ) => Promise<Response>;
+    const delayedFetch = vi.fn(async (url: string, init?: RequestInit) => {
+      if ((init?.method ?? 'GET') === 'GET') {
+        inFlight += 1;
+        maxInFlight = Math.max(maxInFlight, inFlight);
+        await new Promise((resolve) => setTimeout(resolve, 30));
+        inFlight -= 1;
+      }
+      return baseFetch(url, init);
+    }) as unknown as typeof fetch;
+    const auth = createAuthHandler({
+      env: () => env,
+      fetchImpl: delayedFetch,
+      random: () => 0,
+      newSessionToken: () => 'session-token-parallel',
+      now: () => Date.parse('2026-12-09T12:00:00Z'),
+    });
+    const result = await registerAdmin(auth);
+    expect(result.status).toBe(201);
+    expect(maxInFlight).toBe(3);
+  });
+
   it('normalizes +86 phone numbers before allowlist lookup', async () => {
     const mock = mockSupabase();
     const { auth } = makeHandlers(mock);

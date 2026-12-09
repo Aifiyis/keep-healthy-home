@@ -46,6 +46,12 @@ export type SyncEngineOptions = {
 };
 
 const requestTimeoutMs = 8_000;
+/**
+ * Auth requests get a longer budget: register/login chain several
+ * cross-region database round-trips plus scrypt hashing server-side,
+ * which can exceed the sync budget on slow links.
+ */
+export const authRequestTimeoutMs = 30_000;
 
 export class SyncEngine {
   private readonly options: SyncEngineOptions;
@@ -292,7 +298,7 @@ async function authRequest(
         ...(token ? { authorization: `Bearer ${token}` } : {}),
       },
       body: JSON.stringify(body),
-      signal: AbortSignal.timeout(requestTimeoutMs),
+      signal: AbortSignal.timeout(authRequestTimeoutMs),
     });
     const data = (await response.json().catch(() => ({}))) as Record<string, unknown>;
     return { status: response.status, data };

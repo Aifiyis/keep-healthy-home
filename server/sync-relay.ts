@@ -39,7 +39,10 @@ import {
 
 const maxBytes = 1024 * 1024;
 const authMaxBytes = 16 * 1024;
-const upstreamTimeoutMs = 15_000;
+// Single PostgREST call budget. Cross-region round-trips are ~0.2s and a
+// healthy query answers well under 1s; 10s bounds a hung upstream while
+// leaving the client's 30s auth budget room for the remaining writes.
+const upstreamTimeoutMs = 10_000;
 const sessionRememberMs = 30 * 24 * 60 * 60_000;
 const sessionDefaultMs = 24 * 60 * 60_000;
 const lockThreshold = 5;
@@ -498,32 +501,36 @@ export function createAuthHandler(options: RelayOptions = {}) {
         if (!isValidPassword(body.password))
           return reply(400, { error: 'invalid_password', message: '密码至少 8 位。' });
 
-        const existing = await upstreamRows<{ member_id: string }>(
-          doFetch,
-          `${base}/rest/v1/workout_accounts?phone=eq.${encodeURIComponent(phone)}&select=member_id`,
-          headers,
-        );
+        // The three read-only checks are independent; run them concurrently
+        // so registration costs one cross-region round-trip instead of
+        // three. Error precedence below is unchanged.
+        const [existing, accounts, allowlist] = await Promise.all([
+          upstreamRows<{ member_id: string }>(
+            doFetch,
+            `${base}/rest/v1/workout_accounts?phone=eq.${encodeURIComponent(phone)}&select=member_id`,
+            headers,
+          ),
+          upstreamRows<{ member_id: string }>(
+            doFetch,
+            `${base}/rest/v1/workout_accounts?select=member_id`,
+            headers,
+          ),
+          upstreamRows<AllowlistRow>(
+            doFetch,
+            `${base}/rest/v1/workout_registration_allowlist?phone=eq.${encodeURIComponent(phone)}&select=phone,member_id,internal_label`,
+            headers,
+          ),
+        ]);
         if (existing.length > 0)
           return reply(409, {
             error: 'registration_conflict',
             message: '无法完成注册，请确认手机号，或直接登录。',
           });
-        const accounts = await upstreamRows<{ member_id: string }>(
-          doFetch,
-          `${base}/rest/v1/workout_accounts?select=member_id`,
-          headers,
-        );
         if (accounts.length >= MAX_ACCOUNTS)
           return reply(409, {
             error: 'member_limit',
             message: `账号数量已达上限（${MAX_ACCOUNTS}），请联系管理员。`,
           });
-
-        const allowlist = await upstreamRows<AllowlistRow>(
-          doFetch,
-          `${base}/rest/v1/workout_registration_allowlist?phone=eq.${encodeURIComponent(phone)}&select=phone,member_id,internal_label`,
-          headers,
-        );
         let memberId: string;
         let internalLabel = '';
         if (allowlist[0]) {
