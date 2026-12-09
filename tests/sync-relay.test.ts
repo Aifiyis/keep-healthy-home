@@ -561,4 +561,56 @@ describe('sync relay', () => {
     expect(JSON.stringify(result.json)).not.toContain('service-role-test-key');
     expect(JSON.stringify(result.json)).not.toContain('correct horse');
   });
+
+  it('logs upstream status and PostgREST code without secrets or personal data', async () => {
+    const errorSpy = vi.spyOn(console, 'error').mockImplementation(() => undefined);
+    try {
+      // Read-path failure (upstreamRows): message tries to smuggle the
+      // service key and a phone number; both must be redacted in the log.
+      const failing = createAuthHandler({
+        env: () => env,
+        fetchImpl: vi.fn(async () =>
+          upstreamJson(401, {
+            code: '42501',
+            message: `permission denied for ${ADMIN_PHONE} with service-role-test-key`,
+            details: `Key (phone)=(${ADMIN_PHONE}) already exists.`,
+          }),
+        ) as unknown as typeof fetch,
+      });
+      const login = await call(failing, {
+        method: 'POST',
+        url: '/login',
+        body: { phone: ADMIN_PHONE, password: 'correct horse battery' },
+      });
+      expect(login.status).toBe(502);
+
+      // Registration write-path failure (account insert).
+      const mock = mockSupabase();
+      const inner = mock.fetchImpl as unknown as (
+        url: string,
+        init?: RequestInit,
+      ) => Promise<Response>;
+      const writeFailing = createAuthHandler({
+        env: () => env,
+        fetchImpl: vi.fn(async (url: string, init?: RequestInit) => {
+          if (url.endsWith('/workout_accounts') && init?.method === 'POST')
+            return upstreamJson(403, { code: '42501', message: 'permission denied' });
+          return inner(url, init);
+        }) as unknown as typeof fetch,
+      });
+      const register = await registerAdmin(writeFailing);
+      expect(register.status).toBe(502);
+
+      const logged = errorSpy.mock.calls.map((args) => args.join(' ')).join('\n');
+      expect(logged).toContain('status=401');
+      expect(logged).toContain('code=42501');
+      expect(logged).toContain('POST workout_accounts');
+      expect(logged).toContain('status=403');
+      expect(logged).not.toContain('service-role-test-key');
+      expect(logged).not.toContain(ADMIN_PHONE);
+      expect(logged).not.toContain('correct horse');
+    } finally {
+      errorSpy.mockRestore();
+    }
+  });
 });

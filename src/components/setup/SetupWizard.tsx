@@ -918,6 +918,19 @@ export default function SetupWizard({
                     {t('Get a key from')} {t(PROVIDERS[provider].label)}
                   </a>
                 )}
+                <p className="small muted">
+                  {t(
+                    'Your key is kept only in this browser on this device. It is never saved on our server or synced with your training data to other devices, so you will need to enter it again on a new device.',
+                  )}{' '}
+                  {t(
+                    provider === 'anthropic'
+                      ? 'When generating a plan, your browser sends the key directly to Anthropic.'
+                      : provider === 'relay'
+                        ? 'When generating a plan, our server forwards the key with the request to the relay address you entered; it is not stored or logged.'
+                        : 'When generating a plan, our server forwards the key with the request to the selected provider; it is not stored or logged.',
+                  )}{' '}
+                  {t("Do not save your key on someone else's device.")}
+                </p>
                 <label className="setup-check">
                   <input
                     type="checkbox"

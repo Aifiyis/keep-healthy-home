@@ -199,18 +199,97 @@ const dummyPasswordHash =
   'scrypt$16384$8$1$AAAAAAAAAAAAAAAAAAAAAA==$' +
   'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==';
 
+/**
+ * Upstream failure observability: log only the HTTP status and the
+ * PostgREST error code/message (truncated, digit runs and credential
+ * header values redacted) so server logs can diagnose storage failures.
+ * Never log the request URL query (contains phone/token-hash filters),
+ * request bodies, passwords, tokens or keys. The PostgREST `details`
+ * field is deliberately omitted: it can embed row values such as the
+ * phone number on a unique-constraint conflict.
+ */
+function redactForLog(text: string, secrets: string[]): string {
+  let out = text;
+  for (const secret of secrets) {
+    if (secret) out = out.split(secret).join('[redacted]');
+  }
+  return out
+    .replace(/\d{7,}/g, '[digits]')
+    .replace(/[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+/g, '[email]')
+    .slice(0, 200);
+}
+
+function operationLabel(method: string, url: string): string {
+  let table = 'unknown';
+  try {
+    table = new URL(url).pathname.split('/').filter(Boolean).pop() ?? 'unknown';
+  } catch {
+    // Keep 'unknown'; never log the raw URL.
+  }
+  return `${method} ${table}`;
+}
+
+async function logUpstreamFailure(
+  method: string,
+  url: string,
+  headers: Record<string, string>,
+  response: Response,
+): Promise<void> {
+  const secrets = [headers.apikey ?? '', (headers.authorization ?? '').replace(/^Bearer\s+/i, '')];
+  let code = '';
+  let message = '';
+  try {
+    const body = (await response.clone().json()) as { code?: unknown; message?: unknown };
+    if (typeof body.code === 'string') code = body.code.replace(/[^A-Za-z0-9_]/g, '').slice(0, 64);
+    if (typeof body.message === 'string') message = redactForLog(body.message, secrets);
+  } catch {
+    // Non-JSON upstream body: status alone is still useful.
+  }
+  console.error(
+    `[sync-relay] upstream ${operationLabel(method, url)} failed status=${response.status}` +
+      (code ? ` code=${code}` : '') +
+      (message ? ` message=${JSON.stringify(message)}` : ''),
+  );
+}
+
+async function fetchUpstream(
+  doFetch: typeof fetch,
+  url: string,
+  headers: Record<string, string>,
+  init: RequestInit = {},
+): Promise<Response> {
+  try {
+    return await doFetch(url, {
+      ...init,
+      headers: { ...headers, ...(init.headers as Record<string, string> | undefined) },
+      signal: AbortSignal.timeout(upstreamTimeoutMs),
+    });
+  } catch (error) {
+    const secrets = [
+      headers.apikey ?? '',
+      (headers.authorization ?? '').replace(/^Bearer\s+/i, ''),
+    ];
+    const name = error instanceof Error ? error.name : 'Error';
+    const message = error instanceof Error ? redactForLog(error.message, secrets) : '';
+    console.error(
+      `[sync-relay] upstream ${operationLabel(init.method ?? 'GET', url)} network error name=${name}` +
+        (message ? ` message=${JSON.stringify(message)}` : ''),
+    );
+    throw new Error('upstream', { cause: error });
+  }
+}
+
 async function upstreamRows<T>(
   doFetch: typeof fetch,
   url: string,
   headers: Record<string, string>,
   init: RequestInit = {},
 ): Promise<T[]> {
-  const upstream = await doFetch(url, {
-    ...init,
-    headers: { ...headers, ...(init.headers as Record<string, string> | undefined) },
-    signal: AbortSignal.timeout(upstreamTimeoutMs),
-  });
-  if (!upstream.ok) throw new Error('upstream');
+  const upstream = await fetchUpstream(doFetch, url, headers, init);
+  if (!upstream.ok) {
+    await logUpstreamFailure(init.method ?? 'GET', url, headers, upstream);
+    throw new Error('upstream');
+  }
   return (await upstream.json()) as T[];
 }
 
@@ -474,30 +553,54 @@ export function createAuthHandler(options: RelayOptions = {}) {
         }
 
         // Ensure the internal member row exists (pre-bound rows may already).
-        const memberInsert = await doFetch(`${base}/rest/v1/workout_members`, {
-          method: 'POST',
-          headers: { ...headers, prefer: 'return=representation' },
-          body: JSON.stringify({ member_id: memberId, display_name: internalLabel }),
-          signal: AbortSignal.timeout(upstreamTimeoutMs),
-        });
-        if (!memberInsert.ok && memberInsert.status !== 409) throw new Error('upstream');
+        const memberInsert = await fetchUpstream(
+          doFetch,
+          `${base}/rest/v1/workout_members`,
+          headers,
+          {
+            method: 'POST',
+            headers: { prefer: 'return=representation' },
+            body: JSON.stringify({ member_id: memberId, display_name: internalLabel }),
+          },
+        );
+        if (!memberInsert.ok && memberInsert.status !== 409) {
+          await logUpstreamFailure(
+            'POST',
+            `${base}/rest/v1/workout_members`,
+            headers,
+            memberInsert,
+          );
+          throw new Error('upstream');
+        }
 
-        const accountInsert = await doFetch(`${base}/rest/v1/workout_accounts`, {
-          method: 'POST',
-          headers: { ...headers, prefer: 'return=representation' },
-          body: JSON.stringify({
-            member_id: memberId,
-            phone,
-            password_hash: await hashPassword(body.password),
-          }),
-          signal: AbortSignal.timeout(upstreamTimeoutMs),
-        });
+        const accountInsert = await fetchUpstream(
+          doFetch,
+          `${base}/rest/v1/workout_accounts`,
+          headers,
+          {
+            method: 'POST',
+            headers: { prefer: 'return=representation' },
+            body: JSON.stringify({
+              member_id: memberId,
+              phone,
+              password_hash: await hashPassword(body.password),
+            }),
+          },
+        );
         if (accountInsert.status === 409)
           return reply(409, {
             error: 'registration_conflict',
             message: '无法完成注册，请确认手机号，或直接登录。',
           });
-        if (!accountInsert.ok) throw new Error('upstream');
+        if (!accountInsert.ok) {
+          await logUpstreamFailure(
+            'POST',
+            `${base}/rest/v1/workout_accounts`,
+            headers,
+            accountInsert,
+          );
+          throw new Error('upstream');
+        }
 
         if (allowlist[0]) {
           await upstreamRows(
@@ -652,19 +755,21 @@ export function createSyncHandler(options: RelayOptions = {}) {
         // First write: insert revision 1. A primary-key conflict means
         // another device seeded first; report it as a CAS conflict with
         // the winning row so the client can merge.
-        const upstream = await doFetch(table, {
+        const upstream = await fetchUpstream(doFetch, table, headers, {
           method: 'POST',
-          headers: { ...headers, prefer: 'return=representation' },
+          headers: { prefer: 'return=representation' },
           body: JSON.stringify({
             member_id: memberId,
             state,
             revision: 1,
             updated_at: updatedAt,
           }),
-          signal: AbortSignal.timeout(upstreamTimeoutMs),
         });
         if (upstream.status === 409) return reply(409, present(await fetchLatest()));
-        if (!upstream.ok) throw new Error('upstream');
+        if (!upstream.ok) {
+          await logUpstreamFailure('POST', table, headers, upstream);
+          throw new Error('upstream');
+        }
         const rows = (await upstream.json()) as StateRow[];
         return reply(200, present(rows[0] ?? { state, revision: 1, updated_at: updatedAt }));
       }

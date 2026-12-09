@@ -290,6 +290,15 @@ const zhCN: Record<string, string> = {
   'API key': 'API 密钥',
   'Get a key from': '获取 API 密钥：',
   'Remember on this device': '在此设备记住密钥',
+  'Your key is kept only in this browser on this device. It is never saved on our server or synced with your training data to other devices, so you will need to enter it again on a new device.':
+    '密钥只保存在这台设备的浏览器中，不会上传到我们的服务器保存，也不会随训练数据同步到其他设备；换设备需重新填写。',
+  'When generating a plan, your browser sends the key directly to Anthropic.':
+    '生成计划时，浏览器会把密钥直连发送给 Anthropic。',
+  'When generating a plan, our server forwards the key with the request to the relay address you entered; it is not stored or logged.':
+    '生成计划时，密钥会随请求经我们的服务器转发到你填写的中转地址，服务器不保存、不记录。',
+  'When generating a plan, our server forwards the key with the request to the selected provider; it is not stored or logged.':
+    '生成计划时，密钥会随请求经我们的服务器转发给所选模型服务商，服务器不保存、不记录。',
+  "Do not save your key on someone else's device.": '请勿在他人设备上保存密钥。',
   'What gets sent': '发送哪些信息？',
   'Your setup details go to': '设置信息将发送至',
   'using your key.': '，请求使用你的密钥。',
