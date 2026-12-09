@@ -5,7 +5,7 @@ export default function LocaleProvider({ children }: { children: ReactNode }) {
   const [locale, setLocale] = useState(loadLocale);
   useEffect(() => {
     document.documentElement.lang = locale;
-    document.title = translate(locale, 'Hermes Workout · A little stronger, every week');
+    document.title = translate(locale, 'Keep Healthy · A little stronger, every week');
     try {
       localStorage.setItem(LOCALE_KEY, locale);
     } catch {

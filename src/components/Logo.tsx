@@ -1,7 +1,7 @@
 import { useId } from 'react';
 
 /**
- * Hermes mark: a side-on dumbbell whose plates and handle also read as an "H".
+ * Keep Healthy mark: a side-on dumbbell whose plates and handle also read as an "H".
  * Colours follow the brand tokens so it works on light and dark surfaces.
  */
 export function LogoMark({ size = 40, className }: { size?: number; className?: string }) {

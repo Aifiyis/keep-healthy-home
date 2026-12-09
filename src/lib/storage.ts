@@ -46,7 +46,7 @@ export function parseState(value: unknown): State {
   if (!result.success) {
     const issue = result.error.issues[0];
     throw new Error(
-      `This file is not a valid Hermes Workout backup (${issue.path.join('.') || 'root'}: ${issue.message}).`,
+      `This file is not a valid Keep Healthy backup (${issue.path.join('.') || 'root'}: ${issue.message}).`,
     );
   }
   return result.data;

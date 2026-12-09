@@ -702,10 +702,10 @@ function WorkoutApp() {
   return (
     <div className="app-shell">
       <aside className="sidebar">
-        <a className="brand" href={import.meta.env.BASE_URL} aria-label={t('Hermes Workout home')}>
+        <a className="brand" href={import.meta.env.BASE_URL} aria-label={t('Keep Healthy home')}>
           <LogoMark className="brand-symbol" size={40} />
           <span>
-            HERMES<span className="brand-sub">{t('HOME STRENGTH, EVERY WEEK')}</span>
+            KEEP HEALTHY<span className="brand-sub">{t('HOME STRENGTH, EVERY WEEK')}</span>
           </span>
         </a>
         <div className="sidebar-label">{t('YOUR TRAINING SPACE')}</div>
@@ -744,7 +744,7 @@ function WorkoutApp() {
         <header className="topbar">
           <div className="mobile-brand">
             <LogoMark className="brand-symbol" size={40} />
-            <b>HERMES</b>
+            <b>KEEP HEALTHY</b>
           </div>
           <div className="breadcrumb">
             {t('Your training')} <ChevronRight size={13} />{' '}
@@ -858,7 +858,7 @@ function WorkoutApp() {
             />
           )}
           <footer className="page-footer">
-            <span>{t('HERMES WORKOUT · OPEN SOURCE · YOUR DATA STAYS ON THIS DEVICE')}</span>
+            <span>{t('KEEP HEALTHY · OPEN SOURCE · YOUR DATA STAYS ON THIS DEVICE')}</span>
             <span>{t('One session at a time.')}</span>
           </footer>
         </main>

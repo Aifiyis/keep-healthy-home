@@ -1,6 +1,6 @@
 {
-  "name": "Hermes Workout",
-  "short_name": "Hermes",
+  "name": "Keep Healthy",
+  "short_name": "Keep Healthy",
   "description": "A local-first home strength tracker with an interactive 3D movement guide.",
   "start_url": "./",
   "display": "standalone",

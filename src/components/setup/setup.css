@@ -25,6 +25,18 @@
   gap: 12px;
   min-height: 44px;
 }
+.setup-top-inner .setup-brand {
+  min-width: 0;
+}
+.setup-top-inner .language-select {
+  flex: none;
+  margin-left: auto;
+  align-self: center;
+}
+.setup-top-inner .setup-cancel {
+  flex: none;
+  align-self: center;
+}
 .setup-cancel {
   min-height: 36px;
   padding: 6px 14px;

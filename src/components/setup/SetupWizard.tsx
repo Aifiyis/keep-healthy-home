@@ -433,7 +433,7 @@ export default function SetupWizard({
           <span className="setup-brand">
             <LogoMark size={28} />
             <span className="eyebrow">
-              {t('HERMES · STEP')} {step + 1} {t('OF')} {STEPS.length}
+              {t('KEEP HEALTHY · STEP')} {step + 1} {t('OF')} {STEPS.length}
             </span>
           </span>
           <LanguageSelect />
@@ -787,7 +787,7 @@ export default function SetupWizard({
                     />
                     <span className="small muted">
                       {t(
-                        'Enter the local API base URL or the full Chat Completions URL. Hermes saves the address in this browser.',
+                        'Enter the local API base URL or the full Chat Completions URL. Keep Healthy saves the address in this browser.',
                       )}
                     </span>
                   </label>
@@ -953,7 +953,7 @@ export default function SetupWizard({
                     {t(
                       provider === 'anthropic'
                         ? 'The browser makes the request directly.'
-                        : 'Hermes forwards the request through its API relay.',
+                        : 'Keep Healthy forwards the request through its API relay.',
                     )}{' '}
                     {t('Remembered keys are stored in this browser, outside training backups.')}
                   </p>
@@ -976,7 +976,7 @@ export default function SetupWizard({
                 )}
               </article>
               <article className="card setup-plan-card">
-                <h3>{t('Use the built-in planner')}</h3>
+                <h3>{t('Use the built-in planner (no AI setup needed)')}</h3>
                 <p className="small muted">
                   {t(
                     'Works offline and uses no account. Picks proven beginner exercises for your equipment and limitations. Photos are not used.',
@@ -988,7 +988,7 @@ export default function SetupWizard({
                   onClick={useBuiltin}
                   disabled={generating}
                 >
-                  {t('Use the built-in planner')}
+                  {t('Use the built-in planner (no AI setup needed)')}
                 </button>
               </article>
             </div>

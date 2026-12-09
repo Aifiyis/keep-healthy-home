@@ -71,6 +71,6 @@ describe('storage', () => {
 
   it('rejects invalid backups with a readable message', () => {
     expect(() => parseState({ ...sample, startDate: 'tomorrow' })).toThrow(/startDate/);
-    expect(() => parseState(null)).toThrow(/not a valid Hermes Workout backup/);
+    expect(() => parseState(null)).toThrow(/not a valid Keep Healthy backup/);
   });
 });

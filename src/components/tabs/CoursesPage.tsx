@@ -55,9 +55,9 @@ export default function CoursesPage() {
     <main className="courses-page">
       <header className="courses-header">
         <span className="setup-brand">
-          <LogoMark size={30} /> Hermes Workout
+          <LogoMark size={30} /> KEEP HEALTHY
         </span>
-        <a href="#">{t('Back to Hermes')}</a>
+        <a href="#">{t('Back to Keep Healthy')}</a>
       </header>
       <div className="page-heading">
         <div>

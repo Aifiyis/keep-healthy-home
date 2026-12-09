@@ -1,6 +1,6 @@
 const zhCN: Record<string, string> = {
   'Getting your training ready…': '正在载入训练数据…',
-  'Hermes Workout home': 'Hermes Workout 首页',
+  'Keep Healthy home': 'KEEP HEALTHY 首页',
   'HOME STRENGTH, EVERY WEEK': '每周居家力量训练',
   'YOUR TRAINING SPACE': '你的训练空间',
   'Consistency over intensity.': '坚持比强度更重要。',
@@ -72,8 +72,8 @@ const zhCN: Record<string, string> = {
   Settings: '设置',
   'Export backup': '导出备份',
   Dismiss: '关闭',
-  'HERMES WORKOUT · OPEN SOURCE · YOUR DATA STAYS ON THIS DEVICE':
-    'HERMES WORKOUT · 开源 · 训练记录保存在此设备',
+  'KEEP HEALTHY · OPEN SOURCE · YOUR DATA STAYS ON THIS DEVICE':
+    'KEEP HEALTHY · 开源 · 训练记录保存在此设备',
   'One session at a time.': '从每一次训练开始。',
   'Add 30 seconds rest': '增加 30 秒休息时间',
   'Reset all data?': '重置所有数据？',
@@ -204,7 +204,7 @@ const zhCN: Record<string, string> = {
     '选择希望在训练轮换中覆盖的部位。留空会生成均衡的训练计划。',
   'No matching exercise for': '暂无匹配动作：',
   '. Adjust your equipment or muscle selection.': '。请调整器械或目标肌肉。',
-  'HERMES · STEP': 'HERMES · 第',
+  'KEEP HEALTHY · STEP': 'KEEP HEALTHY · 第',
   OF: '步，共',
   Cancel: '取消',
   "Let's build your plan.": '创建你的训练计划',
@@ -266,7 +266,7 @@ const zhCN: Record<string, string> = {
     '结合你的日程、目标肌肉、器械和限制生成计划。请求费用由模型服务商计入你的账户。',
   'Model provider': '模型服务商',
   'API URL': 'API 地址',
-  'Enter the local API base URL or the full Chat Completions URL. Hermes saves the address in this browser.':
+  'Enter the local API base URL or the full Chat Completions URL. Keep Healthy saves the address in this browser.':
     '填写本机 API 基础地址或完整的 Chat Completions 地址。地址保存在当前浏览器。',
   'Model ID': '模型 ID',
   Model: '模型',
@@ -285,7 +285,7 @@ const zhCN: Record<string, string> = {
     '请输入 HTTPS 的 OpenAI 兼容 API 地址，例如 https://example.com/v1。',
   'The relay could not find that API route or model. Check the relay API URL and model ID.':
     '中转找不到该 API 路径或模型，请检查中转 API 地址和模型 ID。',
-  'Hermes could not reach the relay. Check the relay API URL.':
+  'Keep Healthy could not reach the relay. Check the relay API URL.':
     '无法连接中转服务，请检查中转 API 地址。',
   'API key': 'API 密钥',
   'Get a key from': '获取 API 密钥：',
@@ -306,7 +306,7 @@ const zhCN: Record<string, string> = {
     '记住的密钥单独存放在浏览器中，训练备份不包含密钥。',
   'This can take a minute or two.': '可能需要一两分钟。',
   'Generate AI plan': '生成 AI 计划',
-  'Use the built-in planner': '使用内置规划器',
+  'Use the built-in planner (no AI setup needed)': '使用内置规划器（无需AI配置）',
   'Works offline and uses no account. Picks proven beginner exercises for your equipment and limitations. Photos are not used.':
     '根据器械和训练限制挑选适合入门的动作。可离线使用，无需账号或照片。',
   '· about': '· 约',
@@ -320,7 +320,7 @@ const zhCN: Record<string, string> = {
   Back: '背部',
   Skip: '跳过',
   Next: '下一步',
-  'Back to Hermes': '返回 Hermes',
+  'Back to Keep Healthy': '返回 KEEP HEALTHY',
   'Training courses': '训练课程',
   'Pick a four-week course. Alternate its two sessions with a rest day in between.':
     '选择一门四周课程，交替完成两节训练课，中间休息一天。',
@@ -540,11 +540,11 @@ const zhCN: Record<string, string> = {
     '服务商拒绝了密钥或模型请求。请在服务商控制台检查密钥和模型访问权限。',
   'The provider rate limit or quota was reached. Check your billing and try again.':
     '已达到服务商的调用频率或用量限制。请检查额度后重试。',
-  'The planner needs the local API relay. Run Hermes with pnpm dev or pnpm preview.':
-    '此服务商需要本地 API 转发。请使用 pnpm dev 或 pnpm preview 启动 Hermes。',
+  'The planner needs the local API relay. Run Keep Healthy with pnpm dev or pnpm preview.':
+    '此服务商需要本地 API 转发。请使用 pnpm dev 或 pnpm preview 启动 KEEP HEALTHY。',
   'The local proxy could not find that API route or model. Check the API URL and model ID.':
     '本机反代未找到接口或模型。请检查 API 地址和模型 ID。',
-  'Hermes could not reach the local proxy. Check that it is running at the configured API URL.':
+  'Keep Healthy could not reach the local proxy. Check that it is running at the configured API URL.':
     '无法连接到本机反代。请确认它正在配置的 API 地址上运行。',
   'The provider could not find that model. Check the model ID and your account access.':
     '服务商未找到该模型。请检查模型 ID 和账户权限。',
@@ -574,7 +574,7 @@ const zhCN: Record<string, string> = {
   'This provider receives any photos you added.': '你添加的照片也会发送给此服务商。',
   'This provider receives text only.': '此服务商仅接收文字。',
   'The browser makes the request directly.': '请求由浏览器直接发送。',
-  'Hermes forwards the request through its API relay.': 'Hermes 通过 API 转发请求。',
+  'Keep Healthy forwards the request through its API relay.': 'KEEP HEALTHY 通过 API 转发请求。',
   'OpenAI · Local proxy': 'OpenAI · 本机反代',
   'Alibaba Cloud · Qwen (Beijing)': '阿里云 · 通义千问（北京）',
   'Remove {photo} {index}': '移除{photo} {index}',
@@ -970,7 +970,7 @@ const zhCN: Record<string, string> = {
   'Showing {side} side ↔': '显示{side}侧 ↔',
   'Keep 2–3 good repetitions in reserve. The rest timer starts after each set.':
     '保留 2–3 次余力。完成每组后会启动休息计时器。',
-  'Hermes Workout · A little stronger, every week': 'Hermes Workout · 居家训练计划',
+  'Keep Healthy · A little stronger, every week': 'KEEP HEALTHY · 居家训练计划',
   'That photo could not be read.': '无法读取这张照片。',
   'There was a problem importing that backup.': '无法导入该备份。',
   'minutes per session': '分钟／次',

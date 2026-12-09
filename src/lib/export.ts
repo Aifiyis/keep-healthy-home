@@ -26,7 +26,7 @@ export function download(name: string, content: string, type = 'application/json
 }
 
 export function downloadBackup(state: State) {
-  download('hermes-workout-backup.json', JSON.stringify(state, null, 2));
+  download('keep-healthy-backup.json', JSON.stringify(state, null, 2));
 }
 
 export function exportCsv(sessions: Session[], plan?: Plan) {
@@ -69,7 +69,7 @@ export function exportCsv(sessions: Session[], plan?: Plan) {
     ),
   );
   download(
-    'hermes-workout-log.csv',
+    'keep-healthy-log.csv',
     rows.map((r) => r.map((c) => '"' + c.replaceAll('"', '""') + '"').join(',')).join('\n'),
     'text/csv',
   );

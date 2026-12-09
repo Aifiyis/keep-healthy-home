@@ -439,7 +439,7 @@ async function requestChat(opts: GenerateOptions, prompt: string): Promise<AiPla
     );
   if (!response.headers.get('content-type')?.includes('application/json'))
     throw new Error(
-      'The planner needs the local API relay. Run Hermes with pnpm dev or pnpm preview.',
+      'The planner needs the local API relay. Run Keep Healthy with pnpm dev or pnpm preview.',
     );
   if (response.status === 404 && (opts.provider === 'openai-local' || opts.provider === 'relay'))
     throw new Error(
@@ -450,8 +450,8 @@ async function requestChat(opts: GenerateOptions, prompt: string): Promise<AiPla
   if (response.status === 502 && (opts.provider === 'openai-local' || opts.provider === 'relay'))
     throw new Error(
       opts.provider === 'relay'
-        ? 'Hermes could not reach the relay. Check the relay API URL.'
-        : 'Hermes could not reach the local proxy. Check that it is running at the configured API URL.',
+        ? 'Keep Healthy could not reach the relay. Check the relay API URL.'
+        : 'Keep Healthy could not reach the local proxy. Check that it is running at the configured API URL.',
     );
   if (response.status === 404)
     throw new Error(
