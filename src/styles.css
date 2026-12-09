@@ -277,13 +277,35 @@ textarea {
 .breadcrumb span {
   color: #525252;
 }
-.sync-state {
+.sync-controls {
   margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.checkbox-label input {
+  width: auto;
+}
+.sync-state {
   display: flex;
   align-items: center;
   gap: 7px;
   font-size: 11px;
   color: #949494;
+  white-space: nowrap;
+}
+.sync-button .spin {
+  animation: sync-spin 1s linear infinite;
+}
+@keyframes sync-spin {
+  to {
+    transform: rotate(360deg);
+  }
 }
 .icon-button {
   width: 38px;
@@ -1565,6 +1587,9 @@ main {
     width: 32px;
     height: 32px;
     border-radius: 9px;
+  }
+  .sync-controls {
+    gap: 6px;
   }
   .sync-state {
     font-size: 8px;

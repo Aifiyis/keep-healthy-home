@@ -10,6 +10,64 @@ const zhCN: Record<string, string> = {
   'Your training': '你的训练',
   'Your log is stored only in this browser': '训练记录仅保存在当前浏览器',
   'Saved on this device': '已保存在此设备',
+  'Local mode': '本地模式',
+  'Syncing…': '同步中…',
+  'Synced {time}': '已同步 {time}',
+  'Offline · will retry': '离线待同步',
+  'Sync now': '立即同步',
+  'Not signed in': '未登录',
+  'Your log syncs across your devices': '训练记录会在你的设备间同步',
+  'Log in': '登录',
+  'Create account': '注册账号',
+  'Log in with your phone number to load your training data on this device. Nothing is shared with anyone else.':
+    '用手机号登录，在这台设备上载入你的训练数据。数据不会与任何人共享。',
+  'Register with your phone number and a password you choose. Registration is invite-only: your number must be approved by the admin, or enter a family invite code if you have one.':
+    '用手机号和你自己设定的密码注册。注册为邀请制：手机号需经管理员开通，或填写家庭邀请码（如有）。',
+  'Phone number': '手机号',
+  Password: '密码',
+  'Confirm password': '确认密码',
+  'Invite code (if you have one)': '邀请码（如有）',
+  'Remember this device for 30 days': '记住本设备 30 天',
+  'No account yet? Register': '还没有账号？去注册',
+  'Already have an account? Log in': '已有账号？去登录',
+  'Continue on this device only': '先只在这台设备使用',
+  'Enter a valid phone number.': '请输入正确的手机号。',
+  'Password must be at least 8 characters.': '密码至少 8 位。',
+  'The two passwords do not match.': '两次输入的密码不一致。',
+  'Phone number or password is incorrect.': '手机号或密码不正确。',
+  'Too many attempts. This account is locked for 15 minutes.':
+    '尝试次数过多，账号已暂时锁定，请 15 分钟后再试。',
+  'This phone number is not open for registration yet. Ask the admin, or enter an invite code.':
+    '该手机号暂未开通注册，请联系管理员，或填写邀请码。',
+  'Registration could not be completed. Check the phone number, or log in instead.':
+    '无法完成注册，请确认手机号，或直接登录。',
+  'Account limit reached. Ask the admin.': '账号数量已达上限，请联系管理员。',
+  'Too many attempts. Please try again later.': '尝试次数过多，请稍后再试。',
+  'Sync is not available on this server.': '这台服务器未启用同步。',
+  'Could not reach the server. Check your connection and try again.':
+    '无法连接服务器，请检查网络后重试。',
+  'Signed in. Your data will sync automatically.': '已登录，数据会自动同步。',
+  'Account created. Your data will sync automatically.': '账号已创建，数据会自动同步。',
+  'Your session has expired. Log in again to keep syncing.': '登录已过期，请重新登录以继续同步。',
+  'The log on this device belongs to a different account. Merge it into the account you just signed in to? Choose Cancel to start from that account’s own data instead.':
+    '本设备上的记录属于另一个账号。要把它合并进刚登录的账号吗？点取消则改用该账号自己的数据。',
+  'Signed out. Your local log is kept on this device.': '已退出登录，本地记录保留在本设备。',
+  'Password changed. Other devices have been signed out.': '密码已修改，其他设备已退出登录。',
+  'Account sync': '账号同步',
+  'Signed in{tail}. Your data syncs automatically.': '已登录{tail}，数据会自动同步。',
+  'Not signed in. Log in with your phone number to sync your data.':
+    '未登录。用手机号登录后即可同步数据。',
+  'Log in or register': '登录或注册',
+  'Current password': '当前密码',
+  'New password': '新密码',
+  'Confirm new password': '确认新密码',
+  'Change password': '修改密码',
+  'Current password is incorrect.': '当前密码不正确。',
+  'Log out': '退出登录',
+  'Log out on this device? Syncing stops here; your local log stays on this device.':
+    '要在这台设备退出登录吗？这台设备将停止同步，本地记录保留在本设备。',
+  'Could not finish syncing while offline. Your changes are kept on this device.':
+    '离线时无法完成同步，未同步的改动已保留在本设备。',
   Settings: '设置',
   'Export backup': '导出备份',
   Dismiss: '关闭',
@@ -210,6 +268,21 @@ const zhCN: Record<string, string> = {
   'Enter the local API base URL or the full Chat Completions URL. Hermes saves the address in this browser.':
     '填写本机 API 基础地址或完整的 Chat Completions 地址。地址保存在当前浏览器。',
   'Model ID': '模型 ID',
+  Model: '模型',
+  'Custom model…': '自定义模型…',
+  'Custom model ID': '自定义模型 ID',
+  'Enter the model ID your provider uses': '输入服务商使用的模型 ID',
+  'Third-party relay': '第三方中转',
+  'Relay API URL': '中转 API 地址',
+  'Enter the OpenAI-compatible relay base URL or the full Chat Completions URL. The address and key stay in this browser and are never synced.':
+    '填写 OpenAI 兼容中转的基础地址或完整的 Chat Completions 地址。地址和密钥只保存在当前浏览器，不会同步。',
+  'Paste the relay API key': '粘贴中转 API 密钥',
+  'Enter an HTTPS OpenAI-compatible API URL, for example https://example.com/v1.':
+    '请输入 HTTPS 的 OpenAI 兼容 API 地址，例如 https://example.com/v1。',
+  'The relay could not find that API route or model. Check the relay API URL and model ID.':
+    '中转找不到该 API 路径或模型，请检查中转 API 地址和模型 ID。',
+  'Hermes could not reach the relay. Check the relay API URL.':
+    '无法连接中转服务，请检查中转 API 地址。',
   'API key': 'API 密钥',
   'Get a key from': '获取 API 密钥：',
   'Remember on this device': '在此设备记住密钥',

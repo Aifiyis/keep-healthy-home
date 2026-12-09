@@ -414,7 +414,8 @@ async function requestChat(opts: GenerateOptions, prompt: string): Promise<AiPla
       headers: { 'content-type': 'application/json', authorization: `Bearer ${opts.apiKey}` },
       body: JSON.stringify({
         provider: opts.provider,
-        apiUrl: opts.provider === 'openai-local' ? opts.apiUrl : undefined,
+        apiUrl:
+          opts.provider === 'openai-local' || opts.provider === 'relay' ? opts.apiUrl : undefined,
         model: opts.model,
         messages: [
           {
@@ -440,13 +441,17 @@ async function requestChat(opts: GenerateOptions, prompt: string): Promise<AiPla
     throw new Error(
       'The planner needs the local API relay. Run Hermes with pnpm dev or pnpm preview.',
     );
-  if (response.status === 404 && opts.provider === 'openai-local')
+  if (response.status === 404 && (opts.provider === 'openai-local' || opts.provider === 'relay'))
     throw new Error(
-      'The local proxy could not find that API route or model. Check the API URL and model ID.',
+      opts.provider === 'relay'
+        ? 'The relay could not find that API route or model. Check the relay API URL and model ID.'
+        : 'The local proxy could not find that API route or model. Check the API URL and model ID.',
     );
-  if (response.status === 502 && opts.provider === 'openai-local')
+  if (response.status === 502 && (opts.provider === 'openai-local' || opts.provider === 'relay'))
     throw new Error(
-      'Hermes could not reach the local proxy. Check that it is running at the configured API URL.',
+      opts.provider === 'relay'
+        ? 'Hermes could not reach the relay. Check the relay API URL.'
+        : 'Hermes could not reach the local proxy. Check that it is running at the configured API URL.',
     );
   if (response.status === 404)
     throw new Error(

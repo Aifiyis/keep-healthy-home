@@ -11,6 +11,7 @@ import {
   HardDrive,
   House,
   Info,
+  RefreshCw,
   Settings,
   ShieldCheck,
   Timer,
@@ -32,6 +33,25 @@ import {
 import { LogoMark } from './components/Logo';
 import { createSampleState } from './lib/sample';
 import { loadState, parseState, saveState } from './lib/storage';
+import {
+  changePassword,
+  loginAccount,
+  logoutAccount,
+  probeSync,
+  registerAccount,
+  SyncEngine,
+  type SyncStatus,
+} from './lib/sync';
+import {
+  accountMarker,
+  ACCOUNT_MARKER_KEY,
+  AUTH_TOKEN_KEY,
+  isEmptyState,
+  isValidPassword,
+  normalizePhone,
+  PHONE_TAIL_KEY,
+  phoneTail,
+} from './lib/sync-core';
 import { downloadBackup, exportCsv, initials, uid } from './lib/export';
 import TodayTab from './components/tabs/TodayTab';
 import PlanTab from './components/tabs/PlanTab';
@@ -103,6 +123,216 @@ function WorkoutApp() {
     [discard, setDiscard] = useState(false),
     [confirmReset, setConfirmReset] = useState(false),
     [setupOpen, setSetupOpen] = useState(false);
+  // Identity is a phone-number account; no member list or names in the UI,
+  // only the signed-in phone tail digits to help confirm the account.
+  const [authToken, setAuthToken] = useState<string | null>(null),
+    [signedInTail, setSignedInTail] = useState<string | null>(null),
+    [authGate, setAuthGate] = useState(false),
+    [authMode, setAuthMode] = useState<'login' | 'register'>('login'),
+    [authBusy, setAuthBusy] = useState(false),
+    [phoneInput, setPhoneInput] = useState(''),
+    [passwordInput, setPasswordInput] = useState(''),
+    [confirmPasswordInput, setConfirmPasswordInput] = useState(''),
+    [inviteCodeInput, setInviteCodeInput] = useState(''),
+    [rememberInput, setRememberInput] = useState(true),
+    [syncStatus, setSyncStatus] = useState<SyncStatus>({ kind: 'syncing' }),
+    // Until the first pull settles, hold the setup wizard back: the server
+    // copy may already hold this person's plan.
+    [syncBooted, setSyncBooted] = useState(false);
+  const engineRef = useRef<SyncEngine | null>(null);
+  function applyRemote(next: State) {
+    snapshot.current = next;
+    setData(next);
+    saveState(next);
+    setPlanWeek(weekOfPlan(next.plan ?? classicPlan(), next.startDate, today()));
+    setStartInput(next.startDate);
+    setNameInput(next.name ?? '');
+  }
+  function startEngine(token: string, seedLocal: boolean) {
+    engineRef.current?.dispose();
+    const engine = new SyncEngine({
+      authToken: token,
+      getLocal: () => snapshot.current ?? initialState(),
+      applyRemote,
+      onStatus: setSyncStatus,
+      seedLocal,
+      onUnauthorized: () => {
+        // Session expired/revoked: drop the token and ask for login again.
+        // The local log is kept and merges back into the same account.
+        clearStoredToken();
+        setAuthToken(null);
+        setAuthGate(true);
+        setError('Your session has expired. Log in again to keep syncing.');
+      },
+    });
+    engineRef.current = engine;
+    return engine;
+  }
+  function clearStoredToken() {
+    try {
+      localStorage.removeItem(AUTH_TOKEN_KEY);
+      sessionStorage.removeItem(AUTH_TOKEN_KEY);
+      localStorage.removeItem('hermes-workout:device-token');
+    } catch {
+      // Storage unavailable; nothing persisted to clear.
+    }
+  }
+  async function flushEngine(): Promise<boolean> {
+    const engine = engineRef.current;
+    if (!engine?.isDirty) return true;
+    await engine.flush();
+    if (engine.isDirty) {
+      setError('Could not finish syncing while offline. Your changes are kept on this device.');
+      return false;
+    }
+    return true;
+  }
+  /**
+   * Adopt a freshly issued session. The local log is tagged with an
+   * irreversible account marker: logging into the same account merges as
+   * before; a different account asks before merging, so logs never cross
+   * accounts silently.
+   */
+  async function adoptSession(token: string, phone: string, remember: boolean) {
+    const marker = await accountMarker(phone);
+    let previousMarker: string | null = null;
+    try {
+      previousMarker = localStorage.getItem(ACCOUNT_MARKER_KEY);
+    } catch {
+      // Marker simply will not persist on this device.
+    }
+    const local = snapshot.current ?? initialState();
+    let seedLocal = true;
+    if (previousMarker && previousMarker !== marker && !isEmptyState(local)) {
+      seedLocal = window.confirm(
+        t(
+          'The log on this device belongs to a different account. Merge it into the account you just signed in to? Choose Cancel to start from that account’s own data instead.',
+        ),
+      );
+      if (!seedLocal) applyRemote(initialState());
+    }
+    try {
+      clearStoredToken();
+      (remember ? localStorage : sessionStorage).setItem(AUTH_TOKEN_KEY, token);
+      localStorage.setItem(ACCOUNT_MARKER_KEY, marker);
+      localStorage.setItem(PHONE_TAIL_KEY, phoneTail(phone));
+    } catch {
+      // Session simply will not persist on this device.
+    }
+    setAuthToken(token);
+    setSignedInTail(phoneTail(phone));
+    setAuthGate(false);
+    setPasswordInput('');
+    setConfirmPasswordInput('');
+    setInviteCodeInput('');
+    setSyncBooted(false);
+    const engine = startEngine(token, seedLocal);
+    void engine.start().finally(() => setSyncBooted(true));
+  }
+  function authErrorMessage(error: string, message?: string): string {
+    if (message) return message;
+    switch (error) {
+      case 'invalid_credentials':
+        return 'Phone number or password is incorrect.';
+      case 'account_locked':
+        return 'Too many attempts. This account is locked for 15 minutes.';
+      case 'registration_not_allowed':
+        return 'This phone number is not open for registration yet. Ask the admin, or enter an invite code.';
+      case 'registration_conflict':
+        return 'Registration could not be completed. Check the phone number, or log in instead.';
+      case 'invalid_phone':
+        return 'Enter a valid phone number.';
+      case 'invalid_password':
+        return 'Password must be at least 8 characters.';
+      case 'member_limit':
+        return 'Account limit reached. Ask the admin.';
+      case 'too_many_attempts':
+        return 'Too many attempts. Please try again later.';
+      case 'local':
+        return 'Sync is not available on this server.';
+      default:
+        return 'Could not reach the server. Check your connection and try again.';
+    }
+  }
+  async function handleLogin(): Promise<boolean> {
+    if (authBusy) return false;
+    const phone = normalizePhone(phoneInput);
+    if (!phone) {
+      setError('Enter a valid phone number.');
+      return false;
+    }
+    setAuthBusy(true);
+    try {
+      if (!(await flushEngine())) return false;
+      const result = await loginAccount(phone, passwordInput, rememberInput);
+      if (!result.ok) {
+        setError(authErrorMessage(result.error, result.message));
+        return false;
+      }
+      await adoptSession(result.token, phone, rememberInput);
+      setToast('Signed in. Your data will sync automatically.');
+      return true;
+    } finally {
+      setAuthBusy(false);
+    }
+  }
+  async function handleRegister(): Promise<boolean> {
+    if (authBusy) return false;
+    const phone = normalizePhone(phoneInput);
+    if (!phone) {
+      setError('Enter a valid phone number.');
+      return false;
+    }
+    if (!isValidPassword(passwordInput)) {
+      setError('Password must be at least 8 characters.');
+      return false;
+    }
+    if (passwordInput !== confirmPasswordInput) {
+      setError('The two passwords do not match.');
+      return false;
+    }
+    setAuthBusy(true);
+    try {
+      if (!(await flushEngine())) return false;
+      const result = await registerAccount(phone, passwordInput, inviteCodeInput);
+      if (!result.ok) {
+        setError(authErrorMessage(result.error, result.message));
+        return false;
+      }
+      await adoptSession(result.token, phone, true);
+      setToast('Account created. Your data will sync automatically.');
+      return true;
+    } finally {
+      setAuthBusy(false);
+    }
+  }
+  async function handleLogout() {
+    const token = authToken;
+    await flushEngine();
+    engineRef.current?.dispose();
+    engineRef.current = null;
+    if (token) void logoutAccount(token);
+    clearStoredToken();
+    setAuthToken(null);
+    setSignedInTail(null);
+    setSyncStatus({ kind: 'signed-out' });
+    setShowSettings(false);
+    setAuthGate(true);
+    setToast('Signed out. Your local log is kept on this device.');
+  }
+  async function handleChangePassword(
+    currentPassword: string,
+    newPassword: string,
+  ): Promise<boolean> {
+    if (!authToken) return false;
+    const result = await changePassword(authToken, currentPassword, newPassword);
+    if (!result.ok) {
+      setError(authErrorMessage(result.error, result.message));
+      return false;
+    }
+    setToast('Password changed. Other devices have been signed out.');
+    return true;
+  }
   useEffect(() => {
     const { state, error } = loadState();
     snapshot.current = state;
@@ -111,6 +341,52 @@ function WorkoutApp() {
     setStartInput(state.startDate);
     setNameInput(state.name ?? '');
     if (error) setError(error);
+    let token: string | null = null;
+    try {
+      token = localStorage.getItem(AUTH_TOKEN_KEY) ?? sessionStorage.getItem(AUTH_TOKEN_KEY);
+      setSignedInTail(localStorage.getItem(PHONE_TAIL_KEY));
+      // Retire older identity storage; accounts are phone + password now.
+      localStorage.removeItem('hermes-workout:sync-member');
+      localStorage.removeItem('hermes-workout:sync-members');
+      localStorage.removeItem('hermes-workout:device-token');
+    } catch {
+      // No persisted token; the probe below decides what to show.
+    }
+    if (token) {
+      setAuthToken(token);
+      const engine = startEngine(token, true);
+      void engine.start().finally(() => setSyncBooted(true));
+    } else {
+      // No session: show the login page only when sync is actually
+      // configured. Local-only hosting (501/404) keeps the old behaviour;
+      // offline/unknown stays usable locally with login in Settings.
+      void probeSync().then((probe) => {
+        if (probe === 'configured') {
+          setSyncStatus({ kind: 'signed-out' });
+          setAuthGate(true);
+        } else if (probe === 'local') {
+          setSyncStatus({ kind: 'local' });
+        } else {
+          setSyncStatus({ kind: 'signed-out' });
+        }
+        setSyncBooted(true);
+      });
+    }
+    return () => engineRef.current?.dispose();
+    // Runs once on mount; sign-in changes create their own engine.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+  useEffect(() => {
+    const flush = () => void engineRef.current?.flush();
+    const onVisibility = () => {
+      if (document.visibilityState === 'hidden') flush();
+    };
+    document.addEventListener('visibilitychange', onVisibility);
+    window.addEventListener('online', flush);
+    return () => {
+      document.removeEventListener('visibilitychange', onVisibility);
+      window.removeEventListener('online', flush);
+    };
   }, []);
   useEffect(() => {
     const t = setInterval(() => setNow(Date.now()), 1000);
@@ -126,6 +402,7 @@ function WorkoutApp() {
     setData(d);
     if (!saveState(d))
       setError('Your browser could not save this change. Export a backup to keep your log safe.');
+    engineRef.current?.markDirty();
   }
   /** Swap in a whole new log (import, sample data or reset) and sync dependent form state. */
   function replaceState(next: State) {
@@ -273,11 +550,113 @@ function WorkoutApp() {
     setReady(type);
     setBack(0);
   }
-  if (!d)
+  if (!d || (!d.plan && !setupOpen && !syncBooted))
     return (
       <div className="loading">
         <LogoMark size={52} />
         <p>{t('Getting your training ready…')}</p>
+      </div>
+    );
+  const authModal = (
+    <div className="modal-overlay">
+      <section
+        className="modal small-modal"
+        role="dialog"
+        aria-modal="true"
+        aria-label={t(authMode === 'login' ? 'Log in' : 'Create account')}
+      >
+        <h2>{t(authMode === 'login' ? 'Log in' : 'Create account')}</h2>
+        <p>
+          {t(
+            authMode === 'login'
+              ? 'Log in with your phone number to load your training data on this device. Nothing is shared with anyone else.'
+              : 'Register with your phone number and a password you choose. Registration is invite-only: your number must be approved by the admin, or enter a family invite code if you have one.',
+          )}
+        </p>
+        {error && <p className="small danger">{t(error)}</p>}
+        <label>
+          {t('Phone number')}
+          <input
+            type="tel"
+            value={phoneInput}
+            placeholder="1xxxxxxxxxx"
+            autoComplete="tel"
+            inputMode="tel"
+            onChange={(event) => setPhoneInput(event.target.value)}
+          />
+        </label>
+        <label>
+          {t('Password')}
+          <input
+            type="password"
+            value={passwordInput}
+            autoComplete={authMode === 'login' ? 'current-password' : 'new-password'}
+            onChange={(event) => setPasswordInput(event.target.value)}
+            onKeyDown={(event) => {
+              if (event.key === 'Enter' && authMode === 'login') void handleLogin();
+            }}
+          />
+        </label>
+        {authMode === 'register' && (
+          <>
+            <label>
+              {t('Confirm password')}
+              <input
+                type="password"
+                value={confirmPasswordInput}
+                autoComplete="new-password"
+                onChange={(event) => setConfirmPasswordInput(event.target.value)}
+              />
+            </label>
+            <label>
+              {t('Invite code (if you have one)')}
+              <input
+                type="text"
+                value={inviteCodeInput}
+                autoComplete="off"
+                onChange={(event) => setInviteCodeInput(event.target.value)}
+              />
+            </label>
+          </>
+        )}
+        {authMode === 'login' && (
+          <label className="checkbox-label">
+            <input
+              type="checkbox"
+              checked={rememberInput}
+              onChange={(event) => setRememberInput(event.target.checked)}
+            />
+            {t('Remember this device for 30 days')}
+          </label>
+        )}
+        <button
+          className="primary wide"
+          disabled={authBusy || !phoneInput.trim() || !passwordInput}
+          onClick={() => void (authMode === 'login' ? handleLogin() : handleRegister())}
+        >
+          {t(authMode === 'login' ? 'Log in' : 'Create account')}
+        </button>
+        <button
+          className="secondary wide"
+          disabled={authBusy}
+          onClick={() => {
+            setError('');
+            setAuthMode(authMode === 'login' ? 'register' : 'login');
+          }}
+        >
+          {t(authMode === 'login' ? 'No account yet? Register' : 'Already have an account? Log in')}
+        </button>
+        <button className="secondary wide" onClick={() => setAuthGate(false)}>
+          {t('Continue on this device only')}
+        </button>
+      </section>
+    </div>
+  );
+  if (authGate)
+    return (
+      <div className="loading">
+        <LogoMark size={52} />
+        {authModal}
       </div>
     );
   if (!d.plan || setupOpen)
@@ -304,6 +683,22 @@ function WorkoutApp() {
           .filter((s) => s.done).length
       : 0,
     totalSets = draft ? Object.values(draft.sets).flat().length : 0;
+  const syncLabel =
+    syncStatus.kind === 'local'
+      ? t('Local mode')
+      : syncStatus.kind === 'syncing'
+        ? t('Syncing…')
+        : syncStatus.kind === 'offline'
+          ? t('Offline · will retry')
+          : syncStatus.kind === 'signed-out'
+            ? t('Not signed in')
+            : t('Synced {time}', {
+                time: new Intl.DateTimeFormat(undefined, {
+                  hour: '2-digit',
+                  minute: '2-digit',
+                  hour12: false,
+                }).format(syncStatus.at),
+              });
   return (
     <div className="app-shell">
       <aside className="sidebar">
@@ -355,9 +750,28 @@ function WorkoutApp() {
             {t('Your training')} <ChevronRight size={13} />{' '}
             <span>{t(tabs.find((item) => item.id === tab)?.label ?? '')}</span>
           </div>
-          <div className="sync-state" title={t('Your log is stored only in this browser')}>
-            <HardDrive size={15} />
-            <span>{t('Saved on this device')}</span>
+          <div className="sync-controls">
+            <div
+              className="sync-state"
+              title={
+                syncStatus.kind === 'local'
+                  ? t('Your log is stored only in this browser')
+                  : t('Your log syncs across your devices')
+              }
+            >
+              <HardDrive size={15} />
+              <span>{syncLabel}</span>
+            </div>
+            {syncStatus.kind !== 'local' && (
+              <button
+                className="icon-button sync-button"
+                aria-label={t('Sync now')}
+                title={t('Sync now')}
+                onClick={() => void engineRef.current?.syncNow()}
+              >
+                <RefreshCw size={16} className={syncStatus.kind === 'syncing' ? 'spin' : ''} />
+              </button>
+            )}
           </div>
           <button
             className="icon-button"
@@ -553,6 +967,14 @@ function WorkoutApp() {
             setToast('Programme start updated');
           }}
           onImport={importBackup}
+          signedIn={!!authToken}
+          phoneTail={signedInTail}
+          onOpenLogin={() => {
+            setShowSettings(false);
+            setAuthGate(true);
+          }}
+          onLogout={() => void handleLogout()}
+          onChangePassword={handleChangePassword}
           onClose={() => setShowSettings(false)}
         />
       )}

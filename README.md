@@ -32,7 +32,7 @@ A short setup asks about your training goals, limitations, equipment, schedule a
 
 - **Personal setup.** About you, goals, injuries and limitations, available equipment, training days and session length. Optional body and equipment photos give the AI planner more context.
 - **Muscle coverage.** Select regions on the front and back muscle map in Schedule. Both planners use the same tagged catalogue and check that every selected region is covered by at least one scheduled movement across the rotation.
-- **AI or built-in planning.** Choose Anthropic, OpenAI, Google Gemini, DeepSeek or Alibaba Cloud Qwen (Beijing), or use the built-in planner without a key.
+- **AI or built-in planning.** Choose Anthropic, OpenAI, Google Gemini, DeepSeek, Alibaba Cloud Qwen (Beijing), a third-party OpenAI-compatible relay, or use the built-in planner without a key.
 - **Courses.** The standalone `#courses` page includes three local four-week courses and a link to the official Workout Cool catalogue.
 - **Injury-aware.** Plans avoid aggravating movements, add personal safety notes and track a 0–10 check-in for your main concern before, after and the morning following each session.
 - **Session logging.** Sets, reps and weight, a rest timer per exercise, session notes, and sets that build gradually across the plan.
@@ -49,10 +49,11 @@ A short setup asks about your training goals, limitations, equipment, schedule a
 
 ## Planning with AI
 
-Choose a provider in **Plan**, enter a model ID or keep its default, then paste that provider's API key. The provider bills your account for the request.
+Choose a provider in **Plan**, pick a common model from the dropdown (or choose **Custom model…** to type any model ID), then paste that provider's API key. Each provider remembers its last chosen model in this browser. The provider bills your account for the request.
 
 - Anthropic requests go directly from the browser. OpenAI, Google, DeepSeek and Qwen requests use the same-origin relay available via `pnpm dev` and `pnpm preview`.
-- For an OpenAI-compatible proxy running on the same computer, select **OpenAI · Local proxy** and enter its **API URL**, **Model ID** and **API key**. Use a base URL such as `http://127.0.0.1:3000/v1` or the full `/chat/completions` URL. Open Hermes from a loopback address to use this option. The proxy URL and key have their own settings, separate from OpenAI's hosted API.
+- For an OpenAI-compatible proxy running on the same computer, select **OpenAI · Local proxy** and enter its **API URL**, model and **API key**. Use a base URL such as `http://127.0.0.1:3000/v1` or the full `/chat/completions` URL. Open Hermes from a loopback address to use this option. The proxy URL and key have their own settings, separate from OpenAI's hosted API.
+- For a public OpenAI-compatible relay service, select **Third-party relay**, enter its **Relay API URL** (base URL such as `https://example.com/v1`, or the full `/chat/completions` URL) and **API key**, then pick a model: the dropdown groups the common models of all the other providers, plus a custom option. Requests go through the same-origin `/api/plan` relay, which forwards your key to that URL without storing or logging it. Relay URLs must be HTTPS (plain HTTP only to loopback), and private, reserved, metadata and internal addresses — including hostnames resolving to them — are rejected. The relay URL and key stay in this browser only: they are never synced to Supabase and never included in backups, and Settings can forget them.
 - AI requests contain your setup answers without your name. Anthropic, OpenAI and Google also receive any photos you supplied. Hermes resizes the photos and removes their metadata before sending.
 - Optional saved keys are stored separately per provider in the browser. Settings can forget each key. Training backups exclude these keys.
 - The planner builds each prompt from the selected muscles, confirmed equipment, limitations and time budget. Before review, it validates catalogue IDs, scheduled movements and target coverage. **Start this plan** saves the reviewed plan in the browser. The calendar, sessions and progress log use that saved plan without making model calls.
@@ -91,6 +92,34 @@ A GitHub Pages workflow is included in `.github/workflows/deploy.yml`. To use it
 ## How data is stored
 
 The whole log, including your setup answers and active plan, is a single JSON document in `localStorage` under the key `hermes-workout:state`. Hermes validates this document with [Zod](https://zod.dev) when it loads or imports it. Remembered keys live under `hermes-workout:<provider>-key`. Clearing browser site data deletes the log and saved keys.
+
+## Family sync (optional)
+
+When the app is served by the Vite dev/preview server, it can sync each person's log across their devices through Supabase tables. Identity is a **phone-number account with a self-chosen password**; registration is **invite-only**. There is no member list anywhere in the UI and no shared access password — account login is the gate, so remove any Basic Auth proxy in front of the deployment and let people log in with their own account. The browser only calls the same-origin relay (`/api/auth/*`, `/api/sync`); it never talks to Supabase directly, never sees Supabase credentials, and never learns member ids or names (Settings shows only the signed-in phone tail digits, e.g. `****1234`, to help confirm the account).
+
+How registration works:
+
+- **Allowlist (primary):** the admin adds a phone number to `workout_registration_allowlist` backend-side, optionally pre-bound to an internal member row (for example the admin's own row holding a seeded log). That person opens the app, registers with their phone number and a password they choose, and lands on their own data.
+- **Invite code (optional switch):** if `REGISTRATION_INVITE_CODE_HASH` is configured, anyone presenting the family invite code may self-register with phone + password. Leave it unset to keep registration allowlist-only; rotate the code by changing the hash, or unset it to close self-registration after everyone has joined.
+
+To enable it:
+
+1. Run `supabase/migrations/20261209_workout_state.sql` in your Supabase project. It creates `public.workout_state` (one log row per internal member), `public.workout_members` (internal registry; `display_name` is an admin-only label no API returns), `public.workout_accounts` (phone + scrypt password hash + lockout counters), `public.workout_sessions` (session-token hashes), `public.workout_registration_allowlist`, and the deprecated `public.workout_bindings` (kept for old deployments, no longer used) — all with row level security enabled and **no policies**, so the anon/authenticated roles cannot read or write them.
+2. Set these environment variables on the server process only (never in frontend code, build output or git):
+   - `SUPABASE_URL` — your project URL, e.g. `https://<project-ref>.supabase.co`
+   - `SUPABASE_SERVICE_ROLE_KEY` — the service-role key, which bypasses RLS; treat it as a server secret
+   - `REGISTRATION_INVITE_CODE_HASH` — optional; SHA-256 hex hash of the family invite code. Generate it without putting the code in shell history: `echo -n "your invite code" | node scripts/hash-registration-invite-code.mjs`
+3. Add the first phone numbers to the allowlist in the Supabase SQL editor (never commit real phone numbers), pre-binding your own number to your internal member row if you seeded its log. Then restart the server and remove any shared-password (Basic Auth) gate in front of it.
+4. Each person registers once, then logs in with phone + password on any device ("remember this device" keeps the session 30 days, otherwise 1 day). Sync is automatic (debounced pushes, revision check, conflicts merge session/walk records by id, manual sync button next to the status indicator). Settings offers log out and change password; changing the password signs out other devices.
+
+Admin operations (backend/database side only, nothing is shown in the app):
+
+- Allow a new person to register: insert their normalized phone into `workout_registration_allowlist`, optionally with a pre-bound `member_id` and `internal_label`. They set their own password in the app; you never see it.
+- Seed a member's log from an exported backup: insert/upsert their JSON into `workout_state` for that `member_id` before they register, or have them log in first and import the backup in the app so it seeds/merges on sync.
+- Forgot password: there is no SMS/email reset. Verify the person out of band, then backend-side set a temporary password hash on their `workout_accounts` row (generate the scrypt hash with the same parameters as `hashPassword` in `server/sync-relay.ts`, e.g. via a one-off Node script using `node:crypto` scrypt N=16384 r=8 p=1, stored as `scrypt$16384$8$1$saltB64$hashB64`), clear `failed_count`/`locked_until`, revoke their `workout_sessions` rows, and give them the temporary password privately to log in and change it in Settings.
+- Disable a member entirely with `active = false` in `workout_members`; their sessions stop working and devices keep the local log. Revoke one session by setting `revoked_at = now()` on its `workout_sessions` row.
+
+Security boundaries: passwords are scrypt-hashed with per-password salts, login failures are indistinguishable (unknown phone numbers pay the same hashing cost), 5 consecutive failures lock the account for 15 minutes, and login/registration are rate-limited per address. Registration is capped at 30 accounts. Session tokens are random 32-byte values, hashed at rest. Model API keys are never part of the synced state and are stripped again by both client and relay before storage. Without the environment variables the relay answers `501` and the app stays in local-only mode, so static hosting (GitHub Pages) is unaffected. Note that free Supabase projects pause after about a week without activity; daily use (or any daily request to the relay) keeps the project awake, and a paused project can be resumed from the dashboard without data loss.
 
 ## Workout Cool sources
 

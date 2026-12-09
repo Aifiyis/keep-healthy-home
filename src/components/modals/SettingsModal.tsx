@@ -4,7 +4,7 @@ import { Download, KeyRound, RefreshCw, Sparkles, Trash2, Upload, X } from 'luci
 import { weekday, type State } from '../../lib/training';
 import type { Plan } from '../../lib/plan';
 import { downloadBackup, exportCsv } from '../../lib/export';
-import { getApiKey, setApiKey } from '../../lib/api-key';
+import { clearRelaySettings, getApiKey, getRelayUrl, setApiKey } from '../../lib/api-key';
 import { PROVIDERS, PROVIDER_IDS } from '../../lib/providers';
 import LanguageSelect from '../LanguageSelect';
 
@@ -31,6 +31,12 @@ type Props = {
   onNameInputChange: (name: string) => void;
   onSaveStartDate: () => void;
   onImport: (file: File) => Promise<void>;
+  /** Account identity: signed in or not, plus phone tail digits only. */
+  signedIn: boolean;
+  phoneTail: string | null;
+  onOpenLogin: () => void;
+  onLogout: () => void;
+  onChangePassword: (currentPassword: string, newPassword: string) => Promise<boolean>;
   onClose: () => void;
   onLoadSample: () => void;
   onReset: () => void;
@@ -47,14 +53,24 @@ export default function SettingsModal({
   onNameInputChange,
   onSaveStartDate,
   onImport,
+  signedIn,
+  phoneTail,
+  onOpenLogin,
+  onLogout,
+  onChangePassword,
   onClose,
   onLoadSample,
   onReset,
 }: Props) {
   const { locale, t } = useI18n();
   const [savedProviders, setSavedProviders] = useState(() =>
-    PROVIDER_IDS.filter((id) => !!getApiKey(id)),
+    PROVIDER_IDS.filter((id) => !!getApiKey(id) || (id === 'relay' && !!getRelayUrl())),
   );
+  const [currentPassword, setCurrentPassword] = useState('');
+  const [newPassword, setNewPassword] = useState('');
+  const [confirmNewPassword, setConfirmNewPassword] = useState('');
+  const [accountBusy, setAccountBusy] = useState(false);
+  const [accountMessage, setAccountMessage] = useState('');
   return (
     <div className="modal-overlay">
       <section
@@ -167,6 +183,96 @@ export default function SettingsModal({
             {t('WHO physical activity guidelines ↗')}
           </a>
         </div>
+        <h3>{t('Account sync')}</h3>
+        <p>
+          {signedIn
+            ? t('Signed in{tail}. Your data syncs automatically.', {
+                tail: phoneTail ? ` (${phoneTail})` : '',
+              })
+            : t('Not signed in. Log in with your phone number to sync your data.')}
+        </p>
+        {!signedIn && (
+          <button className="secondary wide" onClick={onOpenLogin}>
+            <KeyRound size={16} /> {t('Log in or register')}
+          </button>
+        )}
+        {signedIn && (
+          <>
+            <label>
+              {t('Current password')}
+              <input
+                type="password"
+                value={currentPassword}
+                autoComplete="current-password"
+                onChange={(e) => setCurrentPassword(e.target.value)}
+              />
+            </label>
+            <label>
+              {t('New password')}
+              <input
+                type="password"
+                value={newPassword}
+                autoComplete="new-password"
+                onChange={(e) => setNewPassword(e.target.value)}
+              />
+            </label>
+            <label>
+              {t('Confirm new password')}
+              <input
+                type="password"
+                value={confirmNewPassword}
+                autoComplete="new-password"
+                onChange={(e) => setConfirmNewPassword(e.target.value)}
+              />
+            </label>
+            <button
+              className="secondary wide"
+              disabled={accountBusy || !currentPassword || !newPassword}
+              onClick={() => {
+                if (newPassword.length < 8) {
+                  setAccountMessage('Password must be at least 8 characters.');
+                  return;
+                }
+                if (newPassword !== confirmNewPassword) {
+                  setAccountMessage('The two passwords do not match.');
+                  return;
+                }
+                setAccountBusy(true);
+                setAccountMessage('');
+                void onChangePassword(currentPassword, newPassword).then((ok) => {
+                  setAccountBusy(false);
+                  if (ok) {
+                    setCurrentPassword('');
+                    setNewPassword('');
+                    setConfirmNewPassword('');
+                    setAccountMessage('Password changed. Other devices have been signed out.');
+                  } else {
+                    setAccountMessage('Current password is incorrect.');
+                  }
+                });
+              }}
+            >
+              <KeyRound size={16} /> {t('Change password')}
+            </button>
+            {accountMessage && <p className="small muted">{t(accountMessage)}</p>}
+            <button
+              className="secondary wide"
+              disabled={accountBusy}
+              onClick={() => {
+                if (
+                  window.confirm(
+                    t(
+                      'Log out on this device? Syncing stops here; your local log stays on this device.',
+                    ),
+                  )
+                )
+                  onLogout();
+              }}
+            >
+              {t('Log out')}
+            </button>
+          </>
+        )}
         <h3>{t('Your data')}</h3>
         <p>
           {t(
@@ -207,7 +313,8 @@ export default function SettingsModal({
             key={id}
             className="secondary wide"
             onClick={() => {
-              setApiKey(id, null);
+              if (id === 'relay') clearRelaySettings();
+              else setApiKey(id, null);
               setSavedProviders((providers) => providers.filter((provider) => provider !== id));
             }}
           >

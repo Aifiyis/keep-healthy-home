@@ -12,12 +12,30 @@ import {
   X,
 } from 'lucide-react';
 import { useEffect, useId, useRef, useState, type ReactNode } from 'react';
-import { getApiKey, getLocalOpenAiUrl, setApiKey, setLocalOpenAiUrl } from '../../lib/api-key';
+import {
+  getApiKey,
+  getLocalOpenAiUrl,
+  getProviderModel,
+  getRelayUrl,
+  setApiKey,
+  setLocalOpenAiUrl,
+  setProviderModel,
+  setRelayUrl,
+} from '../../lib/api-key';
 import { buildPlan, describeBuiltinPlan } from '../../lib/builtin-planner';
 import { catalogExercise, planMuscles } from '../../lib/exercise-catalog';
 import { LOCAL_OPENAI_URL_ERROR, localOpenAiEndpoint } from '../../lib/local-openai';
+import { RELAY_URL_ERROR, relayEndpoint } from '../../lib/relay-url';
 import { muscleNames, type Muscle } from '../../lib/muscles';
-import { PROVIDERS, PROVIDER_IDS, type Provider } from '../../lib/providers';
+import {
+  CUSTOM_MODEL,
+  PROVIDERS,
+  PROVIDER_IDS,
+  RELAY_MODEL_GROUPS,
+  modelSelectValue,
+  providerModels,
+  type Provider,
+} from '../../lib/providers';
 import { releasePhoto, preparePhoto, type Photo } from '../../lib/photos';
 import {
   EQUIPMENT,
@@ -209,8 +227,16 @@ export default function SetupWizard({
   const [equipmentPhotos, setEquipmentPhotos] = useState<Photo[]>([]);
 
   const [provider, setProvider] = useState<Provider>('anthropic');
-  const [model, setModel] = useState<string>(PROVIDERS.anthropic.model);
+  const [model, setModel] = useState<string>(
+    () => getProviderModel('anthropic') ?? PROVIDERS.anthropic.model,
+  );
+  const [customModel, setCustomModel] = useState(
+    () =>
+      modelSelectValue('anthropic', getProviderModel('anthropic') ?? '') === CUSTOM_MODEL &&
+      !!getProviderModel('anthropic'),
+  );
   const [localProxyUrl, setLocalProxyUrl] = useState(getLocalOpenAiUrl);
+  const [relayUrl, setRelayUrlState] = useState(getRelayUrl);
   const [key, setKey] = useState(() => getApiKey('anthropic') ?? '');
   const [remember, setRemember] = useState(() => !!getApiKey('anthropic'));
   const [showKey, setShowKey] = useState(false);
@@ -320,8 +346,10 @@ export default function SetupWizard({
 
   const chooseProvider = (nextProvider: Provider) => {
     const saved = getApiKey(nextProvider);
+    const savedModel = getProviderModel(nextProvider) ?? PROVIDERS[nextProvider].model;
     setProvider(nextProvider);
-    setModel(PROVIDERS[nextProvider].model);
+    setModel(savedModel);
+    setCustomModel(modelSelectValue(nextProvider, savedModel) === CUSTOM_MODEL);
     setKey(saved ?? '');
     setRemember(!!saved);
     setShowKey(false);
@@ -332,11 +360,19 @@ export default function SetupWizard({
     const trimmed = key.trim();
     if (!trimmed) return setError('Paste the API key for your selected provider.');
     if (!model.trim() || model.trim().length > 160) return setError('Enter a valid model ID.');
-    const apiUrl = provider === 'openai-local' ? localOpenAiEndpoint(localProxyUrl) : undefined;
+    const apiUrl =
+      provider === 'openai-local'
+        ? localOpenAiEndpoint(localProxyUrl)
+        : provider === 'relay'
+          ? relayEndpoint(relayUrl)
+          : undefined;
     if (provider === 'openai-local' && !apiUrl) return setError(LOCAL_OPENAI_URL_ERROR);
+    if (provider === 'relay' && !apiUrl) return setError(RELAY_URL_ERROR);
     withProfile((profile) => {
       setApiKey(provider, remember ? trimmed : null);
-      if (apiUrl) setLocalOpenAiUrl(localProxyUrl);
+      setProviderModel(provider, model.trim());
+      if (provider === 'openai-local' && apiUrl) setLocalOpenAiUrl(localProxyUrl);
+      if (provider === 'relay' && apiUrl) setRelayUrl(relayUrl);
       const controller = new AbortController();
       abort.current = controller;
       setError('');
@@ -750,16 +786,74 @@ export default function SetupWizard({
                     </span>
                   </label>
                 )}
+                {provider === 'relay' && (
+                  <label>
+                    {t('Relay API URL')}
+                    <input
+                      type="url"
+                      value={relayUrl}
+                      onChange={(e) => setRelayUrlState(e.target.value)}
+                      placeholder="https://example.com/v1"
+                      autoComplete="off"
+                      spellCheck={false}
+                      maxLength={500}
+                      disabled={generating}
+                    />
+                    <span className="small muted">
+                      {t(
+                        'Enter the OpenAI-compatible relay base URL or the full Chat Completions URL. The address and key stay in this browser and are never synced.',
+                      )}
+                    </span>
+                  </label>
+                )}
                 <label>
-                  {t('Model ID')}
-                  <input
-                    value={model}
-                    onChange={(e) => setModel(e.target.value)}
-                    maxLength={160}
-                    spellCheck={false}
+                  {t('Model')}
+                  <select
+                    value={customModel ? CUSTOM_MODEL : model}
+                    onChange={(e) => {
+                      const value = e.target.value;
+                      if (value === CUSTOM_MODEL) {
+                        setCustomModel(true);
+                        if (providerModels(provider).includes(model)) setModel('');
+                      } else {
+                        setCustomModel(false);
+                        setModel(value);
+                        setProviderModel(provider, value);
+                      }
+                    }}
                     disabled={generating}
-                  />
+                  >
+                    {provider === 'relay'
+                      ? RELAY_MODEL_GROUPS.map((group) => (
+                          <optgroup key={group.provider} label={t(group.label)}>
+                            {group.models.map((id) => (
+                              <option key={`${group.provider}:${id}`} value={id}>
+                                {id}
+                              </option>
+                            ))}
+                          </optgroup>
+                        ))
+                      : providerModels(provider).map((id) => (
+                          <option key={id} value={id}>
+                            {id}
+                          </option>
+                        ))}
+                    <option value={CUSTOM_MODEL}>{t('Custom model…')}</option>
+                  </select>
                 </label>
+                {customModel && (
+                  <label>
+                    {t('Custom model ID')}
+                    <input
+                      value={model}
+                      onChange={(e) => setModel(e.target.value)}
+                      maxLength={160}
+                      spellCheck={false}
+                      placeholder={t('Enter the model ID your provider uses')}
+                      disabled={generating}
+                    />
+                  </label>
+                )}
                 <label>
                   {t('API key')}
                   <span className="setup-key">
@@ -772,7 +866,9 @@ export default function SetupWizard({
                       placeholder={t(
                         provider === 'openai-local'
                           ? 'Paste the key configured in your proxy'
-                          : 'Paste your API key',
+                          : provider === 'relay'
+                            ? 'Paste the relay API key'
+                            : 'Paste your API key',
                       )}
                       disabled={generating}
                     />
