@@ -14,6 +14,21 @@
 * {
   box-sizing: border-box;
 }
+.language-select {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.language-select select {
+  color: var(--ink);
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 0.5rem;
+  padding: 0.35rem;
+}
+.settings-modal .language-select {
+  margin-bottom: 1rem;
+}
 body {
   margin: 0;
   background: var(--bg);
@@ -1709,7 +1724,7 @@ main {
     left: 0;
     right: 0;
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(5, minmax(0, 1fr));
     background: #fefefef5;
     backdrop-filter: blur(15px);
     border-top: 1px solid #f2f2f2;
@@ -2468,6 +2483,57 @@ main {
 .no-demo span {
   color: #bdbdbd;
   font-size: 13px;
+}
+
+.movement-video {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+}
+
+.courses-page {
+  max-width: 71rem;
+  margin: 0 auto;
+  padding: clamp(1rem, 4vw, 3rem);
+  font-size: 1rem;
+}
+.courses-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: clamp(2rem, 5vw, 4rem);
+}
+.courses-header .setup-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.courses-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  gap: 1rem;
+}
+.course-card {
+  padding: 1.25rem;
+}
+.course-card h2 {
+  font-size: 1.375rem;
+  margin-top: 0;
+}
+.course-card details {
+  border-top: 1px solid var(--line);
+  padding: 0.75rem 0;
+}
+.course-card summary {
+  cursor: pointer;
+  font-weight: 650;
+}
+.course-card ul {
+  padding-left: 0;
+  list-style: none;
+  display: grid;
+  gap: 0.5rem;
+  margin-bottom: 0;
 }
 .exercise-facts {
   display: flex;

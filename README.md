@@ -4,13 +4,15 @@
 
 <h1 align="center">Hermes Workout</h1>
 
+默认使用简体中文。在首次设置顶部或进入应用后的「设置 → 语言」中，可切换到 English。语言偏好仅保存在当前浏览器，切换语言时可继续使用已保存的计划和训练记录。新生成的 AI 计划使用生成时所选的界面语言。
+
 <p align="center">
   A personalised home strength plan, built around your body, injuries and equipment,<br />
-  with an interactive 3D movement guide. No account, no server, no tracking.
+  with interactive 3D movement guides and local workout tracking. No Hermes account required.
 </p>
 
 <p align="center">
-  <a href="https://iamlukethedev.github.io/hermes-workout-app/"><strong>Live demo</strong></a> ·
+  <a href="https://iamlukethedev.github.io/hermes-workout-app/"><strong>Upstream demo</strong></a> ·
   <a href="#getting-started">Run locally</a> ·
   <a href="CONTRIBUTING.md">Contribute</a>
 </p>
@@ -19,7 +21,7 @@
   <img src="docs/screenshots/today.png" alt="Hermes Workout today screen with the 3D trainer" />
 </p>
 
-A short setup asks who you are, any injuries, and what equipment you have (with optional photos). Hermes then builds an eight-week plan, either with **Claude** using your own Anthropic API key, or with the **built-in planner** that works offline. Everything else, including your whole training log, stays in your browser.
+A short setup asks about your training goals, limitations, equipment, schedule and target muscles. Choose the **built-in planner** for an eight-week offline plan, or use an AI provider with your own API key. Your training log stays in your browser.
 
 <p align="center">
   <img src="docs/screenshots/setup.png" width="49%" alt="Setup wizard: injuries and limitations" />
@@ -29,7 +31,9 @@ A short setup asks who you are, any injuries, and what equipment you have (with 
 ## Features
 
 - **Personal setup.** About you, goals, injuries and limitations, available equipment, training days and session length. Optional body and equipment photos give the AI planner more context.
-- **AI or built-in planning.** Plan with Claude (bring your own API key) for a programme that can use any exercise, or use the deterministic built-in planner, which works offline and needs no key.
+- **Muscle coverage.** Select regions on the front and back muscle map in Schedule. Both planners use the same tagged catalogue and check that every selected region is covered by at least one scheduled movement across the rotation.
+- **AI or built-in planning.** Choose Anthropic, OpenAI, Google Gemini, DeepSeek or Alibaba Cloud Qwen (Beijing), or use the built-in planner without a key.
+- **Courses.** The standalone `#courses` page includes three local four-week courses and a link to the official Workout Cool catalogue.
 - **Injury-aware.** Plans avoid aggravating movements, add personal safety notes and track a 0–10 check-in for your main concern before, after and the morning following each session.
 - **Session logging.** Sets, reps and weight, a rest timer per exercise, session notes, and sets that build gradually across the plan.
 - **Progress history.** Per-exercise weight charts, weekly summaries and a walking log.
@@ -43,14 +47,15 @@ A short setup asks who you are, any injuries, and what equipment you have (with 
   <img src="docs/screenshots/progress.png" width="49%" alt="Progress charts and session history" />
 </p>
 
-## Planning with Claude
+## Planning with AI
 
-Choose **Plan with Claude** in the last setup step and paste an API key from the [Anthropic Console](https://console.anthropic.com/settings/keys). A plan typically costs a few cents.
+Choose a provider in **Plan**, enter a model ID or keep its default, then paste that provider's API key. The provider bills your account for the request.
 
-- The request goes **straight from your browser to Anthropic**. Hermes has no server and never sees your key or answers.
-- Sent: your setup answers and any photos you added. Photos are resized and stripped of metadata on your device first, and are never saved by the app.
-- Your key is kept in this browser only if you tick "remember", and never included in exported backups. You can forget it in Settings.
-- Claude may prescribe any exercise. Ones that match the 3D library reuse its demonstrations; others come with written steps.
+- Anthropic requests go directly from the browser. OpenAI, Google, DeepSeek and Qwen requests use the same-origin relay available via `pnpm dev` and `pnpm preview`.
+- For an OpenAI-compatible proxy running on the same computer, select **OpenAI · Local proxy** and enter its **API URL**, **Model ID** and **API key**. Use a base URL such as `http://127.0.0.1:3000/v1` or the full `/chat/completions` URL. Open Hermes from a loopback address to use this option. The proxy URL and key have their own settings, separate from OpenAI's hosted API.
+- AI requests contain your setup answers without your name. Anthropic, OpenAI and Google also receive any photos you supplied. Hermes resizes the photos and removes their metadata before sending.
+- Optional saved keys are stored separately per provider in the browser. Settings can forget each key. Training backups exclude these keys.
+- The planner builds each prompt from the selected muscles, confirmed equipment, limitations and time budget. Before review, it validates catalogue IDs, scheduled movements and target coverage. **Start this plan** saves the reviewed plan in the browser. The calendar, sessions and progress log use that saved plan without making model calls.
 
 The model's output is validated against a schema before it's used (`src/lib/ai-planner.ts`). The built-in planner lives in `src/lib/builtin-planner.ts`.
 
@@ -79,13 +84,19 @@ Then open the URL Vite prints (usually http://localhost:5173).
 
 ## Deployment
 
-The build is a static site, so it can be hosted anywhere (GitHub Pages, Netlify, Vercel, Cloudflare Pages, or any static file server). Asset paths are relative, so it also works from a sub-path.
+The static build supports the built-in planner, the courses page and direct Anthropic requests. OpenAI, Google, DeepSeek and Qwen also need a same-origin `/api/plan` relay. For local use, the Vite development and preview servers include this relay. Asset paths are relative so the static pages also work from a sub-path.
 
 A GitHub Pages workflow is included in `.github/workflows/deploy.yml`. To use it, enable **Settings → Pages → Source: GitHub Actions** in your repository, then push to `main`.
 
 ## How data is stored
 
-The whole log, including your setup answers and active plan, is a single JSON document in `localStorage` under the key `hermes-workout:state`. A saved API key lives separately under `hermes-workout:anthropic-key`. It is validated with [Zod](https://zod.dev) when loaded or imported (see `src/lib/storage.ts`). Clearing site data in your browser deletes the log, so export a backup from **Settings → Your data** regularly.
+The whole log, including your setup answers and active plan, is a single JSON document in `localStorage` under the key `hermes-workout:state`. Hermes validates this document with [Zod](https://zod.dev) when it loads or imports it. Remembered keys live under `hermes-workout:<provider>-key`. Clearing browser site data deletes the log and saved keys.
+
+## Workout Cool sources
+
+The muscle picker uses the region categories from the [Workout Cool muscle selector](https://github.com/Snouzy/workout-cool/blob/main/src/features/workout-builder/ui/muscle-selection.tsx). The three supplemental video references come from its [public exercise CSV](https://github.com/Snouzy/workout-cool/blob/main/data/sample-exercises.csv), with attribution in [the Workout Cool license](docs/WORKOUT-COOL-LICENSE.txt). Videos play from YouTube on request.
+
+Workout Cool releases its [programmes code](https://github.com/Snouzy/workout-cool/tree/main/src/features/programs) under MIT. The [programme loader](https://github.com/Snouzy/workout-cool/blob/main/src/features/programs/actions/get-program-by-slug.action.ts) reads programme and session records from its database. Hermes includes original course content that can be opened without signing in and links to the official catalogue for Workout Cool courses.
 
 ## Project structure
 
@@ -95,7 +106,8 @@ src/
   components/              Tabs, modals and the 3D MovementDemo studio
   components/setup/        Setup wizard
   lib/plan.ts              Profile and plan model, schedule and progression rules
-  lib/ai-planner.ts        Plan generation with Claude (structured output)
+  lib/ai-planner.ts        Provider requests and validated catalogue-based plans
+  lib/exercise-catalog.ts  Equipment, muscle and demonstration metadata
   lib/builtin-planner.ts   Offline rule-based planner
   lib/training.ts          3D exercise library and date helpers
   lib/storage.ts           localStorage persistence and backup validation

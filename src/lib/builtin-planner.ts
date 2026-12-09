@@ -1,52 +1,22 @@
-import { isDemoId, planSchema, type Plan, type PlanExercise, type Profile } from './plan';
-import { exercises as library, type Exercise } from './training';
+import {
+  isDemoId,
+  MAX_WORKOUTS,
+  planSchema,
+  type Plan,
+  type PlanExercise,
+  type Profile,
+} from './plan';
+import {
+  catalogExercise,
+  coverageExercises,
+  focusExerciseCount,
+  matchingExercises,
+} from './exercise-catalog';
+import { muscleNames } from './muscles';
+import { english, type Translate } from './i18n';
+import type { Exercise } from './training';
 
 const WEEKS = 8;
-
-const march: Exercise = {
-  id: 'march',
-  name: 'Marching in place',
-  group: 'Warm-up & cardio',
-  range: [20, 30],
-  equipment: 'None',
-  cue: 'Stand tall. Easy breathing.',
-  steps: [
-    'Stand tall with feet hip width apart, near a wall or chair if you want something to touch.',
-    'March on the spot, lifting each knee to a comfortable height and swinging your arms gently.',
-    'Keep the pace conversational. Count each step with the left foot.',
-  ],
-  avoid: 'Avoid rushing or lifting your knees higher than feels easy.',
-  swap: 'Walk gently on the spot if marching bothers your hips or knees.',
-};
-
-const byId = new Map<string, Exercise>([...library, march].map((e) => [e.id, e]));
-
-const has = (owned: Set<string>, ...ids: string[]) => ids.some((id) => owned.has(id));
-
-/** What each library exercise needs. Floor work needs no equipment at all. */
-const requirements: Record<string, (owned: Set<string>) => boolean> = {
-  squat: (o) => has(o, 'chair', 'bench', 'incline-bench'),
-  press: (o) => has(o, 'dumbbells') && has(o, 'bench', 'incline-bench'),
-  row: (o) => has(o, 'dumbbells') && has(o, 'incline-bench', 'bench'),
-  curl: (o) => has(o, 'dumbbells') && has(o, 'bench', 'incline-bench', 'chair'),
-  calf: (o) => has(o, 'support', 'wall'),
-  split: (o) => has(o, 'support', 'wall'),
-  pushup: (o) => has(o, 'wall'),
-  bridge: () => true,
-  heel: () => true,
-  bird: () => true,
-  march: () => true,
-};
-
-/** Exercises each area rules out. */
-const dropped: Record<string, string[]> = {
-  Knee: ['split'],
-  Shoulder: ['press', 'pushup'],
-  'Wrist / hand': ['pushup', 'bird'],
-  Hip: ['split'],
-  'Ankle / foot': ['calf', 'split'],
-  Elbow: ['curl'],
-};
 
 const injuryNotes: Record<string, string> = {
   'Lower back':
@@ -99,7 +69,8 @@ function repsFor(e: Exercise, profile: Profile): [number, number] {
   return [lo, hi];
 }
 
-function summaryFor(profile: Profile, areas: string[]) {
+export function describeBuiltinPlan(profile: Profile, days: number[], t: Translate = english) {
+  const areas = profile.injuries.map(({ area }) => area);
   const goals = profile.goals;
   const lead = goals.includes('Build muscle')
     ? 'Eight weeks of steady strength work, with repetitions towards the upper end of each range to build muscle.'
@@ -110,11 +81,25 @@ function summaryFor(profile: Profile, areas: string[]) {
         : goals.includes('Better balance and mobility')
           ? 'Eight weeks of controlled strength and balance work through comfortable ranges.'
           : 'Eight weeks of simple, full-body strength work you can do at home.';
-  const length = `Sessions fit about ${profile.minutes} minutes on ${profile.days.length} ${profile.days.length === 1 ? 'day' : 'days'} a week.`;
+  const length = t(
+    days.length === 1
+      ? 'Sessions fit about {minutes} minutes on {days} day a week.'
+      : 'Sessions fit about {minutes} minutes on {days} days a week.',
+    { minutes: profile.minutes, days: days.length },
+  );
   const care = areas.length
-    ? ` Exercises that tend to aggravate ${areas.join(', ').toLowerCase()} are left out.`
+    ? t('Exercises that tend to aggravate {areas} are left out.', {
+        areas: areas.map((area) => (t(area) === area ? area.toLowerCase() : t(area))).join(t(', ')),
+      })
     : '';
-  return `${lead} ${length}${care} Start light and build gradually.`;
+  return [t(lead), length, care, t('Start light and build gradually.')].filter(Boolean).join(' ');
+}
+
+export function describeBuiltinProgression(sets: PlanExercise['sets'], t: Translate = english) {
+  return t(
+    'Sets build from {start} to {max} over the plan. Once you reach the top of the rep range on every set for two sessions, with controlled movement and spare repetitions, use the smallest weight increase. Never increase weight and sets in the same session.',
+    sets,
+  );
 }
 
 function checkInLabel(areas: string[]) {
@@ -127,27 +112,39 @@ function checkInLabel(areas: string[]) {
 
 /** A deterministic, conservative plan from the user's equipment and limitations. Uses no AI. */
 export function buildPlan(profile: Profile): Plan {
-  const owned = new Set(profile.equipment);
   const areas = profile.injuries.map((i) => i.area);
-  const blocked = new Set(areas.flatMap((a) => dropped[a] ?? []));
-  const allowed = (id: string) => requirements[id](owned) && !blocked.has(id);
+  const candidates = matchingExercises(profile);
+  const eligible = new Set(candidates.map((exercise) => exercise.id));
+  const allowed = (id: string) => eligible.has(id);
 
   const days = [...new Set(profile.days)].sort((a, b) => a - b);
-  const count = Math.min(6, Math.max(4, Math.floor((profile.minutes - 5) / 5)));
+  const targets = profile.targetMuscles ?? [];
+  const count = targets.length
+    ? focusExerciseCount(profile.minutes)
+    : Math.min(6, Math.max(4, Math.floor((profile.minutes - 5) / 5)));
   const [listA, listB] = days.length >= 4 ? upperLower : fullBody;
+  const required = coverageExercises(targets, candidates);
+  const rotations = Math.max(2, Math.ceil(required.length / count));
+  if (rotations > MAX_WORKOUTS) {
+    throw new Error(
+      'Your schedule has too few exercise slots for these muscle targets. Allow more minutes per session or select fewer muscles.',
+    );
+  }
 
-  const pick = (priority: string[]) => {
-    const chosen: string[] = [];
+  const pick = (priority: string[], scheduled: string[]) => {
+    const chosen = [...scheduled];
     for (const id of [...priority, ...filler]) {
       if (chosen.length >= count) break;
       if (allowed(id) && !chosen.includes(id)) chosen.push(id);
     }
     return chosen;
   };
-  const a = pick(listA);
-  const b = pick(listB);
-  const sameWorkout = a.length === b.length && a.every((id, i) => id === b[i]);
-  const lists = sameWorkout ? [a] : [a, b];
+  const lists = Array.from({ length: rotations }, (_, i) =>
+    pick(
+      i % 2 === 0 ? listA : listB,
+      required.filter((_, priority) => priority % rotations === i).map((exercise) => exercise.id),
+    ),
+  ).filter((list, i, all) => all.findIndex((other) => other.join(',') === list.join(',')) === i);
 
   const base = sets[profile.experience];
   const cap = areas.includes('Lower back') ? 2 : 3;
@@ -159,26 +156,24 @@ export function buildPlan(profile: Profile): Plan {
 
   const used = [...new Set(lists.flat())];
   const planExercises: PlanExercise[] = used.map((id) => {
-    const e = byId.get(id)!;
+    const e = catalogExercise(id)!;
     let avoid = e.avoid;
-    let equipment = e.equipment;
     if (id === 'squat' && areas.includes('Knee'))
       avoid = `Use a higher seat so your knees bend less. ${avoid}`;
     if (id === 'row' && areas.includes('Shoulder'))
       avoid = `Use a light weight and a small range. ${avoid}`;
-    if (id === 'row' && !owned.has('incline-bench'))
-      equipment = 'Flat bench + two dumbbells (keep the load light)';
     return {
       id,
+      catalogId: id,
       name: e.name,
       demo: isDemoId(id) ? id : undefined,
       group: e.group,
-      equipment,
+      equipment: e.equipment,
       sets: { ...setRange },
       reps: repsFor(e, profile),
       perSide: e.side,
       weighted: e.weighted,
-      startKg: e.weighted ? kg : undefined,
+      startKg: e.requires?.some((group) => group.includes('dumbbells')) ? kg : undefined,
       restSec: e.weighted ? 90 : 60,
       cue: e.cue,
       steps: e.steps,
@@ -210,16 +205,21 @@ export function buildPlan(profile: Profile): Plan {
     source: 'builtin',
     createdAt: Date.now(),
     title: `Your ${WEEKS}-week home strength plan`,
-    summary: summaryFor({ ...profile, days }, areas),
+    summary: describeBuiltinPlan(profile, days),
     weeks: WEEKS,
     days,
     minutes: profile.minutes,
     exercises: planExercises,
     workouts: lists.map((ids, i) => ({
-      id: 'AB'[i],
-      name: `Workout ${'AB'[i]}`,
-      focus:
-        lists.length === 1
+      id: String.fromCharCode(65 + i),
+      name: `Workout ${String.fromCharCode(65 + i)}`,
+      focus: targets.length
+        ? muscleNames(
+            targets.filter((target) =>
+              ids.some((id) => catalogExercise(id)?.muscles.includes(target)),
+            ),
+          ).slice(0, 120)
+        : lists.length === 1
           ? 'Full body'
           : days.length >= 4
             ? ['Upper body and core', 'Lower body and core'][i]
@@ -227,7 +227,7 @@ export function buildPlan(profile: Profile): Plan {
       exerciseIds: ids,
     })),
     warmup,
-    progression: `Sets build from ${setRange.start} to ${setRange.max} over the plan. Once you reach the top of the rep range on every set for two sessions, with controlled movement and spare repetitions, use the smallest weight increase. Never increase weight and sets in the same session.`,
+    progression: describeBuiltinProgression(setRange),
     safety,
     checkInLabel: checkInLabel(areas),
   });

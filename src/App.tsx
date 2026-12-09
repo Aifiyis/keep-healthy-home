@@ -1,8 +1,10 @@
-import { lazy, Suspense, useEffect, useRef, useState } from 'react';
+import { useI18n } from './lib/i18n';
+import { lazy, Suspense, useEffect, useRef, useState, useSyncExternalStore } from 'react';
 // Only first-time visitors and people redoing setup need the wizard.
 const SetupWizard = lazy(() => import('./components/setup/SetupWizard'));
 import {
   Activity,
+  BookOpen,
   Check,
   ChevronRight,
   Dumbbell,
@@ -35,22 +37,42 @@ import TodayTab from './components/tabs/TodayTab';
 import PlanTab from './components/tabs/PlanTab';
 import MovesTab from './components/tabs/MovesTab';
 import ProgressTab from './components/tabs/ProgressTab';
+import CoursesPage from './components/tabs/CoursesPage';
 import ExerciseModal from './components/modals/ExerciseModal';
 import ReadyModal from './components/modals/ReadyModal';
 import FinishModal from './components/modals/FinishModal';
 import SettingsModal from './components/modals/SettingsModal';
 import ConfirmModal from './components/modals/ConfirmModal';
-type Tab = 'today' | 'plan' | 'moves' | 'progress';
 const tabs = [
-  { id: 'today' as Tab, label: 'Today', icon: House },
-  { id: 'plan' as Tab, label: 'Programme', icon: Dumbbell },
-  { id: 'moves' as Tab, label: 'Movement lab', icon: Activity },
-  { id: 'progress' as Tab, label: 'Your progress', icon: TrendingUp },
-];
+  { id: 'today', label: 'Today', short: 'Today', icon: House },
+  { id: 'plan', label: 'Programme', short: 'Plan', icon: Dumbbell },
+  { id: 'moves', label: 'Movement lab', short: 'Guides', icon: Activity },
+  { id: 'progress', label: 'Your progress', short: 'Progress', icon: TrendingUp },
+  { id: 'courses', label: 'Courses', short: 'Courses', icon: BookOpen },
+] as const;
+type Tab = Exclude<(typeof tabs)[number]['id'], 'courses'>;
 function exerciseRest(plan: Plan | undefined, id: string) {
   return (plan ?? classicPlan()).exercises.find((e) => e.id === id)?.restSec ?? 90;
 }
+function subscribeToHash(listener: () => void) {
+  window.addEventListener('hashchange', listener);
+  return () => window.removeEventListener('hashchange', listener);
+}
+
 export default function App() {
+  const showingCourses = useSyncExternalStore(subscribeToHash, () => location.hash === '#courses');
+  return (
+    <>
+      <div hidden={showingCourses}>
+        <WorkoutApp />
+      </div>
+      {showingCourses && <CoursesPage />}
+    </>
+  );
+}
+
+function WorkoutApp() {
+  const { t } = useI18n();
   const [data, setData] = useState<State | null>(null),
     [tab, setTab] = useState<Tab>('today'),
     [error, setError] = useState('');
@@ -255,7 +277,7 @@ export default function App() {
     return (
       <div className="loading">
         <LogoMark size={52} />
-        <p>Getting your training ready…</p>
+        <p>{t('Getting your training ready…')}</p>
       </div>
     );
   if (!d.plan || setupOpen)
@@ -285,23 +307,25 @@ export default function App() {
   return (
     <div className="app-shell">
       <aside className="sidebar">
-        <a className="brand" href={import.meta.env.BASE_URL} aria-label="Hermes Workout home">
+        <a className="brand" href={import.meta.env.BASE_URL} aria-label={t('Hermes Workout home')}>
           <LogoMark className="brand-symbol" size={40} />
           <span>
-            HERMES<span className="brand-sub">HOME STRENGTH, EVERY WEEK</span>
+            HERMES<span className="brand-sub">{t('HOME STRENGTH, EVERY WEEK')}</span>
           </span>
         </a>
-        <div className="sidebar-label">YOUR TRAINING SPACE</div>
+        <div className="sidebar-label">{t('YOUR TRAINING SPACE')}</div>
         <nav>
-          {tabs.map((t) => (
+          {tabs.map((item) => (
             <button
-              key={t.id}
-              className={tab === t.id ? 'active' : ''}
-              onClick={() => setTab(t.id)}
+              key={item.id}
+              className={tab === item.id ? 'active' : ''}
+              onClick={() =>
+                item.id === 'courses' ? (location.hash = 'courses') : setTab(item.id)
+              }
             >
-              <t.icon size={20} />
-              <span>{t.label}</span>
-              {tab === t.id && <span className="nav-dot" />}
+              <item.icon size={20} />
+              <span>{t(item.label)}</span>
+              {tab === item.id && <span className="nav-dot" />}
             </button>
           ))}
         </nav>
@@ -309,14 +333,14 @@ export default function App() {
           <div className="small-icon">
             <ShieldCheck size={20} />
           </div>
-          <strong>Consistency over intensity.</strong>
-          <p>Strong enough for the life you love. One session at a time.</p>
+          <strong>{t('Consistency over intensity.')}</strong>
+          <p>{t('Strong enough for the life you love. One session at a time.')}</p>
         </div>
         <button className="profile" onClick={() => setShowSettings(true)}>
           <span className="avatar">{initials(d?.name)}</span>
           <div>
-            <strong>{d?.name || 'Your profile'}</strong>
-            <span>Your personal programme</span>
+            <strong>{d?.name || t('Your profile')}</strong>
+            <span>{t('Your personal programme')}</span>
           </div>
           <Settings size={18} />
         </button>
@@ -328,16 +352,16 @@ export default function App() {
             <b>HERMES</b>
           </div>
           <div className="breadcrumb">
-            Your training <ChevronRight size={13} />{' '}
-            <span>{tabs.find((t) => t.id === tab)?.label}</span>
+            {t('Your training')} <ChevronRight size={13} />{' '}
+            <span>{t(tabs.find((item) => item.id === tab)?.label ?? '')}</span>
           </div>
-          <div className="sync-state" title="Your log is stored only in this browser">
+          <div className="sync-state" title={t('Your log is stored only in this browser')}>
             <HardDrive size={15} />
-            <span>Saved on this device</span>
+            <span>{t('Saved on this device')}</span>
           </div>
           <button
             className="icon-button"
-            aria-label="Settings"
+            aria-label={t('Settings')}
             onClick={() => setShowSettings(true)}
           >
             <Settings size={19} />
@@ -348,8 +372,8 @@ export default function App() {
             <div className="error-banner">
               <Info size={18} />
               <div>
-                {error} <button onClick={() => downloadBackup(d)}>Export backup</button>{' '}
-                <button onClick={() => setError('')}>Dismiss</button>
+                {t(error)} <button onClick={() => downloadBackup(d)}>{t('Export backup')}</button>{' '}
+                <button onClick={() => setError('')}>{t('Dismiss')}</button>
               </div>
             </div>
           )}
@@ -420,24 +444,20 @@ export default function App() {
             />
           )}
           <footer className="page-footer">
-            <span>HERMES WORKOUT · OPEN SOURCE · YOUR DATA STAYS ON THIS DEVICE</span>
-            <span>One session at a time.</span>
+            <span>{t('HERMES WORKOUT · OPEN SOURCE · YOUR DATA STAYS ON THIS DEVICE')}</span>
+            <span>{t('One session at a time.')}</span>
           </footer>
         </main>
       </div>
       <nav className="mobile-nav">
-        {tabs.map((t) => (
-          <button className={tab === t.id ? 'active' : ''} key={t.id} onClick={() => setTab(t.id)}>
-            <t.icon size={21} />
-            <span>
-              {t.id === 'plan'
-                ? 'Plan'
-                : t.id === 'moves'
-                  ? '3D guides'
-                  : t.id === 'progress'
-                    ? 'Progress'
-                    : 'Today'}
-            </span>
+        {tabs.map((item) => (
+          <button
+            className={tab === item.id ? 'active' : ''}
+            key={item.id}
+            onClick={() => (item.id === 'courses' ? (location.hash = 'courses') : setTab(item.id))}
+          >
+            <item.icon size={21} />
+            <span>{t(item.short)}</span>
           </button>
         ))}
       </nav>
@@ -448,19 +468,19 @@ export default function App() {
             <strong>
               {rest
                 ? `${Math.floor(rest / 60)}:${String(rest % 60).padStart(2, '0')}`
-                : 'Ready when you are'}
+                : t('Ready when you are')}
             </strong>
-            <span>{rest ? 'REST · BREATHE & RECOVER' : 'Rest longer if you need to'}</span>
+            <span>{t(rest ? 'REST · BREATHE & RECOVER' : 'Rest longer if you need to')}</span>
           </div>
           <button
-            aria-label="Add 30 seconds rest"
+            aria-label={t('Add 30 seconds rest')}
             onClick={() => setRestEnd(Math.max(Date.now(), restEnd) + 30000)}
           >
             +30s
           </button>
           <button
             className="icon-button"
-            aria-label="Dismiss rest timer"
+            aria-label={t('Dismiss rest timer')}
             onClick={() => setRestEnd(0)}
           >
             <X size={18} />
@@ -470,7 +490,7 @@ export default function App() {
       {toast && (
         <div className="toast" role="status">
           <Check size={18} />
-          {toast}
+          {t(toast)}
         </div>
       )}
       {modal && <ExerciseModal exercise={modal} onClose={() => setModal(null)} />}
@@ -558,7 +578,7 @@ export default function App() {
       )}
       {confirmReset && (
         <ConfirmModal
-          title="Reset all data?"
+          title={t('Reset all data?')}
           body="This permanently clears every session, walk and setting stored in this browser. Export a backup first if you want to keep them."
           confirmLabel="Reset"
           onCancel={() => setConfirmReset(false)}

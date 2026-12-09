@@ -1,3 +1,4 @@
+import { useI18n } from '../lib/i18n';
 import { useEffect, useRef, useState } from 'react';
 import * as THREE from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
@@ -202,6 +203,7 @@ export default function MovementDemo({
   exercise: string;
   compact?: boolean;
 }) {
+  const { t } = useI18n();
   const host = useRef<HTMLDivElement>(null),
     engine = useRef<Engine>({ playing: true, speed: 1, time: 0, side: 'right', focus: false });
   const [playing, setPlaying] = useState(true),
@@ -694,17 +696,17 @@ export default function MovementDemo({
       {!compact && (
         <div className="trainer-top">
           <span>
-            <i /> INTERACTIVE 3D
+            <i /> {t('INTERACTIVE 3D')}
           </span>
-          <span>{software ? 'COMPATIBILITY VIEW' : 'HUMAN MOTION STUDIO'}</span>
+          <span>{t(software ? 'COMPATIBILITY VIEW' : 'HUMAN MOTION STUDIO')}</span>
         </div>
       )}
       <div className="trainer-stage" ref={host} />
       {status && (
         <div className="trainer-status" role="status">
-          <span>{status}</span>
+          <span>{t(status)}</span>
           {!status.startsWith('Loading') && (
-            <button onClick={() => setRetry((n) => n + 1)}>Reload trainer</button>
+            <button onClick={() => setRetry((n) => n + 1)}>{t('Reload trainer')}</button>
           )}
         </div>
       )}
@@ -712,17 +714,17 @@ export default function MovementDemo({
         <>
           <div className="trainer-stage-footer">
             <span>
-              <Rotate3D size={14} /> Drag to orbit · pinch to zoom
+              <Rotate3D size={14} /> {t('Drag to orbit · pinch to zoom')}
             </span>
             <div>
-              <button aria-label="Zoom in" onClick={() => engine.current.zoom?.(0.88)}>
+              <button aria-label={t('Zoom in')} onClick={() => engine.current.zoom?.(0.88)}>
                 <ZoomIn size={17} />
               </button>
-              <button aria-label="Zoom out" onClick={() => engine.current.zoom?.(1.14)}>
+              <button aria-label={t('Zoom out')} onClick={() => engine.current.zoom?.(1.14)}>
                 <ZoomOut size={17} />
               </button>
               <button
-                aria-label="Reset camera"
+                aria-label={t('Reset camera')}
                 onClick={() => {
                   engine.current.camera?.('Angle');
                   setView('Angle');
@@ -735,17 +737,19 @@ export default function MovementDemo({
           <div className="trainer-panel">
             <div className="trainer-phase">
               <span className="trainer-phase-number">
-                {phase === 0 ? '02' : phase === 2 ? 'HOLD' : '01'}
+                {phase === 0 ? '02' : phase === 2 ? t('HOLD') : '01'}
               </span>
               <strong>
-                {phase === 2
-                  ? 'Hold gently for 3 seconds'
-                  : (phases[exercise] || phases.squat)[phase]}
+                {t(
+                  phase === 2
+                    ? 'Hold gently for 3 seconds'
+                    : (phases[exercise] || phases.squat)[phase],
+                )}
               </strong>
-              <span>CONTROLLED PACE</span>
+              <span>{t('CONTROLLED PACE')}</span>
             </div>
             <label className="trainer-timeline">
-              <span className="sr-only">Movement timeline</span>
+              <span className="sr-only">{t('Movement timeline')}</span>
               <input
                 type="range"
                 min="0"
@@ -763,7 +767,7 @@ export default function MovementDemo({
             <div className="trainer-controls">
               <button
                 className="trainer-play"
-                aria-label={playing ? 'Pause animation' : 'Play animation'}
+                aria-label={t(playing ? 'Pause animation' : 'Play animation')}
                 onClick={() => {
                   engine.current.playing = !playing;
                   setPlaying(!playing);
@@ -772,7 +776,7 @@ export default function MovementDemo({
                 {playing ? <Pause size={17} /> : <Play size={17} />} {playing ? 'Pause' : 'Play'}
               </button>
               <label className="trainer-speed">
-                <span className="sr-only">Playback speed</span>
+                <span className="sr-only">{t('Playback speed')}</span>
                 <select
                   value={speed}
                   onChange={(ev) => {
@@ -783,10 +787,10 @@ export default function MovementDemo({
                 >
                   <option value={0.25}>0.25×</option>
                   <option value={0.5}>0.5×</option>
-                  <option value={1}>1× speed</option>
+                  <option value={1}>{t('1× speed')}</option>
                 </select>
               </label>
-              <div className="trainer-views" role="group" aria-label="Camera angle">
+              <div className="trainer-views" role="group" aria-label={t('Camera angle')}>
                 {['Front', 'Side', 'Angle'].map((v) => (
                   <button
                     key={v}
@@ -796,7 +800,7 @@ export default function MovementDemo({
                       setView(v);
                     }}
                   >
-                    {v}
+                    {t(v)}
                   </button>
                 ))}
               </div>
@@ -809,7 +813,7 @@ export default function MovementDemo({
                   setFocus(!focus);
                 }}
               >
-                <i className={focus ? 'on' : ''} /> Focus areas
+                <i className={focus ? 'on' : ''} /> {t('Focus areas')}
               </button>
               {unilateral.includes(exercise) && (
                 <button
@@ -819,14 +823,15 @@ export default function MovementDemo({
                     engine.current.side = s;
                   }}
                 >
-                  Showing {side} side ↔
+                  {t('Showing {side} side ↔', { side: t(side) })}
                 </button>
               )}
-              <span>{focus ? focusLabels[exercise] : 'Move within your comfortable range'}</span>
+              <span>{t(focus ? focusLabels[exercise] : 'Move within your comfortable range')}</span>
             </div>
             <p className="trainer-caption">
-              Illustrative motion, not a technique assessment. Focus colours show broad body
-              regions, not measured muscle activity.
+              {t(
+                'Illustrative motion, not a technique assessment. Focus colours show broad body regions, not measured muscle activity.',
+              )}
             </p>
           </div>
         </>

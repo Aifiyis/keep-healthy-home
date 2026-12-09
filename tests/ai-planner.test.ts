@@ -1,5 +1,10 @@
 import { describe, expect, it } from 'vitest';
-import { normaliseAiPlan, type AiPlan } from '../src/lib/ai-planner';
+import {
+  normaliseAiPlan,
+  plannerPrompt,
+  validateGeneratedPlan,
+  type AiPlan,
+} from '../src/lib/ai-planner';
 import { planSchema, type Profile } from '../src/lib/plan';
 
 const profile: Profile = {
@@ -146,5 +151,64 @@ describe('normaliseAiPlan', () => {
     expect(plan.summary.length).toBeLessThanOrEqual(800);
     expect(plan.exercises).toHaveLength(1);
     expect(planSchema.safeParse(plan).success).toBe(true);
+  });
+});
+
+describe('muscle-aware AI planning', () => {
+  const targeted: Profile = {
+    ...profile,
+    equipment: ['cable', 'rope'],
+    targetMuscles: ['shoulders'],
+  };
+  const facePull = exercise({ id: 'face-pull', libraryId: 'wc-cable-face-pull' });
+  const workout = { id: 'A', name: 'Workout A', focus: 'Shoulders', exerciseIds: ['face-pull'] };
+
+  it('includes target muscles and only eligible catalogue movements in the prompt', () => {
+    const prompt = plannerPrompt(targeted);
+    expect(prompt).toContain('required muscle across the actual workout exerciseIds: shoulders');
+    expect(prompt).toContain('- wc-cable-face-pull:');
+    expect(prompt).not.toContain('- press:');
+    expect(plannerPrompt({ ...targeted, equipment: ['cable'] })).not.toContain(
+      '- wc-cable-face-pull:',
+    );
+  });
+
+  it('keeps the selected schedule and uses the matched movement and equipment', () => {
+    const plan = validateGeneratedPlan(
+      raw({ days: [5], exercises: [facePull], workouts: [workout] }),
+      targeted,
+      'deepseek',
+    );
+    expect(plan.days).toEqual([1, 3]);
+    expect(plan.provider).toBe('deepseek');
+    expect(plan.workouts[0].exerciseIds).toEqual(['wc-cable-face-pull']);
+    expect(plan.exercises[0]).toMatchObject({
+      name: 'Cable face pull',
+      equipment: 'Cable machine + rope attachment',
+    });
+    expect(plan.exercises[0].startKg).toBeUndefined();
+  });
+
+  it('rejects a video movement when its attachment is missing', () => {
+    expect(() =>
+      validateGeneratedPlan(
+        raw({ exercises: [facePull], workouts: [workout] }),
+        { ...targeted, equipment: ['cable'] },
+        'openai',
+      ),
+    ).toThrow('unavailable exercise');
+  });
+
+  it('does not count an exercise unless it appears in a workout', () => {
+    expect(() =>
+      validateGeneratedPlan(
+        raw({
+          exercises: [facePull, exercise({ id: 'bridge', libraryId: 'bridge' })],
+          workouts: [{ ...workout, exerciseIds: ['bridge'] }],
+        }),
+        targeted,
+        'google',
+      ),
+    ).toThrow('left out Shoulders');
   });
 });

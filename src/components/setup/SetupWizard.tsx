@@ -1,3 +1,4 @@
+import { useI18n } from '../../lib/i18n';
 import { LogoMark } from '../Logo';
 import {
   ArrowLeft,
@@ -11,8 +12,12 @@ import {
   X,
 } from 'lucide-react';
 import { useEffect, useId, useRef, useState, type ReactNode } from 'react';
-import { getApiKey, setApiKey } from '../../lib/api-key';
-import { buildPlan } from '../../lib/builtin-planner';
+import { getApiKey, getLocalOpenAiUrl, setApiKey, setLocalOpenAiUrl } from '../../lib/api-key';
+import { buildPlan, describeBuiltinPlan } from '../../lib/builtin-planner';
+import { catalogExercise, planMuscles } from '../../lib/exercise-catalog';
+import { LOCAL_OPENAI_URL_ERROR, localOpenAiEndpoint } from '../../lib/local-openai';
+import { muscleNames, type Muscle } from '../../lib/muscles';
+import { PROVIDERS, PROVIDER_IDS, type Provider } from '../../lib/providers';
 import { releasePhoto, preparePhoto, type Photo } from '../../lib/photos';
 import {
   EQUIPMENT,
@@ -24,6 +29,8 @@ import {
   type Plan,
   type Profile,
 } from '../../lib/plan';
+import MusclePicker from './MusclePicker';
+import LanguageSelect from '../LanguageSelect';
 import './setup.css';
 
 type Props = {
@@ -84,6 +91,7 @@ function PhotoPicker({
   onChange: (next: Photo[]) => void;
   capture?: boolean;
 }) {
+  const { t } = useI18n();
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState('');
   const inputId = useId();
@@ -98,7 +106,7 @@ function PhotoPicker({
     const problems: string[] = [];
     for (const file of Array.from(files)) {
       if (next.length >= max) {
-        problems.push(`Only ${max} photos can be added.`);
+        problems.push(t('Only {count} photos can be added.', { count: max }));
         break;
       }
       try {
@@ -121,7 +129,7 @@ function PhotoPicker({
             <button
               type="button"
               className="setup-thumb-remove"
-              aria-label={`Remove ${label.toLowerCase()} ${i + 1}`}
+              aria-label={t('Remove {photo} {index}', { photo: label, index: i + 1 })}
               onClick={() => {
                 releasePhoto(p);
                 onChange(photos.filter((x) => x !== p));
@@ -138,7 +146,7 @@ function PhotoPicker({
             ) : (
               <Camera aria-hidden="true" />
             )}
-            <span>{busy ? 'Resizing…' : 'Add photo'}</span>
+            <span>{t(busy ? 'Resizing…' : 'Add photo')}</span>
             <input
               id={inputId}
               type="file"
@@ -157,7 +165,7 @@ function PhotoPicker({
       <p className="small muted">{hint}</p>
       {error && (
         <p className="setup-error" role="alert">
-          {error}
+          {t(error)}
         </p>
       )}
     </div>
@@ -171,6 +179,7 @@ export default function SetupWizard({
   onKeepClassic,
   onCancel,
 }: Props) {
+  const { locale, t } = useI18n();
   const init = initialProfile;
   const [step, setStep] = useState(0);
   const [error, setError] = useState('');
@@ -194,12 +203,16 @@ export default function SetupWizard({
 
   const [days, setDays] = useState<number[]>(init?.days ?? [1, 3, 5]);
   const [minutes, setMinutes] = useState(init?.minutes ?? 30);
+  const [targetMuscles, setTargetMuscles] = useState<Muscle[]>(init?.targetMuscles ?? []);
 
   const [bodyPhotos, setBodyPhotos] = useState<Photo[]>([]);
   const [equipmentPhotos, setEquipmentPhotos] = useState<Photo[]>([]);
 
-  const [key, setKey] = useState(() => getApiKey() ?? '');
-  const [remember, setRemember] = useState(() => !!getApiKey());
+  const [provider, setProvider] = useState<Provider>('anthropic');
+  const [model, setModel] = useState<string>(PROVIDERS.anthropic.model);
+  const [localProxyUrl, setLocalProxyUrl] = useState(getLocalOpenAiUrl);
+  const [key, setKey] = useState(() => getApiKey('anthropic') ?? '');
+  const [remember, setRemember] = useState(() => !!getApiKey('anthropic'));
   const [showKey, setShowKey] = useState(false);
   const [generating, setGenerating] = useState(false);
   const [progress, setProgress] = useState(0);
@@ -251,6 +264,7 @@ export default function SetupWizard({
       equipmentNotes: equipmentNotes.trim() || undefined,
       days: [...days].sort((a, b) => a - b),
       minutes,
+      targetMuscles,
     });
     return result.success
       ? { profile: result.data }
@@ -296,25 +310,47 @@ export default function SetupWizard({
 
   const useBuiltin = () =>
     withProfile((profile) => {
-      setPlan(buildPlan(profile));
-      go(6);
+      try {
+        setPlan(buildPlan(profile));
+        go(6);
+      } catch (e) {
+        setError(e instanceof Error ? e.message : 'Could not build your plan.');
+      }
     });
 
-  const useClaude = () => {
+  const chooseProvider = (nextProvider: Provider) => {
+    const saved = getApiKey(nextProvider);
+    setProvider(nextProvider);
+    setModel(PROVIDERS[nextProvider].model);
+    setKey(saved ?? '');
+    setRemember(!!saved);
+    setShowKey(false);
+    setError('');
+  };
+
+  const useAi = () => {
     const trimmed = key.trim();
-    if (!trimmed) return setError('Paste your Anthropic API key to plan with Claude.');
+    if (!trimmed) return setError('Paste the API key for your selected provider.');
+    if (!model.trim() || model.trim().length > 160) return setError('Enter a valid model ID.');
+    const apiUrl = provider === 'openai-local' ? localOpenAiEndpoint(localProxyUrl) : undefined;
+    if (provider === 'openai-local' && !apiUrl) return setError(LOCAL_OPENAI_URL_ERROR);
     withProfile((profile) => {
-      setApiKey(remember ? trimmed : null);
+      setApiKey(provider, remember ? trimmed : null);
+      if (apiUrl) setLocalOpenAiUrl(localProxyUrl);
       const controller = new AbortController();
       abort.current = controller;
       setError('');
       setProgress(0);
       setGenerating(true);
-      // The Anthropic SDK is only downloaded when someone actually plans with Claude.
+      // Load the AI client only when a model is requested.
       import('../../lib/ai-planner')
         .then(({ generatePlan }) =>
           generatePlan({
             apiKey: trimmed,
+            apiUrl,
+            provider,
+            locale,
+            model: model.trim(),
             profile,
             bodyPhotos,
             equipmentPhotos,
@@ -322,6 +358,7 @@ export default function SetupWizard({
           }),
         )
         .then((p) => {
+          if (controller.signal.aborted) return;
           setPlan(p);
           go(6);
         })
@@ -330,8 +367,10 @@ export default function SetupWizard({
           setError(e instanceof Error ? e.message : 'Something went wrong. Please try again.');
         })
         .finally(() => {
-          if (abort.current === controller) abort.current = null;
-          setGenerating(false);
+          if (abort.current === controller) {
+            abort.current = null;
+            setGenerating(false);
+          }
         });
     });
   };
@@ -343,6 +382,7 @@ export default function SetupWizard({
   };
 
   const reviewProfile = step === 6 ? buildProfile().profile : undefined;
+  const covered = step === 6 && plan ? planMuscles(plan) : undefined;
 
   return (
     <div className="setup" role="dialog" aria-modal="true" aria-labelledby="setup-title">
@@ -351,9 +391,11 @@ export default function SetupWizard({
           <span className="setup-brand">
             <LogoMark size={28} />
             <span className="eyebrow">
-              HERMES · STEP {step + 1} OF {STEPS.length}
+              {t('HERMES · STEP')} {step + 1} {t('OF')} {STEPS.length}
             </span>
           </span>
+          <LanguageSelect />
+          {!onCancel && <a href="#courses">{t('Courses')}</a>}
           {onCancel && (
             <button
               type="button"
@@ -361,11 +403,11 @@ export default function SetupWizard({
               onClick={onCancel}
               disabled={generating}
             >
-              Cancel
+              {t('Cancel')}
             </button>
           )}
         </div>
-        <ol className="setup-progress" aria-label="Progress">
+        <ol className="setup-progress" aria-label={t('Progress')}>
           {STEPS.map((label, i) => (
             <li
               key={label}
@@ -373,7 +415,7 @@ export default function SetupWizard({
               data-state={i < step ? 'done' : i === step ? 'now' : 'todo'}
             >
               <span className="setup-bar" />
-              <span className="setup-step-label">{label}</span>
+              <span className="setup-step-label">{t(label)}</span>
             </li>
           ))}
         </ol>
@@ -383,28 +425,29 @@ export default function SetupWizard({
         {step === 0 && (
           <section className="setup-section">
             <h1 id="setup-title" ref={heading} tabIndex={-1}>
-              Let&apos;s build your plan.
+              {t("Let's build your plan.")}
             </h1>
             <p className="muted">
-              A few questions so your programme fits your body, injuries, equipment and schedule.
-              Your answers stay on this device unless you choose to plan with Claude.
+              {t(
+                'A few questions so your programme fits your body, injuries, equipment and schedule. Your answers stay on this device until you request an AI plan.',
+              )}
             </p>
             {hasExistingLog && onKeepClassic && (
               <div className="card setup-keep">
                 <div>
-                  <strong>Already training here?</strong>
+                  <strong>{t('Already training here?')}</strong>
                   <p className="small muted">
-                    Keep your current programme and your logged sessions as they are.
+                    {t('Keep your current programme and your logged sessions as they are.')}
                   </p>
                 </div>
                 <button type="button" className="secondary" onClick={onKeepClassic}>
-                  Keep my current programme
+                  {t('Keep my current programme')}
                 </button>
               </div>
             )}
             <div className="setup-grid">
               <label className="setup-wide">
-                Name (optional)
+                {t('Name (optional)')}
                 <input
                   value={name}
                   maxLength={60}
@@ -413,45 +456,45 @@ export default function SetupWizard({
                 />
               </label>
               <label>
-                Age
+                {t('Age')}
                 <input
                   inputMode="numeric"
                   value={age}
                   onChange={(e) => setAge(e.target.value)}
-                  placeholder="e.g. 42"
+                  placeholder={t('e.g. 42')}
                 />
               </label>
               <label>
-                Sex (optional)
+                {t('Sex (optional)')}
                 <select value={sex} onChange={(e) => setSex(e.target.value)}>
-                  <option value="">Not set</option>
-                  <option value="female">Female</option>
-                  <option value="male">Male</option>
-                  <option value="other">Other</option>
-                  <option value="unspecified">Prefer not to say</option>
+                  <option value="">{t('Not set')}</option>
+                  <option value="female">{t('Female')}</option>
+                  <option value="male">{t('Male')}</option>
+                  <option value="other">{t('Other')}</option>
+                  <option value="unspecified">{t('Prefer not to say')}</option>
                 </select>
               </label>
               <label>
-                Height (cm)
+                {t('Height (cm)')}
                 <input
                   inputMode="decimal"
                   value={height}
                   onChange={(e) => setHeight(e.target.value)}
-                  placeholder="e.g. 172"
+                  placeholder={t('e.g. 172')}
                 />
               </label>
               <label>
-                Weight (kg)
+                {t('Weight (kg)')}
                 <input
                   inputMode="decimal"
                   value={weight}
                   onChange={(e) => setWeight(e.target.value)}
-                  placeholder="e.g. 70"
+                  placeholder={t('e.g. 70')}
                 />
               </label>
             </div>
             <fieldset className="setup-fieldset">
-              <legend>Your training experience</legend>
+              <legend>{t('Your training experience')}</legend>
               <div className="setup-options">
                 {EXPERIENCE.map((o) => (
                   <label key={o.id} className="setup-option">
@@ -462,19 +505,19 @@ export default function SetupWizard({
                       onChange={() => setExperience(o.id)}
                     />
                     <span>
-                      <strong>{o.label}</strong>
-                      <small>{o.hint}</small>
+                      <strong>{t(o.label)}</strong>
+                      <small>{t(o.hint)}</small>
                     </span>
                   </label>
                 ))}
               </div>
             </fieldset>
             <fieldset className="setup-fieldset">
-              <legend>Goals (pick any)</legend>
+              <legend>{t('Goals (pick any)')}</legend>
               <div className="setup-chips">
                 {GOALS.map((g) => (
                   <Chip key={g} on={goals.includes(g)} onClick={() => setGoals(toggle(goals, g))}>
-                    {g}
+                    {t(g)}
                   </Chip>
                 ))}
               </div>
@@ -485,15 +528,18 @@ export default function SetupWizard({
         {step === 1 && (
           <section className="setup-section">
             <h2 id="setup-title" ref={heading} tabIndex={-1}>
-              Body photos (optional)
+              {t('Body photos (optional)')}
             </h2>
             <p className="muted">
-              Up to three photos (front, side and back work well) give Claude general posture and
-              build context. They are never required.
+              {t(
+                'Up to three photos (front, side and back work well) give supported models general posture and build context. They are never required.',
+              )}
             </p>
             <PhotoPicker
-              label="Body photo"
-              hint="Photos are resized on this device, sent only with your AI plan request to Anthropic using your key, and never saved by this app."
+              label={t('Body photo')}
+              hint={t(
+                'The app resizes photos on this device and sends them only when you request a plan from a provider that supports images.',
+              )}
               max={3}
               photos={bodyPhotos}
               onChange={setBodyPhotos}
@@ -505,14 +551,16 @@ export default function SetupWizard({
         {step === 2 && (
           <section className="setup-section">
             <h2 id="setup-title" ref={heading} tabIndex={-1}>
-              Injuries and limitations
+              {t('Injuries and limitations')}
             </h2>
             <div className="setup-callout" role="note">
-              <strong>Not medical advice.</strong> Get clearance from a doctor or physiotherapist
-              before starting if you have a recent injury, surgery, pregnancy or a heart condition.
+              <strong>{t('Not medical advice.')}</strong>{' '}
+              {t(
+                'Get clearance from a doctor or physiotherapist before starting if you have a recent injury, surgery, pregnancy or a heart condition.',
+              )}
             </div>
             <fieldset className="setup-fieldset">
-              <legend>Anything that bothers you? (pick any)</legend>
+              <legend>{t('Anything that bothers you? (pick any)')}</legend>
               <div className="setup-chips">
                 {INJURY_AREAS.map((a) => (
                   <Chip
@@ -525,14 +573,15 @@ export default function SetupWizard({
                       })
                     }
                   >
-                    {a}
+                    {t(a)}
                   </Chip>
                 ))}
               </div>
             </fieldset>
             {INJURY_AREAS.filter((a) => a in injuries).map((a) => (
               <label key={a}>
-                {a}: what happens, and what makes it worse?
+                {a}
+                {t(': what happens, and what makes it worse?')}
                 <textarea
                   maxLength={500}
                   value={injuries[a]}
@@ -541,7 +590,7 @@ export default function SetupWizard({
               </label>
             ))}
             <label>
-              Anything else we should know about your health
+              {t('Anything else we should know about your health')}
               <textarea
                 maxLength={1000}
                 value={healthNotes}
@@ -554,10 +603,10 @@ export default function SetupWizard({
         {step === 3 && (
           <section className="setup-section">
             <h2 id="setup-title" ref={heading} tabIndex={-1}>
-              What do you have at home?
+              {t('What do you have at home?')}
             </h2>
             <fieldset className="setup-fieldset">
-              <legend>Equipment checklist</legend>
+              <legend>{t('Equipment checklist')}</legend>
               <div className="setup-chips">
                 {EQUIPMENT.map((e) => (
                   <Chip
@@ -565,39 +614,41 @@ export default function SetupWizard({
                     on={equipment.includes(e.id)}
                     onClick={() => setEquipment(toggle(equipment, e.id))}
                   >
-                    {e.label}
+                    {t(e.label)}
                   </Chip>
                 ))}
               </div>
               <p className="small muted">
-                Floor and bodyweight exercises need nothing, so leave blank if you have none.
+                {t('Floor and bodyweight exercises need nothing, so leave blank if you have none.')}
               </p>
             </fieldset>
             {equipment.includes('dumbbells') && (
               <label className="setup-narrow">
-                Heaviest dumbbell (kg each)
+                {t('Heaviest dumbbell (kg each)')}
                 <input
                   inputMode="decimal"
                   value={maxKg}
                   onChange={(e) => setMaxKg(e.target.value)}
-                  placeholder="e.g. 12"
+                  placeholder={t('e.g. 12')}
                 />
               </label>
             )}
             <label>
-              Equipment notes
+              {t('Equipment notes')}
               <textarea
                 maxLength={500}
                 value={equipmentNotes}
                 onChange={(e) => setEquipmentNotes(e.target.value)}
-                placeholder="Adjustable dumbbells up to 20 kg, a sofa instead of a bench…"
+                placeholder={t('Adjustable dumbbells up to 20 kg, a sofa instead of a bench…')}
               />
             </label>
             <div>
-              <h3>Equipment photos (optional)</h3>
+              <h3>{t('Equipment photos (optional)')}</h3>
               <PhotoPicker
-                label="Equipment photo"
-                hint="Claude uses these to see what you have. They are resized here and sent only with your AI plan request."
+                label={t('Equipment photo')}
+                hint={t(
+                  'Supported models use these for context. Confirm every available item in the equipment checklist.',
+                )}
                 max={4}
                 photos={equipmentPhotos}
                 onChange={setEquipmentPhotos}
@@ -609,23 +660,25 @@ export default function SetupWizard({
         {step === 4 && (
           <section className="setup-section">
             <h2 id="setup-title" ref={heading} tabIndex={-1}>
-              When can you train?
+              {t('When can you train?')}
             </h2>
             <fieldset className="setup-fieldset">
-              <legend>Training days</legend>
+              <legend>{t('Training days')}</legend>
               <div className="setup-chips">
                 {WEEK_ORDER.map((d) => (
                   <Chip key={d} on={days.includes(d)} onClick={() => setDays(toggle(days, d))}>
-                    {DAY_NAMES[d]}
+                    {t(DAY_NAMES[d])}
                   </Chip>
                 ))}
               </div>
               <p className="small muted">
-                Two or three days a week is plenty to start. Leave a rest day between sessions.
+                {t(
+                  'Two or three days a week is plenty to start. Leave a rest day between sessions.',
+                )}
               </p>
             </fieldset>
             <label>
-              Minutes per session: <output>{minutes}</output>
+              {t('Minutes per session:')} <output>{minutes}</output>
               <input
                 type="range"
                 min={15}
@@ -635,26 +688,80 @@ export default function SetupWizard({
                 onChange={(e) => setMinutes(Number(e.target.value))}
               />
             </label>
+            <MusclePicker
+              selected={targetMuscles}
+              onToggle={(muscle) => setTargetMuscles(toggle(targetMuscles, muscle))}
+              profile={{
+                equipment,
+                experience: experience || 'new',
+                injuries: Object.keys(injuries).map((area) => ({ area })),
+              }}
+            />
           </section>
         )}
 
         {step === 5 && (
           <section className="setup-section">
             <h2 id="setup-title" ref={heading} tabIndex={-1}>
-              Build your plan
+              {t('Build your plan')}
             </h2>
             <div className="setup-plans">
               <article className="card setup-plan-card">
                 <div className="setup-plan-head">
                   <Sparkles aria-hidden="true" />
-                  <h3>Plan with Claude</h3>
+                  <h3>{t('Plan with AI')}</h3>
                 </div>
                 <p className="small muted">
-                  Personalised to your injuries, equipment and photos. Typically a few cents per
-                  plan, billed to your own Anthropic account.
+                  {t(
+                    'Personalised to your schedule, muscle targets, equipment and limitations. Your provider bills your account for requests.',
+                  )}
                 </p>
                 <label>
-                  Anthropic API key
+                  {t('Model provider')}
+                  <select
+                    value={provider}
+                    onChange={(e) => chooseProvider(e.target.value as Provider)}
+                    disabled={generating}
+                  >
+                    {PROVIDER_IDS.map((id) => (
+                      <option key={id} value={id}>
+                        {t(PROVIDERS[id].label)}
+                      </option>
+                    ))}
+                  </select>
+                </label>
+                {provider === 'openai-local' && (
+                  <label>
+                    {t('API URL')}
+                    <input
+                      type="url"
+                      value={localProxyUrl}
+                      onChange={(e) => setLocalProxyUrl(e.target.value)}
+                      placeholder="http://127.0.0.1:3000/v1"
+                      autoComplete="off"
+                      spellCheck={false}
+                      maxLength={500}
+                      disabled={generating}
+                    />
+                    <span className="small muted">
+                      {t(
+                        'Enter the local API base URL or the full Chat Completions URL. Hermes saves the address in this browser.',
+                      )}
+                    </span>
+                  </label>
+                )}
+                <label>
+                  {t('Model ID')}
+                  <input
+                    value={model}
+                    onChange={(e) => setModel(e.target.value)}
+                    maxLength={160}
+                    spellCheck={false}
+                    disabled={generating}
+                  />
+                </label>
+                <label>
+                  {t('API key')}
                   <span className="setup-key">
                     <input
                       type={showKey ? 'text' : 'password'}
@@ -662,13 +769,17 @@ export default function SetupWizard({
                       onChange={(e) => setKey(e.target.value)}
                       autoComplete="off"
                       spellCheck={false}
-                      placeholder="sk-ant-…"
+                      placeholder={t(
+                        provider === 'openai-local'
+                          ? 'Paste the key configured in your proxy'
+                          : 'Paste your API key',
+                      )}
                       disabled={generating}
                     />
                     <button
                       type="button"
                       className="secondary"
-                      aria-label={showKey ? 'Hide API key' : 'Show API key'}
+                      aria-label={t(showKey ? 'Hide API key' : 'Show API key')}
                       aria-pressed={showKey}
                       onClick={() => setShowKey(!showKey)}
                     >
@@ -680,54 +791,66 @@ export default function SetupWizard({
                     </button>
                   </span>
                 </label>
-                <a
-                  href="https://console.anthropic.com/settings/keys"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="small"
-                >
-                  Get a key in the Anthropic console
-                </a>
+                {PROVIDERS[provider].keys && (
+                  <a
+                    href={PROVIDERS[provider].keys}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="small"
+                  >
+                    {t('Get a key from')} {t(PROVIDERS[provider].label)}
+                  </a>
+                )}
                 <label className="setup-check">
                   <input
                     type="checkbox"
                     checked={remember}
                     onChange={(e) => setRemember(e.target.checked)}
+                    disabled={generating}
                   />
-                  Remember on this device
+                  {t('Remember on this device')}
                 </label>
                 <details className="setup-disclosure">
-                  <summary>What gets sent</summary>
+                  <summary>{t('What gets sent')}</summary>
                   <p className="small muted">
-                    Your answers (age, height, weight, experience, goals, injuries and notes,
-                    equipment and schedule, but not your name) plus any photos you added go directly
-                    from this page to Anthropic, using your key. Nothing passes through any other
-                    server, and photos are not saved by this app. Your key is kept only in this
-                    browser, outside your training backups, if you choose to remember it.
+                    {t('Your setup details go to')} {t(PROVIDERS[provider].label)}{' '}
+                    {t('using your key.')}{' '}
+                    {t(
+                      PROVIDERS[provider].photos
+                        ? 'This provider receives any photos you added.'
+                        : 'This provider receives text only.',
+                    )}{' '}
+                    {t(
+                      provider === 'anthropic'
+                        ? 'The browser makes the request directly.'
+                        : 'Hermes forwards the request through its API relay.',
+                    )}{' '}
+                    {t('Remembered keys are stored in this browser, outside training backups.')}
                   </p>
                 </details>
                 {generating ? (
                   <div className="setup-loading">
                     <p aria-live="polite">
-                      <Loader2 className="setup-spin" aria-hidden="true" /> {PROGRESS[progress]}
+                      <Loader2 className="setup-spin" aria-hidden="true" /> {t(PROGRESS[progress])}
                     </p>
-                    <p className="small muted">This can take a minute or two.</p>
+                    <p className="small muted">{t('This can take a minute or two.')}</p>
                     <button type="button" className="secondary" onClick={cancelGenerate}>
-                      Cancel
+                      {t('Cancel')}
                     </button>
                   </div>
                 ) : (
-                  <button type="button" className="primary" onClick={useClaude}>
-                    {error ? 'Try again' : 'Generate with Claude'}
+                  <button type="button" className="primary" onClick={useAi}>
+                    {t('Generate AI plan')}
                     <Sparkles size={16} aria-hidden="true" />
                   </button>
                 )}
               </article>
               <article className="card setup-plan-card">
-                <h3>Use the built-in planner</h3>
+                <h3>{t('Use the built-in planner')}</h3>
                 <p className="small muted">
-                  Works offline and uses no account. Picks proven beginner exercises for your
-                  equipment and limitations. Photos are not used.
+                  {t(
+                    'Works offline and uses no account. Picks proven beginner exercises for your equipment and limitations. Photos are not used.',
+                  )}
                 </p>
                 <button
                   type="button"
@@ -735,7 +858,7 @@ export default function SetupWizard({
                   onClick={useBuiltin}
                   disabled={generating}
                 >
-                  Use the built-in planner
+                  {t('Use the built-in planner')}
                 </button>
               </article>
             </div>
@@ -745,30 +868,46 @@ export default function SetupWizard({
         {step === 6 && plan && (
           <section className="setup-section">
             <span className="eyebrow">
-              {plan.source === 'ai' ? 'PLANNED WITH CLAUDE' : 'BUILT-IN PLANNER'}
+              {t(plan.provider ? PROVIDERS[plan.provider].label : 'Built-in planner')}
             </span>
             <h2 id="setup-title" ref={heading} tabIndex={-1}>
-              {plan.title}
+              {t(plan.title)}
             </h2>
-            <p>{plan.summary}</p>
-            <p className="small muted">
-              {plan.weeks} weeks · {plan.days.map((d) => DAY_NAMES[d]).join(', ')} · about{' '}
-              {plan.minutes} minutes
+            <p>
+              {locale === 'zh-CN' && plan.source === 'builtin' && reviewProfile
+                ? describeBuiltinPlan(reviewProfile, plan.days, t)
+                : t(plan.summary)}
             </p>
+            <p className="small muted">
+              {plan.weeks} {t('weeks ·')} {plan.days.map((d) => t(DAY_NAMES[d])).join(t(', '))}{' '}
+              {t('· about')} {plan.minutes} {t('minutes')}
+            </p>
+            {!!targetMuscles.length && (
+              <p className="small">
+                {t('Targets covered:')}{' '}
+                {muscleNames(
+                  targetMuscles.filter((muscle) => covered?.has(muscle)),
+                  t,
+                )}
+              </p>
+            )}
             {plan.workouts.map((w) => (
               <article key={w.id} className="card setup-workout">
-                <h3>{w.name}</h3>
-                {w.focus && <p className="small muted">{w.focus}</p>}
+                <h3>{t(w.name)}</h3>
+                {w.focus && <p className="small muted">{t(w.focus)}</p>}
                 <ul>
                   {workoutExercises(plan, w).map((e) => (
                     <li key={e.id}>
-                      {e.name}
+                      {t(e.name)}
                       <span className="small muted">
                         {' '}
                         · {e.sets.start}–{e.sets.max} ×{' '}
                         {e.reps[0] === e.reps[1] ? e.reps[0] : `${e.reps[0]}–${e.reps[1]}`}
                       </span>
-                      {e.demo && <span className="setup-badge">3D demo</span>}
+                      {e.demo && <span className="setup-badge">{t('3D demo')}</span>}
+                      {e.catalogId && catalogExercise(e.catalogId)?.videoId && (
+                        <span className="setup-badge">{t('Video')}</span>
+                      )}
                     </li>
                   ))}
                 </ul>
@@ -776,10 +915,10 @@ export default function SetupWizard({
             ))}
             {plan.safety.length > 0 && (
               <div className="setup-callout" role="note">
-                <strong>Safety notes</strong>
+                <strong>{t('Safety notes')}</strong>
                 <ul>
                   {plan.safety.map((s) => (
-                    <li key={s}>{s}</li>
+                    <li key={s}>{t(s)}</li>
                   ))}
                 </ul>
               </div>
@@ -788,7 +927,7 @@ export default function SetupWizard({
         )}
 
         <p className="setup-error" role="alert" aria-live="assertive">
-          {error}
+          {t(error)}
         </p>
       </main>
 
@@ -797,7 +936,7 @@ export default function SetupWizard({
           {step === 6 ? (
             <>
               <button type="button" className="secondary" onClick={() => go(5)}>
-                <ArrowLeft size={16} aria-hidden="true" /> Back to adjust
+                <ArrowLeft size={16} aria-hidden="true" /> {t('Back to adjust')}
               </button>
               <button
                 type="button"
@@ -805,7 +944,7 @@ export default function SetupWizard({
                 disabled={!plan || !reviewProfile}
                 onClick={() => plan && reviewProfile && onComplete(reviewProfile, plan)}
               >
-                Start this plan <ArrowRight size={16} aria-hidden="true" />
+                {t('Start this plan')} <ArrowRight size={16} aria-hidden="true" />
               </button>
             </>
           ) : (
@@ -816,16 +955,16 @@ export default function SetupWizard({
                 disabled={step === 0 || generating}
                 onClick={() => go(step - 1)}
               >
-                <ArrowLeft size={16} aria-hidden="true" /> Back
+                <ArrowLeft size={16} aria-hidden="true" /> {t('Go back')}
               </button>
               {step === 1 && bodyPhotos.length === 0 ? (
                 <button type="button" className="primary" onClick={next}>
-                  Skip <ArrowRight size={16} aria-hidden="true" />
+                  {t('Skip')} <ArrowRight size={16} aria-hidden="true" />
                 </button>
               ) : (
                 step < 5 && (
                   <button type="button" className="primary" onClick={next}>
-                    Next <ArrowRight size={16} aria-hidden="true" />
+                    {t('Next')} <ArrowRight size={16} aria-hidden="true" />
                   </button>
                 )
               )}

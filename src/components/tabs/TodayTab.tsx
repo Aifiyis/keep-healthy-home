@@ -1,3 +1,4 @@
+import { useI18n } from '../../lib/i18n';
 import {
   Activity,
   ArrowRight,
@@ -66,6 +67,7 @@ export default function TodayTab({
   onOpenSettings,
   onToast,
 }: Props) {
+  const { locale, t } = useI18n();
   const monday = addDays(day, -((weekday(day) + 6) % 7));
   const thisWeek = d.sessions.filter((s) => s.date >= monday && s.date < addDays(monday, 7));
   let nextDate = day;
@@ -84,11 +86,15 @@ export default function TodayTab({
     <>
       <div className="page-heading">
         <div>
-          <div className="eyebrow">YOUR NEXT CHAPTER STARTS HERE</div>
-          <h1>Stronger for real life.</h1>
-          <p>A little more energy. A little more strength. More of you for the things you love.</p>
+          <div className="eyebrow">{t('YOUR NEXT CHAPTER STARTS HERE')}</div>
+          <h1>{t('Stronger for real life.')}</h1>
+          <p>
+            {t(
+              'A little more energy. A little more strength. More of you for the things you love.',
+            )}
+          </p>
         </div>
-        <div className="date-pill">{labelDate(day)}</div>
+        <div className="date-pill">{labelDate(day, locale)}</div>
       </div>
       <div className="week-strip">
         {Array.from({ length: 7 }, (_, i) => {
@@ -103,7 +109,7 @@ export default function TodayTab({
                 onOpenPlan(weekOfPlan(plan, d.startDate, date));
               }}
             >
-              <span>{['MON', 'TUE', 'WED', 'THU', 'FRI', 'SAT', 'SUN'][i]}</span>
+              <span>{t(['MON', 'TUE', 'WED', 'THU', 'FRI', 'SAT', 'SUN'][i])}</span>
               <strong>{new Date(date + 'T12:00Z').getUTCDate()}</strong>
               <span className="day-activity">
                 {completed ? (
@@ -122,12 +128,14 @@ export default function TodayTab({
         <section className="active-workout">
           <div className="section-heading">
             <div>
-              <div className="eyebrow">IN PROGRESS · WEEK {draft.week}</div>
-              <h2>{workoutById(plan, draft.type)?.name ?? `Workout ${draft.type}`}</h2>
+              <div className="eyebrow">
+                {t('IN PROGRESS · WEEK')} {draft.week}
+              </div>
+              <h2>{t(workoutById(plan, draft.type)?.name ?? `Workout ${draft.type}`)}</h2>
             </div>
             <span className="pill">
               <Clock size={14} />
-              {Math.max(0, Math.floor((now - draft.startedAt) / 60000))} min
+              {Math.max(0, Math.floor((now - draft.startedAt) / 60000))} {t('min')}
             </span>
           </div>
           <div className="progress-track">
@@ -135,9 +143,11 @@ export default function TodayTab({
           </div>
           <div className="between muted small">
             <span>
-              {doneSets} of {totalSets} sets logged
+              {doneSets} {t('of')} {totalSets} {t('sets logged')}
             </span>
-            <span>Leave {draft.week === 1 ? '3–4' : '2–3'} good reps in reserve</span>
+            <span>
+              {t('Leave')} {draft.week === 1 ? '3–4' : '2–3'} {t('good reps in reserve')}
+            </span>
           </div>
           <ExerciseList
             plan={plan}
@@ -150,10 +160,10 @@ export default function TodayTab({
           />
           <div className="workout-footer">
             <button className="text-button" onClick={onDiscard}>
-              Discard session
+              {t('Discard session')}
             </button>
             <button className="primary" disabled={!doneSets} onClick={onFinish}>
-              Finish session <Check size={18} />
+              {t('Finish session')} <Check size={18} />
             </button>
           </div>
         </section>
@@ -163,58 +173,64 @@ export default function TodayTab({
             <div className="hero-copy">
               <span className="pill lime">
                 {nextType
-                  ? `WEEK ${weekOfPlan(plan, d.startDate, nextDate)} · ${nextDate === day ? 'TODAY' : labelDate(nextDate).toUpperCase()}`
-                  : `${plan.weeks} WEEKS COMPLETE`}
+                  ? t('WEEK {week} · {date}', {
+                      week: weekOfPlan(plan, d.startDate, nextDate),
+                      date:
+                        nextDate === day ? t('TODAY') : labelDate(nextDate, locale).toUpperCase(),
+                    })
+                  : t('{weeks} WEEKS COMPLETE', { weeks: plan.weeks })}
               </span>
               <h2>
                 {nextType ? (
                   <>
-                    Your next
+                    {t('Your next')}
                     <br />
-                    stronger day.
+                    {t('stronger day.')}
                   </>
                 ) : (
                   <>
-                    Look how far
+                    {t('Look how far')}
                     <br />
-                    you’ve come.
+                    {t('you’ve come.')}
                   </>
                 )}
               </h2>
               <p>
                 {nextType
-                  ? `${current.name} · ${current.focus}`
-                  : 'Review your progress before starting another block.'}
+                  ? `${t(current.name)} · ${t(current.focus)}`
+                  : t('Review your progress before starting another block.')}
               </p>
               <div className="hero-meta">
                 <span>
                   <Clock size={16} />
-                  {plan.minutes} min
+                  {plan.minutes} {t('min')}
                 </span>
                 <span>
                   <Dumbbell size={16} />
-                  {currentExercises.length} movements
+                  {currentExercises.length} {t('movements')}
                 </span>
               </div>
               <button className="primary" onClick={() => onStartWorkout(currentType)}>
-                {nextType ? `Start ${current.name}` : `Repeat ${current.name}`}
+                {t(nextType ? 'Start {workout}' : 'Repeat {workout}', { workout: t(current.name) })}
                 <ArrowRight size={19} />
               </button>
               <span className="hero-footnote">
-                {nextType
-                  ? 'Warm up first · leave spare reps · sleep comes first'
-                  : 'Choose a comfortable effort and keep progressing gradually.'}
+                {t(
+                  nextType
+                    ? 'Warm up first · leave spare reps · sleep comes first'
+                    : 'Choose a comfortable effort and keep progressing gradually.',
+                )}
               </span>
             </div>
             <div className="hero-visual">
               {!modalOpen && <LazyMovementDemo exercise={heroDemo?.demo ?? 'march'} compact />}
               <button onClick={() => onOpenExercise(heroDemo ?? currentExercises[0])}>
-                Explore the movement <ArrowRight size={14} />
+                {t('Explore the movement')} <ArrowRight size={14} />
               </button>
             </div>
           </section>
           <section className="week-card">
-            <div className="eyebrow">SMALL WINS ADD UP</div>
+            <div className="eyebrow">{t('SMALL WINS ADD UP')}</div>
             <div className="ring">
               <svg viewBox="0 0 120 120">
                 <circle cx="60" cy="60" r="51" />
@@ -232,13 +248,17 @@ export default function TodayTab({
                   {thisWeek.length}
                   <small>/{perWeek}</small>
                 </strong>
-                <span>sessions this week</span>
+                <span>{t('sessions this week')}</span>
               </div>
             </div>
-            <h3>Show up for yourself.</h3>
+            <h3>{t('Show up for yourself.')}</h3>
             <p>
-              Your goal is {perWeek} comfortable session{perWeek === 1 ? '' : 's'} this week.
-              Recovery days count too.
+              {t(
+                perWeek === 1
+                  ? 'Your goal is {count} comfortable session this week. Recovery days count too.'
+                  : 'Your goal is {count} comfortable sessions this week. Recovery days count too.',
+                { count: perWeek },
+              )}
             </p>
           </section>
         </div>
@@ -249,14 +269,14 @@ export default function TodayTab({
             <Footprints size={22} />
           </div>
           <div>
-            <div className="eyebrow">KEEP MOVING</div>
-            <h3>A walk counts, too.</h3>
-            <p>Start with 15–20 minutes and build gradually.</p>
+            <div className="eyebrow">{t('KEEP MOVING')}</div>
+            <h3>{t('A walk counts, too.')}</h3>
+            <p>{t('Start with 15–20 minutes and build gradually.')}</p>
             <div className="walk-log">
               <label>
                 <input
                   type="number"
-                  aria-label="Walk minutes"
+                  aria-label={t('Walk minutes')}
                   value={walkMinutes}
                   min="1"
                   max="300"
@@ -264,7 +284,7 @@ export default function TodayTab({
                     onWalkMinutesChange(Math.max(1, Math.min(300, Number(e.target.value))))
                   }
                 />{' '}
-                min
+                {t('min')}
               </label>
               <button
                 className="secondary"
@@ -276,34 +296,34 @@ export default function TodayTab({
                   onToast(`${walkMinutes} minute walk saved`);
                 }}
               >
-                <Plus size={16} /> Log walk
+                <Plus size={16} /> {t('Log walk')}
               </button>
             </div>
             <span className="small muted">
-              {d.walks.filter((w) => w.date === day).reduce((n, w) => n + w.minutes, 0)} minutes
-              logged today
+              {d.walks.filter((w) => w.date === day).reduce((n, w) => n + w.minutes, 0)}{' '}
+              {t('minutes logged today')}
             </span>
           </div>
         </section>
         <section className="card reminder-card">
-          <span className="eyebrow">YOUR DAILY FOUNDATION</span>
+          <span className="eyebrow">{t('YOUR DAILY FOUNDATION')}</span>
           <h3>
-            Recovery is part
-            <br /> of getting stronger.
+            {t('Recovery is part')}
+            <br /> {t('of getting stronger.')}
           </h3>
           <div>
             <span>
-              <Clock size={17} /> Aim for 7–9 hours of sleep
+              <Clock size={17} /> {t('Aim for 7–9 hours of sleep')}
             </span>
             <span>
-              <Activity size={17} /> Move for 2–3 minutes every 30 minutes
+              <Activity size={17} /> {t('Move for 2–3 minutes every 30 minutes')}
             </span>
             <span>
-              <ShieldCheck size={17} /> Stop if pain is sharp or increasing
+              <ShieldCheck size={17} /> {t('Stop if pain is sharp or increasing')}
             </span>
           </div>
           <button className="text-button" onClick={() => onOpenSettings()}>
-            Read your training guidelines <ArrowRight size={15} />
+            {t('Read your training guidelines')} <ArrowRight size={15} />
           </button>
         </section>
       </div>
@@ -313,14 +333,17 @@ export default function TodayTab({
         .map((s) => (
           <section className="card next-check" key={s.id}>
             <div>
-              <strong>Next-morning check-in: {plan.checkInLabel.toLowerCase()}</strong>
+              <strong>
+                {t('Next-morning check-in:')} {t(plan.checkInLabel)}
+              </strong>
               <p>
-                Follow up on {workoutById(plan, s.type)?.name ?? `workout ${s.type}`} from{' '}
-                {labelDate(s.date)}. 0 = no discomfort, 10 = severe.
+                {t('Follow up on')} {t(workoutById(plan, s.type)?.name ?? `Workout ${s.type}`)}{' '}
+                {t('from')} {labelDate(s.date, locale)}
+                {t('. 0 = no discomfort, 10 = severe.')}
               </p>
             </div>
             <select
-              aria-label={`Next morning ${plan.checkInLabel.toLowerCase()} score`}
+              aria-label={t('Next morning {label} score', { label: t(plan.checkInLabel) })}
               defaultValue=""
               onChange={(e) => {
                 save({
@@ -333,7 +356,7 @@ export default function TodayTab({
               }}
             >
               <option value="" disabled>
-                Select score
+                {t('Select score')}
               </option>
               {Array.from({ length: 11 }, (_, i) => (
                 <option key={i} value={i}>

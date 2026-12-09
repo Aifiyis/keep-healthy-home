@@ -1,6 +1,8 @@
 import { describe, expect, it } from 'vitest';
 import { buildPlan } from '../src/lib/builtin-planner';
 import { planSchema, type Profile } from '../src/lib/plan';
+import { planMuscles } from '../src/lib/exercise-catalog';
+import { MUSCLES } from '../src/lib/muscles';
 
 const full = ['dumbbells', 'bench', 'incline-bench', 'chair', 'wall', 'support', 'mat'];
 const profile = (over: Partial<Profile> = {}): Profile => ({
@@ -116,5 +118,28 @@ describe('buildPlan', () => {
     expect(rep(['Build muscle'])).toEqual([10, 12]);
     expect(rep(['Get stronger'])).toEqual([8, 10]);
     expect(rep([])).toEqual([8, 12]);
+  });
+
+  it('covers all requested muscles across the scheduled workouts', () => {
+    const plan = buildPlan(profile({ targetMuscles: MUSCLES, days: [1], minutes: 15 }));
+    expect([...planMuscles(plan)]).toEqual(expect.arrayContaining(MUSCLES));
+    expect(plan.workouts.length).toBeGreaterThan(2);
+    expect(plan.workouts.every((workout) => workout.exerciseIds.length <= 2)).toBe(true);
+  });
+
+  it('picks a supplemental video exercise when it matches the selected equipment and focus', () => {
+    const plan = buildPlan(
+      profile({ equipment: ['cable', 'rope'], targetMuscles: ['shoulders', 'traps'] }),
+    );
+    expect(plan.workouts.flatMap((workout) => workout.exerciseIds)).toContain('wc-cable-face-pull');
+  });
+
+  it('explains a target without an eligible exercise and a schedule with too few slots', () => {
+    expect(() => buildPlan(profile({ equipment: [], targetMuscles: ['forearms'] }))).toThrow(
+      'Forearms',
+    );
+    expect(() => buildPlan(profile({ targetMuscles: MUSCLES, days: [1], minutes: 10 }))).toThrow(
+      'too few exercise slots',
+    );
   });
 });

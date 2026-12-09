@@ -1,6 +1,11 @@
+import { useI18n } from '../../lib/i18n';
 import { ArrowRight, ShieldCheck, Sparkles, TrendingUp } from 'lucide-react';
 import { addDays, labelDate, weekday, type Session, type State } from '../../lib/training';
 import { workoutOn, type Plan, type PlanExercise } from '../../lib/plan';
+import { PROVIDERS } from '../../lib/providers';
+import { muscleNames } from '../../lib/muscles';
+import { planMuscles } from '../../lib/exercise-catalog';
+import { describeBuiltinPlan, describeBuiltinProgression } from '../../lib/builtin-planner';
 import ExerciseList, { type UpdateSet } from '../ExerciseList';
 
 type Props = {
@@ -16,7 +21,7 @@ type Props = {
 
 const DAY_NAMES = ['SUN', 'MON', 'TUE', 'WED', 'THU', 'FRI', 'SAT'];
 const SOURCE_LABEL: Record<Plan['source'], string> = {
-  ai: 'Planned with Claude',
+  ai: 'AI-generated plan',
   builtin: 'Built-in plan',
   classic: 'Classic programme',
 };
@@ -31,21 +36,36 @@ export default function PlanTab({
   onOpenExercise,
   onUpdateSet,
 }: Props) {
+  const { locale, t } = useI18n();
   const weekStart = addDays(d.startDate, (planWeek - 1) * 7);
   const weekDays = Array.from({ length: 7 }, (_, i) => addDays(weekStart, i))
     .map((date) => ({ date, workout: workoutOn(plan, d.startDate, date) }))
     .filter((x): x is { date: string; workout: string } => !!x.workout);
   const half = Math.ceil(plan.weeks / 2);
+  const coverage = planMuscles(plan);
+  const targets = d.profile?.targetMuscles?.filter((muscle) => coverage.has(muscle)) ?? [];
   return (
     <>
       <div className="page-heading">
         <div>
           <div className="eyebrow">
-            {SOURCE_LABEL[plan.source].toUpperCase()} · {plan.weeks} WEEKS · {plan.days.length}× PER
-            WEEK
+            {t(
+              plan.provider ? PROVIDERS[plan.provider].label : SOURCE_LABEL[plan.source],
+            ).toUpperCase()}{' '}
+            · {plan.weeks} {t('WEEKS ·')} {plan.days.length}
+            {t('× PER WEEK')}
           </div>
-          <h1>{plan.title}</h1>
-          <p>{plan.summary}</p>
+          <h1>{t(plan.title)}</h1>
+          <p>
+            {locale === 'zh-CN' && plan.source === 'builtin' && d.profile
+              ? describeBuiltinPlan(d.profile, plan.days, t)
+              : t(plan.summary)}
+          </p>
+          {!!targets.length && (
+            <p className="small">
+              {t('Targets covered:')} {muscleNames(targets, t)}
+            </p>
+          )}
         </div>
       </div>
       <div className="week-picker">
@@ -55,33 +75,39 @@ export default function PlanTab({
             onClick={() => onPlanWeekChange(i + 1)}
             key={i}
           >
-            <span>WEEK</span>
+            <span>{t('WEEK')}</span>
             <strong>{i + 1}</strong>
           </button>
         ))}
       </div>
       <section className="plan-summary">
         <div>
-          <span className="eyebrow">{labelDate(weekStart)} ONWARDS</span>
+          <span className="eyebrow">
+            {labelDate(weekStart, locale)} {t('ONWARDS')}
+          </span>
           <h2>
-            {planWeek === 1
-              ? 'Learn the movements.'
-              : planWeek <= half
-                ? 'Build your foundation.'
-                : 'Grow at your own pace.'}
+            {t(
+              planWeek === 1
+                ? 'Learn the movements.'
+                : planWeek <= half
+                  ? 'Build your foundation.'
+                  : 'Grow at your own pace.',
+            )}
           </h2>
           <p>
-            {planWeek === 1
-              ? 'Start with the lighter set count and finish every set with 3–4 good repetitions still available.'
-              : planWeek <= half
-                ? 'Add a set where the plan allows it, if recovery is comfortable. Add repetitions before weight.'
-                : 'Work up to the full set count for each exercise if recovery is good.'}
+            {t(
+              planWeek === 1
+                ? 'Start with the lighter set count and finish every set with 3–4 good repetitions still available.'
+                : planWeek <= half
+                  ? 'Add a set where the plan allows it, if recovery is comfortable. Add repetitions before weight.'
+                  : 'Work up to the full set count for each exercise if recovery is good.',
+            )}
           </p>
         </div>
         <div className="plan-days">
           {weekDays.map(({ date, workout }) => (
             <span key={date}>
-              {DAY_NAMES[weekday(date)]} <b>{workout}</b>
+              {t(DAY_NAMES[weekday(date)])} <b>{workout}</b>
             </span>
           ))}
         </div>
@@ -91,8 +117,8 @@ export default function PlanTab({
           <section className="card workout-plan" key={workout.id}>
             <div className="section-heading">
               <div>
-                <span className="eyebrow">{workout.focus}</span>
-                <h2>{workout.name}</h2>
+                <span className="eyebrow">{t(workout.focus)}</span>
+                <h2>{t(workout.name)}</h2>
               </div>
               <span className="workout-letter">{workout.id}</span>
             </div>
@@ -109,7 +135,7 @@ export default function PlanTab({
               disabled={!!draft}
               onClick={() => onStartWorkout(workout.id)}
             >
-              Start {workout.name}
+              {t('Start')} {t(workout.name)}
               <ArrowRight size={17} />
             </button>
           </section>
@@ -118,11 +144,16 @@ export default function PlanTab({
       <section className="card progression">
         <TrendingUp />
         <div>
-          <h3>Earn the next weight.</h3>
-          <p>{plan.progression}</p>
+          <h3>{t('Earn the next weight.')}</h3>
           <p>
-            Calendar weeks are a guide, not a deadline. If recovery is difficult, repeat an earlier
-            week.
+            {locale === 'zh-CN' && plan.source === 'builtin' && plan.exercises[0]
+              ? describeBuiltinProgression(plan.exercises[0].sets, t)
+              : t(plan.progression)}
+          </p>
+          <p>
+            {t(
+              'Calendar weeks are a guide, not a deadline. If recovery is difficult, repeat an earlier week.',
+            )}
           </p>
         </div>
       </section>
@@ -130,10 +161,10 @@ export default function PlanTab({
         <section className="card progression">
           <ShieldCheck />
           <div>
-            <h3>Your safety notes</h3>
+            <h3>{t('Your safety notes')}</h3>
             <ul className="guidelines">
               {plan.safety.map((note) => (
-                <li key={note}>{note}</li>
+                <li key={note}>{t(note)}</li>
               ))}
             </ul>
           </div>
@@ -141,8 +172,10 @@ export default function PlanTab({
       )}
       {plan.source === 'ai' && (
         <p className="small muted plan-credit">
-          <Sparkles size={13} /> Generated by Claude from your setup answers. Review it with common
-          sense, and with a professional if you have an injury.
+          <Sparkles size={13} />{' '}
+          {t(
+            'Generated from your setup answers. Review it with common sense, and with a professional if you have an injury.',
+          )}
         </p>
       )}
     </>

@@ -1,4 +1,6 @@
 import * as z from 'zod/v4';
+import { MUSCLES } from './muscles';
+import { PROVIDER_IDS } from './providers';
 import { addDays, exercises as library, weekday, workouts as classicWorkouts } from './training';
 
 /** Exercises that have a rigged 3D demonstration in the movement studio. */
@@ -20,6 +22,7 @@ export const isDemoId = (id: unknown): id is DemoId => DEMO_IDS.includes(id as D
 
 /** Upper bound for a logged weight, in kg per dumbbell or implement. */
 export const MAX_KG = 200;
+export const MAX_WORKOUTS = 7;
 
 export const EQUIPMENT = [
   { id: 'dumbbells', label: 'Dumbbells' },
@@ -34,6 +37,7 @@ export const EQUIPMENT = [
   { id: 'barbell', label: 'Barbell and plates' },
   { id: 'pullup-bar', label: 'Pull-up bar' },
   { id: 'cable', label: 'Cable machine' },
+  { id: 'rope', label: 'Cable rope attachment' },
   { id: 'cardio', label: 'Bike, rower or treadmill' },
 ] as const;
 
@@ -77,6 +81,7 @@ export const profileSchema = z.object({
   equipmentNotes: z.string().max(500).optional(),
   days: z.array(weekdayNum).min(1).max(7),
   minutes: num.int().min(10).max(120),
+  targetMuscles: z.array(z.enum(MUSCLES)).max(MUSCLES.length).optional(),
 });
 export type Profile = z.infer<typeof profileSchema>;
 
@@ -84,6 +89,7 @@ export const planExerciseSchema = z.object({
   id: z.string().min(1).max(60),
   name: z.string().min(1).max(80),
   demo: z.enum(DEMO_IDS).optional(),
+  catalogId: z.string().min(1).max(60).optional(),
   group: z.string().max(40),
   equipment: z.string().max(120),
   sets: z.object({ start: num.int().min(1).max(6), max: num.int().min(1).max(6) }),
@@ -102,6 +108,7 @@ export type PlanExercise = z.infer<typeof planExerciseSchema>;
 export const planSchema = z.object({
   version: z.literal(1),
   source: z.enum(['ai', 'builtin', 'classic']),
+  provider: z.enum(PROVIDER_IDS).optional(),
   createdAt: num,
   title: z.string().max(80),
   summary: z.string().max(800),
@@ -119,7 +126,7 @@ export const planSchema = z.object({
       }),
     )
     .min(1)
-    .max(7),
+    .max(MAX_WORKOUTS),
   warmup: z.array(z.string().max(200)).max(10),
   progression: z.string().max(800),
   safety: z.array(z.string().max(300)).max(12),

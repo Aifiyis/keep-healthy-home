@@ -1,3 +1,4 @@
+import { useI18n } from '../../lib/i18n';
 import { ArrowRight, X } from 'lucide-react';
 import { addDays, type Session } from '../../lib/training';
 import { workoutById, type Plan } from '../../lib/plan';
@@ -40,8 +41,9 @@ export default function ReadyModal({
   onBegin,
   onClose,
 }: Props) {
+  const { t } = useI18n();
   const warmup = plan.warmup;
-  const label = plan.checkInLabel;
+  const label = t(plan.checkInLabel);
   const backToBack = plan.days.some((d) => plan.days.includes((d + 1) % 7));
   const trainedRecently = sessions.some(
     (s) => s.date <= day && s.date >= addDays(day, -1) && s.date !== day,
@@ -53,27 +55,28 @@ export default function ReadyModal({
         className="modal"
         role="dialog"
         aria-modal="true"
-        aria-label="Prepare for your workout"
+        aria-label={t('Prepare for your workout')}
       >
         <div className="modal-heading">
           <div>
             <span className="eyebrow">{(workout?.name ?? `Workout ${type}`).toUpperCase()}</span>
-            <h2>Start with a check-in.</h2>
+            <h2>{t('Start with a check-in.')}</h2>
           </div>
-          <button className="icon-button" aria-label="Close check-in" onClick={onClose}>
+          <button className="icon-button" aria-label={t('Close check-in')} onClick={onClose}>
             <X />
           </button>
         </div>
-        <p>Protect your sleep. Move comfortably. Today is about showing up.</p>
+        <p>{t('Protect your sleep. Move comfortably. Today is about showing up.')}</p>
         {trainedRecently && !backToBack && (
           <div className="notice">
-            You trained yesterday. Your plan keeps a rest day between strength sessions, so a walk
-            is a good choice today.
+            {t(
+              'You trained yesterday. Your plan keeps a rest day between strength sessions, so a walk is a good choice today.',
+            )}
           </div>
         )}
         <div className="two-fields">
           <label>
-            Hours of sleep
+            {t('Hours of sleep')}
             <input
               type="number"
               min="0"
@@ -84,12 +87,12 @@ export default function ReadyModal({
             />
           </label>
           <label>
-            {label} now · 0–10 discomfort
+            {label} {t('now · 0–10 discomfort')}
             <select value={back} onChange={(e) => onBackChange(Number(e.target.value))}>
               {Array.from({ length: 11 }, (_, i) => (
                 <option key={i} value={i}>
                   {i}
-                  {i === 0 ? ' · None' : ''}
+                  {i === 0 ? ` · ${t('None')}` : ''}
                 </option>
               ))}
             </select>
@@ -97,43 +100,48 @@ export default function ReadyModal({
         </div>
         {sleep < 7 && (
           <div className="notice">
-            Short night? Consider a walk or a shorter session today. Do not trade sleep for
-            training.
+            {t(
+              'Short night? Consider a walk or a shorter session today. Do not trade sleep for training.',
+            )}
           </div>
         )}
         {back >= STOP_SCORE ? (
           <div className="notice">
-            That is more discomfort than this plan is designed for. Choose comfortable walking today
-            and get advice if it persists or keeps coming back.
+            {t(
+              'That is more discomfort than this plan is designed for. Choose comfortable walking today and get advice if it persists or keeps coming back.',
+            )}
           </div>
         ) : (
           back > 0 && (
             <div className="notice">
-              Keep today easy: use lighter weights, a smaller range, and stop any movement that
-              makes it worse.
+              {t(
+                'Keep today easy: use lighter weights, a smaller range, and stop any movement that makes it worse.',
+              )}
             </div>
           )
         )}
         <label className="session-week">
-          Training level for this session
+          {t('Training level for this session')}
           <select
             value={trainingWeek}
             onChange={(e) => onTrainingWeekChange(Number(e.target.value))}
           >
             {Array.from({ length: week }, (_, i) => (
               <option key={i} value={i + 1}>
-                Week {i + 1}
-                {i === 0 ? ' · lightest' : i + 1 === week ? ' · this week' : ''}
+                {t('Week {week}', { week: i + 1 })}
+                {i === 0 ? ` · ${t('lightest')}` : i + 1 === week ? ` · ${t('this week')}` : ''}
               </option>
             ))}
           </select>
           <span className="small muted">
-            Repeat an easier week whenever you need to. Progress only when recovery is comfortable.
+            {t(
+              'Repeat an easier week whenever you need to. Progress only when recovery is comfortable.',
+            )}
           </span>
         </label>
         {warmup.length > 0 && (
           <div className="warmup">
-            <h3>Your warm-up</h3>
+            <h3>{t('Your warm-up')}</h3>
             {warmup.map((s, i) => (
               <label key={s}>
                 <input
@@ -143,7 +151,7 @@ export default function ReadyModal({
                     onWarmChange(warm.map((v, j) => (j === i ? e.target.checked : v)))
                   }
                 />
-                <span>{s}</span>
+                <span>{t(s)}</span>
               </label>
             ))}
           </div>
@@ -153,12 +161,15 @@ export default function ReadyModal({
           disabled={back >= STOP_SCORE || !warm.every(Boolean)}
           onClick={onBegin}
         >
-          {warmup.length ? 'Warm-up done. Let’s begin.' : 'Let’s begin.'} <ArrowRight size={18} />
+          {t(warmup.length ? 'Warm-up done. Let’s begin.' : 'Let’s begin.')}{' '}
+          <ArrowRight size={18} />
         </button>
         <p className="small muted">
-          {trainingWeek === 1
-            ? 'Start with one light set. Keep 3–4 good repetitions in reserve.'
-            : 'Keep 2–3 good repetitions in reserve. The rest timer starts after each set.'}
+          {t(
+            trainingWeek === 1
+              ? 'Start with one light set. Keep 3–4 good repetitions in reserve.'
+              : 'Keep 2–3 good repetitions in reserve. The rest timer starts after each set.',
+          )}
         </p>
       </section>
     </div>

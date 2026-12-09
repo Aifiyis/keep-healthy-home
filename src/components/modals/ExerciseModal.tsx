@@ -1,35 +1,73 @@
-import { BookOpen, Info, X } from 'lucide-react';
+import { useI18n } from '../../lib/i18n';
+import { useState } from 'react';
+import { BookOpen, Info, Play, X } from 'lucide-react';
+import { catalogExercise } from '../../lib/exercise-catalog';
+import { muscleNames } from '../../lib/muscles';
 import type { PlanExercise } from '../../lib/plan';
 import LazyMovementDemo from '../LazyMovementDemo';
 
 type Props = { exercise: PlanExercise; onClose: () => void };
 
 export default function ExerciseModal({ exercise, onClose }: Props) {
+  const { t } = useI18n();
+  const catalog = catalogExercise(exercise.catalogId ?? exercise.demo ?? '');
+  const [playVideo, setPlayVideo] = useState(false);
   return (
     <div className="modal-overlay" onClick={onClose}>
       <section
         className="modal movement-modal"
         role="dialog"
         aria-modal="true"
-        aria-label={exercise.name}
+        aria-label={t(exercise.name)}
         onClick={(e) => e.stopPropagation()}
       >
         <div className="modal-heading">
           <div>
-            <span className="eyebrow">MOVEMENT LAB · {exercise.group}</span>
-            <h2>{exercise.name}</h2>
+            <span className="eyebrow">
+              {t('MOVEMENT LAB ·')} {t(exercise.group)}
+            </span>
+            <h2>{t(exercise.name)}</h2>
           </div>
-          <button autoFocus className="icon-button" aria-label="Close movement" onClick={onClose}>
+          <button
+            autoFocus
+            className="icon-button"
+            aria-label={t('Close movement')}
+            onClick={onClose}
+          >
             <X />
           </button>
         </div>
         {exercise.demo ? (
           <LazyMovementDemo key={exercise.id} exercise={exercise.demo} />
+        ) : catalog?.videoId ? (
+          <div className="no-demo">
+            {playVideo ? (
+              <iframe
+                className="movement-video"
+                title={t(exercise.name)}
+                src={`https://www.youtube-nocookie.com/embed/${catalog.videoId}?autoplay=1`}
+                allow="autoplay; encrypted-media; picture-in-picture"
+                allowFullScreen
+              />
+            ) : (
+              <button type="button" className="primary" onClick={() => setPlayVideo(true)}>
+                <Play size={18} aria-hidden="true" /> {t('Play video')}
+              </button>
+            )}
+            <a
+              href={`https://www.youtube.com/watch?v=${catalog.videoId}`}
+              target="_blank"
+              rel="noreferrer"
+            >
+              {t('Watch on YouTube')}
+            </a>
+            <span>{t('Video listed by Workout Cool')}</span>
+          </div>
         ) : (
           <div className="no-demo">
             <BookOpen size={28} />
-            <strong>Step-by-step guide</strong>
-            <span>There is no 3D demo for this exercise yet. Follow the steps below.</span>
+            <strong>{t('Step-by-step guide')}</strong>
+            <span>{t('There is no 3D demo for this exercise yet. Follow the steps below.')}</span>
           </div>
         )}
         <div className="exercise-facts">
@@ -39,35 +77,42 @@ export default function ExerciseModal({ exercise, onClose }: Props) {
                 ? exercise.sets.start
                 : `${exercise.sets.start}–${exercise.sets.max}`}
             </b>{' '}
-            sets
+            {t('sets')}
           </span>
           <span>
             <b>
               {exercise.reps[0] === exercise.reps[1] ? exercise.reps[0] : exercise.reps.join('–')}
             </b>{' '}
-            reps{exercise.perSide ? ' each side' : ''}
+            {t('reps')}
+            {exercise.perSide ? ` ${t('each side')}` : ''}
           </span>
           <span>
-            <b>{exercise.restSec}s</b> rest
+            <b>
+              {exercise.restSec}
+              {t('s')}
+            </b>{' '}
+            {t('rest')}
           </span>
-          <span>{exercise.equipment}</span>
+          <span>{t(exercise.equipment)}</span>
+          {!!catalog?.muscles.length && <span>{muscleNames(catalog.muscles, t)}</span>}
         </div>
         <div className="demo-instructions">
-          <p className="movement-cue">{exercise.cue}</p>
+          <p className="movement-cue">{t(exercise.cue)}</p>
           <ol>
             {exercise.steps.map((s) => (
-              <li key={s}>{s}</li>
+              <li key={s}>{t(s)}</li>
             ))}
           </ol>
           <div className="technique-note">
             <Info size={17} />
             <span>
-              {exercise.avoid} {exercise.swap}
+              {t(exercise.avoid)} {exercise.swap && t(exercise.swap)}
             </span>
           </div>
           <p className="small muted">
-            Schematic guide, not a personalised technique assessment. Stop if pain appears or
-            increases.
+            {t(
+              'Schematic guide, not a personalised technique assessment. Stop if pain appears or increases.',
+            )}
           </p>
         </div>
       </section>

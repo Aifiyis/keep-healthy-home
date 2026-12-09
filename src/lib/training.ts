@@ -153,10 +153,10 @@ export const exercises: Exercise[] = [
     group: 'Arms',
     range: [10, 12],
     weighted: true,
-    equipment: 'Bench + two dumbbells',
+    equipment: 'Stable seat + two dumbbells',
     cue: 'Elbows stay close. No rocking.',
     steps: [
-      'Sit upright on your bench with feet planted and light dumbbells by your sides.',
+      'Sit upright on a stable seat with feet planted and light dumbbells by your sides.',
       'Curl both weights towards your shoulders, keeping elbows near your torso.',
       'Lower slowly without leaning backwards.',
     ],
@@ -216,8 +216,8 @@ export function nextMonday(s: string) {
   const d = weekday(s);
   return addDays(s, d === 1 ? 0 : (8 - d) % 7);
 }
-export function labelDate(s: string) {
-  return new Date(s + 'T12:00:00Z').toLocaleDateString(undefined, {
+export function labelDate(s: string, locale?: string) {
+  return new Date(s + 'T12:00:00Z').toLocaleDateString(locale, {
     weekday: 'short',
     day: 'numeric',
     month: 'short',

@@ -1,11 +1,12 @@
 import react from '@vitejs/plugin-react';
 import { defineConfig } from 'vitest/config';
+import { plannerRelay } from './server/planner-relay.ts';
 
 export default defineConfig({
   // Relative asset paths let the build be served from any sub-path (e.g. GitHub Pages).
   base: './',
   build: { chunkSizeWarningLimit: 700 },
-  plugins: [react()],
+  plugins: [react(), plannerRelay()],
   test: {
     environment: 'node',
     include: ['tests/**/*.test.ts'],

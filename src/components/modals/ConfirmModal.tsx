@@ -1,3 +1,4 @@
+import { useI18n } from '../../lib/i18n';
 type Props = {
   title: string;
   body: string;
@@ -13,17 +14,18 @@ export default function ConfirmModal({
   onCancel,
   onConfirm,
 }: Props) {
+  const { t } = useI18n();
   return (
     <div className="modal-overlay">
       <section className="modal small-modal" role="dialog" aria-modal="true" aria-label={title}>
-        <h2>{title}</h2>
-        <p>{body}</p>
+        <h2>{t(title)}</h2>
+        <p>{t(body)}</p>
         <div className="two-fields">
           <button className="secondary" onClick={onCancel}>
-            Keep it
+            {t('Keep it')}
           </button>
           <button className="primary" onClick={onConfirm}>
-            {confirmLabel}
+            {t(confirmLabel)}
           </button>
         </div>
       </section>
