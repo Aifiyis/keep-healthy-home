@@ -1,6 +1,7 @@
 import { describe, expect, it, vi } from 'vitest';
 import {
   authRequestTimeoutMs,
+  authRetryDelayMs,
   changePassword,
   loginAccount,
   logoutAccount,
@@ -292,6 +293,56 @@ describe('phone accounts', () => {
     } finally {
       timeoutSpy.mockRestore();
     }
+  });
+
+  it('retries auth once on network failure, never on business errors', async () => {
+    expect(authRetryDelayMs).toBe(1_000);
+
+    // First attempt throws (machine waking / timeout), retry succeeds.
+    let loginCalls = 0;
+    const flakyLogin = vi.fn(async () => {
+      loginCalls += 1;
+      if (loginCalls === 1) throw new TypeError('network down');
+      return jsonResponse(200, { token: 'tok-retry', expiresAt: '2027-01-08T00:00:00Z' });
+    }) as unknown as typeof fetch;
+    await expect(
+      loginAccount('13800000000', 'correct horse battery', true, flakyLogin),
+    ).resolves.toEqual({ ok: true, token: 'tok-retry', expiresAt: '2027-01-08T00:00:00Z' });
+    expect(loginCalls).toBe(2);
+
+    // Register whose first response was lost after succeeding server-side:
+    // the retry surfaces registration_conflict (copy guides to log in).
+    let registerCalls = 0;
+    const lostRegister = vi.fn(async () => {
+      registerCalls += 1;
+      if (registerCalls === 1) throw new DOMException('timed out', 'TimeoutError');
+      return jsonResponse(409, {
+        error: 'registration_conflict',
+        message: '无法完成注册，请确认手机号，或直接登录。',
+      });
+    }) as unknown as typeof fetch;
+    await expect(
+      registerAccount('13911112222', 'correct horse battery', '', lostRegister),
+    ).resolves.toMatchObject({ ok: false, error: 'registration_conflict' });
+    expect(registerCalls).toBe(2);
+
+    // Both attempts throw: unavailable, exactly two calls.
+    const downFetch = vi.fn(async () => {
+      throw new TypeError('network down');
+    }) as unknown as typeof fetch;
+    await expect(
+      changePassword('tok-1', 'correct horse battery', 'new password 123', downFetch),
+    ).resolves.toEqual({ ok: false, error: 'unavailable' });
+    expect(downFetch).toHaveBeenCalledTimes(2);
+
+    // A returned 4xx business error is final: no retry.
+    const deniedFetch = vi.fn(async () =>
+      jsonResponse(401, { error: 'invalid_credentials', message: '手机号或密码不正确。' }),
+    ) as unknown as typeof fetch;
+    await expect(
+      loginAccount('13800000000', 'wrong password', false, deniedFetch),
+    ).resolves.toMatchObject({ ok: false, error: 'invalid_credentials' });
+    expect(deniedFetch).toHaveBeenCalledTimes(1);
   });
 
   it('logs in and registers through the relay without exposing identity fields', async () => {

@@ -52,6 +52,12 @@ const requestTimeoutMs = 8_000;
  * which can exceed the sync budget on slow links.
  */
 export const authRequestTimeoutMs = 30_000;
+/**
+ * Pause before the single automatic auth retry. The hosting machine
+ * auto-pauses when idle and its first wake-up can drop or stall the
+ * request; by the retry the machine is up.
+ */
+export const authRetryDelayMs = 1_000;
 
 export class SyncEngine {
   private readonly options: SyncEngineOptions;
@@ -290,21 +296,32 @@ async function authRequest(
   fetchImpl: typeof fetch,
   token?: string,
 ): Promise<{ status: number; data: Record<string, unknown> } | null> {
-  try {
-    const response = await fetchImpl(path, {
-      method: 'POST',
-      headers: {
-        'content-type': 'application/json',
-        ...(token ? { authorization: `Bearer ${token}` } : {}),
-      },
-      body: JSON.stringify(body),
-      signal: AbortSignal.timeout(authRequestTimeoutMs),
-    });
-    const data = (await response.json().catch(() => ({}))) as Record<string, unknown>;
-    return { status: response.status, data };
-  } catch {
-    return null;
+  // One automatic retry on network-layer failure only (fetch threw or
+  // timed out): the hosting machine auto-pauses when idle and waking it
+  // can stall the first request past the timeout. Any HTTP response —
+  // including 4xx business errors — is final and never retried. If a
+  // register actually succeeded server-side but its response was lost,
+  // the retry surfaces registration_conflict, whose copy already tells
+  // the user to log in directly.
+  for (let attempt = 0; attempt < 2; attempt += 1) {
+    try {
+      const response = await fetchImpl(path, {
+        method: 'POST',
+        headers: {
+          'content-type': 'application/json',
+          ...(token ? { authorization: `Bearer ${token}` } : {}),
+        },
+        body: JSON.stringify(body),
+        signal: AbortSignal.timeout(authRequestTimeoutMs),
+      });
+      const data = (await response.json().catch(() => ({}))) as Record<string, unknown>;
+      return { status: response.status, data };
+    } catch {
+      if (attempt === 0)
+        await new Promise((resolve) => setTimeout(resolve, authRetryDelayMs));
+    }
   }
+  return null;
 }
 
 function toAuthResult(
