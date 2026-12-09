@@ -586,7 +586,7 @@ function WorkoutApp() {
           />
         </label>
         <label>
-          {t('Password')}
+          {t(authMode === 'register' ? 'Set password' : 'Password')}
           <input
             type="password"
             value={passwordInput}

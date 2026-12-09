@@ -14,6 +14,9 @@ describe('language settings', () => {
   });
 
   it('switches interface labels and preserves unrecognised plan text', () => {
+    expect(translate('zh-CN', 'Set password')).toBe('设置密码');
+    expect(translate('zh-CN', 'Password')).toBe('密码');
+    expect(translate('en', 'Set password')).toBe('Set password');
     expect(translate('zh-CN', 'Settings')).toBe('设置');
     expect(translate('en', 'Settings')).toBe('Settings');
     expect(translate('zh-CN', 'A custom training note')).toBe('A custom training note');

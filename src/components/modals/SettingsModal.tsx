@@ -88,7 +88,6 @@ export default function SettingsModal({
             <X />
           </button>
         </div>
-        <LanguageSelect />
         <div className="plan-settings">
           <div>
             <span className="eyebrow">
@@ -273,6 +272,7 @@ export default function SettingsModal({
             </button>
           </>
         )}
+        <LanguageSelect variant="segmented" />
         <h3>{t('Your data')}</h3>
         <p>
           {t(

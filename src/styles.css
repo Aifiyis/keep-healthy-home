@@ -29,6 +29,40 @@
 .settings-modal .language-select {
   margin-bottom: 1rem;
 }
+.language-setting {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  margin: 1rem 0;
+  font-size: 13px;
+  font-weight: 600;
+}
+.language-options {
+  display: inline-flex;
+  flex-direction: row;
+  border: 1px solid var(--line);
+  border-radius: 0.5rem;
+  overflow: hidden;
+}
+.language-options button {
+  border: 0;
+  background: var(--paper);
+  color: var(--muted);
+  padding: 0.45rem 0.9rem;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.language-options button + button {
+  border-left: 1px solid var(--line);
+}
+.language-options button.active {
+  background: var(--ink);
+  color: var(--paper);
+}
 body {
   margin: 0;
   background: var(--bg);
@@ -285,11 +319,17 @@ textarea {
 }
 .checkbox-label {
   display: flex;
+  flex-direction: row;
   align-items: center;
+  justify-content: flex-start;
   gap: 8px;
+  width: 100%;
+  cursor: pointer;
 }
 .checkbox-label input {
   width: auto;
+  flex: none;
+  margin: 0;
 }
 .sync-state {
   display: flex;

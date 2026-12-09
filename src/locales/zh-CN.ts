@@ -25,6 +25,7 @@ const zhCN: Record<string, string> = {
     '用手机号和你自己设定的密码注册。注册为邀请制：手机号需经管理员开通，或填写家庭邀请码（如有）。',
   'Phone number': '手机号',
   Password: '密码',
+  'Set password': '设置密码',
   'Confirm password': '确认密码',
   'Invite code (if you have one)': '邀请码（如有）',
   'Remember this device for 30 days': '记住本设备 30 天',
