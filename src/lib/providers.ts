@@ -74,9 +74,10 @@ export const PROVIDERS = {
   },
   relay: {
     label: 'Third-party relay',
-    model: 'gpt-5.4-mini',
-    // The relay dropdown groups every other provider's common models; see
-    // RELAY_MODEL_GROUPS. This flat list is the union, for validation/tests.
+    // Relay model IDs are provider-specific and often differ from official
+    // model names, so there is no default or dropdown: the user types the
+    // exact model ID from their relay provider's documentation.
+    model: '',
     models: [] as readonly string[],
     photos: true,
     keys: '',
@@ -86,18 +87,30 @@ export const PROVIDERS = {
   { label: string; model: string; models: readonly string[]; photos: boolean; keys: string }
 >;
 
-/** Providers whose common models are offered in the third-party relay dropdown. */
-export const RELAY_MODEL_GROUPS = (
-  ['anthropic', 'openai', 'google', 'deepseek', 'qwen'] as const
-).map((id) => ({ provider: id, label: PROVIDERS[id].label, models: PROVIDERS[id].models }));
-
-export const RELAY_MODELS: readonly string[] = [
-  ...new Set(RELAY_MODEL_GROUPS.flatMap((group) => group.models)),
-];
-
-/** Common-model list for a provider's dropdown (relay = union of the others). */
+/** Common-model list for an official provider's dropdown (relay has none). */
 export function providerModels(provider: Provider): readonly string[] {
-  return provider === 'relay' ? RELAY_MODELS : PROVIDERS[provider].models;
+  return PROVIDERS[provider].models;
+}
+
+/**
+ * Initial model field value for a provider. A previously saved relay model
+ * (including one chosen from the old aggregated dropdown) becomes the text
+ * input's initial value; with nothing saved the relay field starts empty
+ * rather than guessing an official model name the relay may not recognise.
+ */
+export function initialProviderModel(provider: Provider, saved: string | null): string {
+  return saved ?? PROVIDERS[provider].model;
+}
+
+export const RELAY_MODEL_REQUIRED_ERROR =
+  'Enter the model ID from your relay provider documentation.';
+
+/** Validation error for a model ID before generating, or '' when usable. */
+export function modelIdError(provider: Provider, model: string): string {
+  const trimmed = model.trim();
+  if (!trimmed)
+    return provider === 'relay' ? RELAY_MODEL_REQUIRED_ERROR : 'Enter a valid model ID.';
+  return trimmed.length > 160 ? 'Enter a valid model ID.' : '';
 }
 
 export const CUSTOM_MODEL = '__custom__';

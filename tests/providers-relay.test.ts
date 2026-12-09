@@ -5,44 +5,75 @@ import {
   CUSTOM_MODEL,
   PROVIDERS,
   PROVIDER_IDS,
-  RELAY_MODEL_GROUPS,
+  RELAY_MODEL_REQUIRED_ERROR,
+  initialProviderModel,
+  modelIdError,
   modelSelectValue,
   providerModels,
 } from '../src/lib/providers';
+import { clearRelaySettings, getProviderModel, setProviderModel } from '../src/lib/api-key';
 import { isNonPublicIp, relayEndpoint } from '../src/lib/relay-url';
 import { stripSensitive } from '../src/lib/sync-core';
 import { createPlannerHandler } from '../server/planner-relay';
 
 describe('provider model lists', () => {
-  it('gives every provider 3-5 common models including its default, without duplicates', () => {
+  it('gives every official provider 3-5 common models including its default, without duplicates', () => {
     for (const id of PROVIDER_IDS) {
       const models = providerModels(id);
-      if (id !== 'relay') {
-        expect(models.length, id).toBeGreaterThanOrEqual(3);
-        expect(models.length, id).toBeLessThanOrEqual(5);
-      }
+      if (id === 'relay') continue;
+      expect(models.length, id).toBeGreaterThanOrEqual(3);
+      expect(models.length, id).toBeLessThanOrEqual(5);
       expect(new Set(models).size, id).toBe(models.length);
       expect(models, id).toContain(PROVIDERS[id].model);
     }
   });
 
-  it('relay models are the grouped union of the other providers', () => {
-    expect(RELAY_MODEL_GROUPS.map((group) => group.provider)).toEqual([
-      'anthropic',
-      'openai',
-      'google',
-      'deepseek',
-      'qwen',
-    ]);
-    for (const group of RELAY_MODEL_GROUPS)
-      for (const model of group.models) expect(providerModels('relay')).toContain(model);
+  it('relay has no model dropdown or default: the model ID is free text', () => {
+    expect(providerModels('relay')).toEqual([]);
+    expect(PROVIDERS.relay.model).toBe('');
+    expect(initialProviderModel('relay', null)).toBe('');
+  });
+
+  it('migrates a previously saved relay model into the text field initial value', () => {
+    // Includes a value picked from the old aggregated dropdown.
+    expect(initialProviderModel('relay', 'claude-sonnet-5-5')).toBe('claude-sonnet-5-5');
+    expect(initialProviderModel('relay', 'relay-only-model-v2')).toBe('relay-only-model-v2');
+    expect(initialProviderModel('openai', null)).toBe(PROVIDERS.openai.model);
+    expect(initialProviderModel('openai', 'my-private-model')).toBe('my-private-model');
+  });
+
+  it('validates the relay model ID before generating', () => {
+    expect(modelIdError('relay', '')).toBe(RELAY_MODEL_REQUIRED_ERROR);
+    expect(modelIdError('relay', '   ')).toBe(RELAY_MODEL_REQUIRED_ERROR);
+    expect(modelIdError('relay', 'relay-only-model-v2')).toBe('');
+    expect(modelIdError('relay', 'x'.repeat(161))).toBe('Enter a valid model ID.');
+    expect(modelIdError('openai', '')).toBe('Enter a valid model ID.');
+    expect(modelIdError('openai', PROVIDERS.openai.model)).toBe('');
+  });
+
+  it('remembers the typed relay model ID in this browser and forgets it on clear', () => {
+    const store = new Map<string, string>();
+    vi.stubGlobal('localStorage', {
+      getItem: (key: string) => store.get(key) ?? null,
+      setItem: (key: string, value: string) => void store.set(key, value),
+      removeItem: (key: string) => void store.delete(key),
+    });
+    try {
+      setProviderModel('relay', '  relay-only-model-v2  ');
+      expect(getProviderModel('relay')).toBe('relay-only-model-v2');
+      setProviderModel('relay', '');
+      expect(getProviderModel('relay')).toBeNull();
+      setProviderModel('relay', 'relay-only-model-v2');
+      clearRelaySettings();
+      expect(getProviderModel('relay')).toBeNull();
+    } finally {
+      vi.unstubAllGlobals();
+    }
   });
 
   it('saved custom models fall back to the custom option', () => {
     expect(modelSelectValue('openai', PROVIDERS.openai.model)).toBe(PROVIDERS.openai.model);
     expect(modelSelectValue('openai', 'my-private-model')).toBe(CUSTOM_MODEL);
-    expect(modelSelectValue('relay', 'claude-sonnet-5-5')).toBe('claude-sonnet-5-5');
-    expect(modelSelectValue('relay', 'some-relay-only-model')).toBe(CUSTOM_MODEL);
   });
 });
 
@@ -156,7 +187,7 @@ async function callPlanner(
 const relayBody = {
   provider: 'relay',
   apiUrl: 'https://relay.example.com/v1',
-  model: 'claude-sonnet-5-5',
+  model: 'relay-only-model-v2',
   messages: [
     { role: 'system', content: 'sys' },
     { role: 'user', content: 'hi' },
@@ -182,7 +213,7 @@ describe('planner relay third-party forwarding', () => {
     expect(url).toBe('https://relay.example.com/v1/chat/completions');
     expect((init.headers as Record<string, string>).authorization).toBe('Bearer relay-test-key');
     expect(init.redirect).toBe('error');
-    expect(JSON.parse(init.body as string).model).toBe('claude-sonnet-5-5');
+    expect(JSON.parse(init.body as string).model).toBe('relay-only-model-v2');
   });
 
   it('rejects relay hostnames resolving to private addresses without fetching', async () => {

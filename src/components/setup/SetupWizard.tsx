@@ -31,7 +31,8 @@ import {
   CUSTOM_MODEL,
   PROVIDERS,
   PROVIDER_IDS,
-  RELAY_MODEL_GROUPS,
+  initialProviderModel,
+  modelIdError,
   modelSelectValue,
   providerModels,
   type Provider,
@@ -346,10 +347,14 @@ export default function SetupWizard({
 
   const chooseProvider = (nextProvider: Provider) => {
     const saved = getApiKey(nextProvider);
-    const savedModel = getProviderModel(nextProvider) ?? PROVIDERS[nextProvider].model;
+    // For the relay this migrates any previously saved model selection into
+    // the free-text model ID field; official providers fall back to default.
+    const savedModel = initialProviderModel(nextProvider, getProviderModel(nextProvider));
     setProvider(nextProvider);
     setModel(savedModel);
-    setCustomModel(modelSelectValue(nextProvider, savedModel) === CUSTOM_MODEL);
+    setCustomModel(
+      nextProvider !== 'relay' && modelSelectValue(nextProvider, savedModel) === CUSTOM_MODEL,
+    );
     setKey(saved ?? '');
     setRemember(!!saved);
     setShowKey(false);
@@ -358,8 +363,9 @@ export default function SetupWizard({
 
   const useAi = () => {
     const trimmed = key.trim();
+    const modelProblem = modelIdError(provider, model);
+    if (modelProblem) return setError(modelProblem);
     if (!trimmed) return setError('Paste the API key for your selected provider.');
-    if (!model.trim() || model.trim().length > 160) return setError('Enter a valid model ID.');
     const apiUrl =
       provider === 'openai-local'
         ? localOpenAiEndpoint(localProxyUrl)
@@ -806,53 +812,68 @@ export default function SetupWizard({
                     </span>
                   </label>
                 )}
-                <label>
-                  {t('Model')}
-                  <select
-                    value={customModel ? CUSTOM_MODEL : model}
-                    onChange={(e) => {
-                      const value = e.target.value;
-                      if (value === CUSTOM_MODEL) {
-                        setCustomModel(true);
-                        if (providerModels(provider).includes(model)) setModel('');
-                      } else {
-                        setCustomModel(false);
-                        setModel(value);
-                        setProviderModel(provider, value);
-                      }
-                    }}
-                    disabled={generating}
-                  >
-                    {provider === 'relay'
-                      ? RELAY_MODEL_GROUPS.map((group) => (
-                          <optgroup key={group.provider} label={t(group.label)}>
-                            {group.models.map((id) => (
-                              <option key={`${group.provider}:${id}`} value={id}>
-                                {id}
-                              </option>
-                            ))}
-                          </optgroup>
-                        ))
-                      : providerModels(provider).map((id) => (
+                {provider === 'relay' ? (
+                  <label>
+                    {t('Model ID')}
+                    <input
+                      value={model}
+                      onChange={(e) => {
+                        setModel(e.target.value);
+                        setProviderModel('relay', e.target.value);
+                      }}
+                      maxLength={160}
+                      autoComplete="off"
+                      spellCheck={false}
+                      placeholder={t('Enter the model ID from your relay provider documentation')}
+                      disabled={generating}
+                    />
+                    <span className="small muted">
+                      {t(
+                        'Relay model IDs often differ from official model names. Copy the exact ID your relay provider lists; it is remembered in this browser.',
+                      )}
+                    </span>
+                  </label>
+                ) : (
+                  <>
+                    <label>
+                      {t('Model')}
+                      <select
+                        value={customModel ? CUSTOM_MODEL : model}
+                        onChange={(e) => {
+                          const value = e.target.value;
+                          if (value === CUSTOM_MODEL) {
+                            setCustomModel(true);
+                            if (providerModels(provider).includes(model)) setModel('');
+                          } else {
+                            setCustomModel(false);
+                            setModel(value);
+                            setProviderModel(provider, value);
+                          }
+                        }}
+                        disabled={generating}
+                      >
+                        {providerModels(provider).map((id) => (
                           <option key={id} value={id}>
                             {id}
                           </option>
                         ))}
-                    <option value={CUSTOM_MODEL}>{t('Custom model…')}</option>
-                  </select>
-                </label>
-                {customModel && (
-                  <label>
-                    {t('Custom model ID')}
-                    <input
-                      value={model}
-                      onChange={(e) => setModel(e.target.value)}
-                      maxLength={160}
-                      spellCheck={false}
-                      placeholder={t('Enter the model ID your provider uses')}
-                      disabled={generating}
-                    />
-                  </label>
+                        <option value={CUSTOM_MODEL}>{t('Custom model…')}</option>
+                      </select>
+                    </label>
+                    {customModel && (
+                      <label>
+                        {t('Custom model ID')}
+                        <input
+                          value={model}
+                          onChange={(e) => setModel(e.target.value)}
+                          maxLength={160}
+                          spellCheck={false}
+                          placeholder={t('Enter the model ID your provider uses')}
+                          disabled={generating}
+                        />
+                      </label>
+                    )}
+                  </>
                 )}
                 <label>
                   {t('API key')}

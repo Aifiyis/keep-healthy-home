@@ -277,6 +277,9 @@ const zhCN: Record<string, string> = {
   'Enter the OpenAI-compatible relay base URL or the full Chat Completions URL. The address and key stay in this browser and are never synced.':
     '填写 OpenAI 兼容中转的基础地址或完整的 Chat Completions 地址。地址和密钥只保存在当前浏览器，不会同步。',
   'Paste the relay API key': '粘贴中转 API 密钥',
+  'Enter the model ID from your relay provider documentation': '按中转站文档填写模型 ID',
+  'Relay model IDs often differ from official model names. Copy the exact ID your relay provider lists; it is remembered in this browser.':
+    '中转站的模型 ID 常与官方模型名不同，请照中转站列出的 ID 原样填写；会保存在当前浏览器。',
   'Enter an HTTPS OpenAI-compatible API URL, for example https://example.com/v1.':
     '请输入 HTTPS 的 OpenAI 兼容 API 地址，例如 https://example.com/v1。',
   'The relay could not find that API route or model. Check the relay API URL and model ID.':
@@ -508,6 +511,7 @@ const zhCN: Record<string, string> = {
   'Heaviest dumbbell must be between 0 and {max} kg.': '最重哑铃的重量必须在 0 至 {max} 公斤之间。',
   'Paste the API key for your selected provider.': '请粘贴所选服务商的 API 密钥。',
   'Enter a valid model ID.': '请输入有效的模型 ID。',
+  'Enter the model ID from your relay provider documentation.': '请按中转站文档填写模型 ID。',
   'Enter a local OpenAI API URL, for example http://127.0.0.1:3000/v1.':
     '请输入本地 OpenAI API 地址，例如 http://127.0.0.1:3000/v1。',
   'Something went wrong. Please try again.': '操作失败，请重试。',
