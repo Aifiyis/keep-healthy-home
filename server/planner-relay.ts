@@ -7,6 +7,7 @@ import {
   localOpenAiEndpoint,
 } from '../src/lib/local-openai.ts';
 import { isNonPublicIp, RELAY_URL_ERROR, relayEndpoint } from '../src/lib/relay-url.ts';
+import { originAllowed } from './origin.ts';
 
 const endpoints = {
   openai: 'https://api.openai.com/v1/chat/completions',
@@ -33,8 +34,7 @@ async function relay(req: IncomingMessage, res: ServerResponse, deps: PlannerRel
   };
 
   if (req.method !== 'POST') return reply(405, { error: 'Use POST.' });
-  const origin = req.headers.origin;
-  if (origin && origin !== `http://${req.headers.host}` && origin !== `https://${req.headers.host}`)
+  if (!originAllowed(req, 'planner-relay'))
     return reply(403, { error: 'Use the planner from the same site.' });
   if (req.headers['content-type'] !== 'application/json')
     return reply(415, { error: 'Expected JSON.' });

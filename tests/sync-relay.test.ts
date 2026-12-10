@@ -232,6 +232,21 @@ describe('registration', () => {
     expect(mock.tables.workout_state[0].state).not.toHaveProperty('apiKey');
   });
 
+  it('registers from the InstaBox publish origin behind the tunnel (internal Host)', async () => {
+    const mock = mockSupabase();
+    const { auth } = makeHandlers(mock);
+    const result = await call(auth, {
+      method: 'POST',
+      url: '/register',
+      headers: {
+        host: '127.0.0.1:4173',
+        origin: 'https://8080-agrftdbghopnn3pmb5vtongxny.instabox.tech',
+      },
+      body: { phone: ADMIN_PHONE, password: 'correct horse battery' },
+    });
+    expect(result.status).toBe(201);
+  });
+
   it('runs the three registration read checks concurrently', async () => {
     const mock = mockSupabase();
     let inFlight = 0;

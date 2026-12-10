@@ -15,6 +15,7 @@ import {
   normalizePhone,
   stripSensitive,
 } from '../src/lib/sync-core.ts';
+import { originAllowed } from './origin.ts';
 
 /**
  * Family sync relay backed by Supabase tables.
@@ -99,13 +100,6 @@ function relayContext(env: SyncRelayEnv): RelayContext | null {
       'content-type': 'application/json',
     },
   };
-}
-
-function originAllowed(req: IncomingMessage): boolean {
-  const origin = req.headers.origin;
-  return (
-    !origin || origin === `http://${req.headers.host}` || origin === `https://${req.headers.host}`
-  );
 }
 
 async function readJsonBody(
@@ -388,7 +382,8 @@ export function createAuthHandler(options: RelayOptions = {}) {
 
   return async function auth(req: IncomingMessage, res: ServerResponse) {
     const reply = jsonReply(res);
-    if (!originAllowed(req)) return reply(403, { error: 'Use sync from the same site.' });
+    if (!originAllowed(req, 'auth-relay'))
+      return reply(403, { error: 'Use sync from the same site.' });
     const path = (req.url ?? '/').split('?')[0];
     const known = ['/register', '/login', '/logout', '/me', '/change-password'];
     if (!known.includes(path)) return reply(404, { error: 'not_found' });
@@ -705,7 +700,8 @@ export function createSyncHandler(options: RelayOptions = {}) {
 
   return async function sync(req: IncomingMessage, res: ServerResponse) {
     const reply = jsonReply(res);
-    if (!originAllowed(req)) return reply(403, { error: 'Use sync from the same site.' });
+    if (!originAllowed(req, 'sync-relay'))
+      return reply(403, { error: 'Use sync from the same site.' });
     // Old /api/sync/:memberId paths are gone; identity comes from the session.
     const path = (req.url ?? '/').split('?')[0];
     if (path !== '/' && path !== '') return reply(404, { error: 'not_found' });
