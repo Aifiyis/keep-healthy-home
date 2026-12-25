@@ -1,0 +1,161 @@
+{
+ "id": 63,
+ "slug": "full-body-1-dumbbell-workout",
+ "name": "The 1 Dumbbell Workout",
+ "description": "This workout is designed to be completed with just one dumbbell.",
+ "goal": "Gain Muscle",
+ "difficultyId": 1,
+ "equipmentIds": [
+  2
+ ],
+ "musclesTargeted": [
+  "Biceps",
+  "Glutes",
+  "Hamstrings",
+  "Lats",
+  "Triceps",
+  "Quads"
+ ],
+ "srcImage": "/api-next/images/singledbworkout.jpg",
+ "snapshot": "https://web.archive.org/web/20261105125411id_/https://musclewiki.com/workout/full-body-1-dumbbell-workout",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "4",
+   "measure": "reps",
+   "count": "8",
+   "notes": "",
+   "block": "superset",
+   "exerciseId": 394,
+   "name": "Dumbbell Goblet Reverse Lunge",
+   "slug": "dumbbell-goblet-reverse-lunge",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Glutes",
+    "Quads"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Hold a dumbbell in a goblet position.",
+    "Take a big step backwards with your left leg, lowering your body until your left thigh is parallel to the ground and your right knee is bent at a 90-degree angle.",
+    "Push through your right heel to return to standing, bringing your left leg back to starting position.",
+    "Repeat the movement on the other side, stepping backwards with your right leg and lowering your body until your right thigh is parallel to the ground and your left knee is bent at a 90-degree angle."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Dumbbells-dumbbell-goblet-reverse-lunge-side.mp4",
+    "/api-next/videos/male-Dumbbells-dumbbell-goblet-reverse-lunge-front.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Dumbbells-dumbbell-goblet-reverse-lunge-side.mp4",
+    "/api-next/videos/female-Dumbbells-dumbbell-goblet-reverse-lunge-front.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": "superset",
+   "exerciseId": 456,
+   "name": "Dumbbell Single Arm Row",
+   "slug": "dumbbell-single-arm-row",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Lats"
+   ],
+   "musclesSecondary": [
+    "Biceps"
+   ],
+   "steps": [
+    "Start by standing in front of a flat bench with your feet shoulder-width apart and holding a dumbbell in one hand.",
+    "Place your other hand on the bench for support, and bend at the waist so that your chest is parallel to the ground.",
+    "From this starting position, row the dumbbell up towards your chest, squeezing your shoulder blade together as you do so.",
+    "Make sure to keep your elbow close to your body and your core engaged throughout the movement."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Dumbbells-dumbbell-single-arm-row-front.mp4",
+    "/api-next/videos/male-Dumbbells-dumbbell-single-arm-row-side.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Dumbbells-dumbbell-single-arm-row-front.mp4",
+    "/api-next/videos/female-Dumbbells-dumbbell-single-arm-row-side.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "3",
+   "measure": "reps",
+   "count": "12",
+   "notes": "",
+   "block": "superset",
+   "exerciseId": 283,
+   "name": "Dumbbell Goblet Good Morning",
+   "slug": "dumbbell-goblet-good-morning",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Glutes",
+    "Gluteus Maximus",
+    "Hamstrings",
+    "Lateral Hamstrings"
+   ],
+   "musclesSecondary": [
+    "Lower back"
+   ],
+   "steps": [
+    "Hold the dumbbell in a goblet position. With your elbows directly under your fists.",
+    "Push your hips back while leaving your knees MOSTLY extended. You should feel a stretch in your hamstrings.",
+    "When you feel the stretch push your hips forward until you're back in a standing position."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Dumbbells-dumbbell-goblet-good-morning-front.mp4",
+    "/api-next/videos/male-Dumbbells-dumbbell-goblet-good-morning-side.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Dumbbells-dumbbell-goblet-good-morning-side.mp4",
+    "/api-next/videos/female-Dumbbells-dumbbell-goblet-good-morning-front.mp4"
+   ]
+  },
+  {
+   "sort": 4,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": "superset",
+   "exerciseId": 182,
+   "name": "Push Up",
+   "slug": "push-up",
+   "category": "Bodyweight",
+   "categoryId": 3,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Chest"
+   ],
+   "musclesSecondary": [
+    "Anterior Deltoid",
+    "Triceps"
+   ],
+   "steps": [
+    "Place your hands firmly on the ground, directly under shoulders.",
+    "Flatten your back so your entire body is straight and slowly lower your body",
+    "Draw shoulder blades back and down, keeping elbows tucked close to your body",
+    "Exhale as you push back to the starting position."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Bodyweight-push-up-front.mp4",
+    "/api-next/videos/male-Bodyweight-push-up-side.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Bodyweight-push-up-front.mp4",
+    "/api-next/videos/female-Bodyweight-push-up-side.mp4"
+   ]
+  }
+ ]
+}

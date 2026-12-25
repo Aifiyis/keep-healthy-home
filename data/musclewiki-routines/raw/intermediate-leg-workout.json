@@ -1,0 +1,125 @@
+{
+ "id": 65,
+ "slug": "intermediate-leg-workout",
+ "name": "Legs For Intermediates",
+ "description": null,
+ "goal": "Gain Muscle",
+ "difficultyId": 2,
+ "equipmentIds": [
+  1,
+  2,
+  4
+ ],
+ "musclesTargeted": [
+  "Calves",
+  "Glutes",
+  "Hamstrings",
+  "Quads"
+ ],
+ "srcImage": "/api-next/images/intermediate-legs.jpg",
+ "snapshot": "https://web.archive.org/web/20261225183319id_/https://musclewiki.com/workout/intermediate-leg-workout",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "4",
+   "measure": "reps",
+   "count": "8",
+   "notes": "",
+   "block": "straight",
+   "exerciseId": 317,
+   "name": "Dumbbell Bulgarian Split Squat",
+   "slug": "dumbbell-bulgarian-split-squat",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Glutes",
+    "Quads"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Find a box or bench that is roughly knee height or a few inches lower. (The lower the box is the lower the mobility requirement).",
+    "You can either place your toes or the top of your foot on the box. Point your front foot forward or slightly turned outwards and break at the knees and hips simultaneously.",
+    "Aim to get your front leg to hit parallel depth (hamstring parallel with the ground) or lower.",
+    "The further forward your front foot is, the longer the Range of Motion is at your hips. The further back your front foot is, the longer the ROM at your knees."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Dumbbells-dumbbell-bulgarian-split-squat-front_P7GOi9A.mp4",
+    "/api-next/videos/male-Dumbbells-dumbbell-bulgarian-split-squat-side.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Dumbbells-dumbbell-bulgarian-split-squat-front_aqF5Hdt.mp4",
+    "/api-next/videos/female-Dumbbells-dumbbell-bulgarian-split-squat-side.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8",
+   "notes": "",
+   "block": "straight",
+   "exerciseId": 27,
+   "name": "Barbell Stiff Leg Deadlifts",
+   "slug": "barbell-stiff-leg-deadlifts",
+   "category": "Barbell",
+   "categoryId": 1,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Glutes",
+    "Gluteus Maximus",
+    "Hamstrings",
+    "Lateral Hamstrings"
+   ],
+   "musclesSecondary": [
+    "Lower back"
+   ],
+   "steps": [
+    "Stand with a barbell at your shins with your feet shoulder width apart.",
+    "Bend forward at your hips and keep your knees as fully extended as possible.",
+    "Grab the barbell and then extend your hips while maintaining a straight back.",
+    "From the standing position, lower the weight in a controlled manner.",
+    "You can either lower the weight to the floor or before you touch the floor, depending on your mobility."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-barbell-stiff-leg-deadlift-front.mp4",
+    "/api-next/videos/male-barbell-stiff-leg-deadlift-side.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-barbell-stiff-leg-deadlift-front.mp4",
+    "/api-next/videos/female-barbell-stiff-leg-deadlift-side.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "4",
+   "measure": "reps",
+   "count": "20",
+   "notes": "",
+   "block": "straight",
+   "exerciseId": 34,
+   "name": "Machine Seated Calf Raises",
+   "slug": "machine-seated-calf-raises",
+   "category": "Machine",
+   "categoryId": 4,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Calves"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Get comfortable on the machine, then place your lower thighs beneath the padded lever. Place your toes and the balls of your feet onto the foot supports.",
+    "Prevent the weight from slipping forward by gripping the handles, and release the safety bar. Lower the weight until your calves are extended.",
+    "Push your heels up to lift the padded lever and hold the contracted position, then slowly lower back down to the starting position. Repeat."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-machine-seated-calf-raise-front.mp4",
+    "/api-next/videos/male-machine-seated-calf-raise-side.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-machine-seated-calf-raise-front.mp4",
+    "/api-next/videos/female-machine-seated-calf-raise-side.mp4"
+   ]
+  }
+ ]
+}

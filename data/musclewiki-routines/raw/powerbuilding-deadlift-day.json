@@ -1,0 +1,181 @@
+{
+ "id": 93,
+ "slug": "powerbuilding-deadlift-day",
+ "name": "Powerbuilding - Deadlift Day",
+ "description": null,
+ "goal": "Get Stronger",
+ "difficultyId": 2,
+ "equipmentIds": [
+  1,
+  4,
+  7
+ ],
+ "musclesTargeted": [
+  "Lower back",
+  "Calves",
+  "Forearms",
+  "Glutes",
+  "Quads"
+ ],
+ "srcImage": "https://media.musclewiki.com/media/uploads/powerbuilding-deadlift.jpg",
+ "snapshot": "https://web.archive.org/web/20260117132309id_/https://musclewiki.com/workout/powerbuilding-deadlift-day",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "5",
+   "measure": "reps",
+   "count": "5",
+   "notes": "",
+   "block": null,
+   "exerciseId": 39,
+   "name": "Barbell Deadlift",
+   "slug": "barbell/male/traps-middle/barbell-deadlift",
+   "category": "Barbell",
+   "categoryId": 1,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Traps (mid-back)",
+    "Lower back"
+   ],
+   "musclesSecondary": [
+    "Glutes"
+   ],
+   "steps": [
+    "Stand with your mid-foot under the bar and grip the bar with your hands, about a shoulder width apart.",
+    "Bend your knees, then lift the bar by straightening your back. It is important to keep your back straight.",
+    "Stand to your full height and hold.",
+    "Lower the bar to the floor by bending your knees and keeping your back straight."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-deadlift-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-deadlift-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-deadlift-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-deadlift-side.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "3",
+   "measure": "duration",
+   "count": "30",
+   "notes": "",
+   "block": null,
+   "exerciseId": 71,
+   "name": "Kettlebell Farmers Carry",
+   "slug": "kettlebells/male/forearms/kettlebell-farmers-carry",
+   "category": "Kettlebells",
+   "categoryId": 7,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Forearms"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Hold two kettlebells in each hand.",
+    "Keep your shoulders blades pulled back and walk for a specified duration."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Kettlebells-kettlebell-farmers-carry-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Kettlebells-kettlebell-farmers-carry-front.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Kettlebells-kettlebell-farmers-carry-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Kettlebells-kettlebell-farmers-carry-front.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "4",
+   "measure": "reps",
+   "count": "12",
+   "notes": "",
+   "block": null,
+   "exerciseId": 10,
+   "name": "Machine Leg Extension",
+   "slug": "machine/male/quads/machine-leg-extension",
+   "category": "Machine",
+   "categoryId": 4,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Quads"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Sit on the machine with your back against the cushion and adjust the machine you are using so that your knees are at a 90 degree angle at the starting position.",
+    "Raise the weight by extending your knees outward, then lower your leg to the starting position. Both movements should be done in a slow, controlled motion."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-machine-leg-extension-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-machine-leg-extension-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-machine-leg-extension-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-machine-leg-extension-side.mp4"
+   ]
+  },
+  {
+   "sort": 4,
+   "sets": "4",
+   "measure": "reps",
+   "count": "15",
+   "notes": "",
+   "block": null,
+   "exerciseId": 34,
+   "name": "Machine Seated Calf Raises",
+   "slug": "machine/male/calves/machine-seated-calf-raises",
+   "category": "Machine",
+   "categoryId": 4,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Calves"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Get comfortable on the machine, then place your lower thighs beneath the padded lever. Place your toes and the balls of your feet onto the foot supports.",
+    "Prevent the weight from slipping forward by gripping the handles, and release the safety bar. Lower the weight until your calves are extended.",
+    "Push your heels up to lift the padded lever and hold the contracted position, then slowly lower back down to the starting position. Repeat."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-machine-seated-calf-raise-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-machine-seated-calf-raise-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-machine-seated-calf-raise-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-machine-seated-calf-raise-side.mp4"
+   ]
+  },
+  {
+   "sort": 5,
+   "sets": "2",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": null,
+   "exerciseId": 28,
+   "name": "Machine Hamstring Curl",
+   "slug": "machine/male/hamstrings/machine-hamstring-curl",
+   "category": "Machine",
+   "categoryId": 4,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Hamstrings"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Lay down on the machine, placing your legs beneath the padded lever. Position your legs so that the padded lever is below your calve muscles.",
+    "Support yourself by grabbing the side handles of the machine, and slowly raise the weight with your legs, toes pointed straight.",
+    "Pause at the apex of the motion, then slowly return to starting position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-machine-hamstring-curl-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-machine-hamstring-curl-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-machine-hamstring-curl-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-machine-hamstring-curl-side.mp4"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,220 @@
+{
+ "id": 105,
+ "slug": "coach-ty-full-body-bodybuilding-day-1",
+ "name": "Coach Ty's Beginner Full Body Bodybuilding - Day 1",
+ "description": null,
+ "goal": "Gain Muscle",
+ "difficultyId": 1,
+ "equipmentIds": [
+  2,
+  4,
+  9
+ ],
+ "musclesTargeted": [
+  "Calves",
+  "Lats",
+  "Chest",
+  "Front Shoulders"
+ ],
+ "srcImage": "/api-next/images/Coach_Tys_Beginner_Full_Body_Bodybuilding_-_Day_1.jpg",
+ "snapshot": "https://web.archive.org/web/20261225182738id_/https://musclewiki.com/workout/coach-ty-full-body-bodybuilding-day-1",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "2",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": "superset",
+   "exerciseId": 398,
+   "name": "Dumbbell Incline Bench Press",
+   "slug": "dumbbell-incline-bench-press",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Chest",
+    "Upper Pectoralis"
+   ],
+   "musclesSecondary": [
+    "Anterior Deltoid",
+    "Triceps",
+    "Front Shoulders"
+   ],
+   "steps": [
+    "Lay flat on the incline bench with your feet on the ground. Raise the dumbbells until you have straight arms.",
+    "Lower the dumbbells to your mid chest",
+    "Raise the dumbbells until you've locked your elbows."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Dumbbells-dumbbell-incline-bench-press-front.mp4",
+    "/api-next/videos/male-Dumbbells-dumbbell-incline-bench-press-side.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Dumbbells-dumbbell-incline-bench-press-side.mp4",
+    "/api-next/videos/female-Dumbbells-dumbbell-incline-bench-press-front.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "2",
+   "measure": "reps",
+   "count": "12",
+   "notes": "",
+   "block": "superset",
+   "exerciseId": 456,
+   "name": "Dumbbell Single Arm Row",
+   "slug": "dumbbell-single-arm-row",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Lats"
+   ],
+   "musclesSecondary": [
+    "Biceps"
+   ],
+   "steps": [
+    "Start by standing in front of a flat bench with your feet shoulder-width apart and holding a dumbbell in one hand.",
+    "Place your other hand on the bench for support, and bend at the waist so that your chest is parallel to the ground.",
+    "From this starting position, row the dumbbell up towards your chest, squeezing your shoulder blade together as you do so.",
+    "Make sure to keep your elbow close to your body and your core engaged throughout the movement."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Dumbbells-dumbbell-single-arm-row-front.mp4",
+    "/api-next/videos/male-Dumbbells-dumbbell-single-arm-row-side.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Dumbbells-dumbbell-single-arm-row-front.mp4",
+    "/api-next/videos/female-Dumbbells-dumbbell-single-arm-row-side.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "2",
+   "measure": "reps",
+   "count": "12",
+   "notes": "",
+   "block": "superset",
+   "exerciseId": 994,
+   "name": "Cable Bench Chest Fly",
+   "slug": "cable-bench-chest-fly",
+   "category": "Cables",
+   "categoryId": 9,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Chest"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Bring a bench over to the cables, set the cables just below shoulder height.",
+    "Bring both of the handles to your chest and make sure you are in the center of the cable crossover.",
+    "Press the weight forward. From there, your shoulders should horizontally abduct and adduct while your elbows stay in a fixed position."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Cables-cable-bench-chest-fly-front.mp4",
+    "/api-next/videos/male-Cables-cable-bench-chest-fly-side.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Cables-cable-bench-chest-fly-side.mp4",
+    "/api-next/videos/female-Cables-cable-bench-chest-fly-front.mp4"
+   ]
+  },
+  {
+   "sort": 4,
+   "sets": "2",
+   "measure": "reps",
+   "count": "15",
+   "notes": "",
+   "block": "superset",
+   "exerciseId": 972,
+   "name": "Cable Single Arm Neutral Grip Row",
+   "slug": "cable-single-arm-neutral-grip-row",
+   "category": "Cables",
+   "categoryId": 9,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Lats"
+   ],
+   "musclesSecondary": [
+    "Biceps"
+   ],
+   "steps": [
+    "Place the cable at shoulder height. Use a handle attachment. Face your palm toward the midline of your body.",
+    "Pull the handle back using your arms. Push out your chest.",
+    "Pull the handle towards your body until your hands are beside your abdomen."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Cables-cable-single-arm-neutral-grip-row-side.mp4",
+    "/api-next/videos/male-Cables-cable-single-arm-neutral-grip-row-front.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Cables-cable-single-arm-neutral-grip-row-side.mp4",
+    "/api-next/videos/female-Cables-cable-single-arm-neutral-grip-row-front.mp4"
+   ]
+  },
+  {
+   "sort": 5,
+   "sets": "4",
+   "measure": "reps",
+   "count": "15",
+   "notes": "",
+   "block": "straight",
+   "exerciseId": 1688,
+   "name": "Machine Plate Loaded Calf Raise",
+   "slug": "machine-plate-loaded-calf-raise",
+   "category": "Machine",
+   "categoryId": 4,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Calves"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Sit on the machine and press your back into the back pad.",
+    "Place the balls of your feet on the edge of the foot plate.",
+    "Let your heels lower until you feel a stretch in your calves, then press back up until you feel a contraction."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Machine-machine-plate-loaded-calf-raise-side.mp4",
+    "/api-next/videos/male-Machine-machine-plate-loaded-calf-raise-front.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Machine-machine-plate-loaded-calf-raise-front.mp4",
+    "/api-next/videos/female-Machine-machine-plate-loaded-calf-raise-side.mp4"
+   ]
+  },
+  {
+   "sort": 6,
+   "sets": "3",
+   "measure": "reps",
+   "count": "12",
+   "notes": "",
+   "block": "straight",
+   "exerciseId": 1068,
+   "name": "Dumbbell Standing Bayesian Lateral Raise",
+   "slug": "dumbbell-standing-bayesian-lateral-raise",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Shoulders",
+    "Lateral Deltoid",
+    "Front Shoulders"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Stand tall on lean slightly forward.",
+    "Lateral raise your arms straight out to the side until your arms are about parallel with the ground."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Dumbbells-dumbbell-standing-bayesian-lateral-raise-front.mp4",
+    "/api-next/videos/male-Dumbbells-dumbbell-standing-bayesian-lateral-raise-side.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Dumbbells-dumbbell-standing-bayesian-lateral-raise-front.mp4",
+    "/api-next/videos/female-Dumbbells-dumbbell-standing-bayesian-lateral-raise-side.mp4"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "id": 97,
+ "slug": "upper-body-beginner-workout",
+ "name": "Upper Body Beginner Workout",
+ "description": null,
+ "goal": "Gain Muscle",
+ "difficultyId": 1,
+ "equipmentIds": [
+  2,
+  9
+ ],
+ "musclesTargeted": [
+  "Biceps",
+  "Lats",
+  "Triceps",
+  "Chest",
+  "Front Shoulders"
+ ],
+ "srcImage": "https://media.musclewiki.com/media/uploads/upper-body-beginner-workout.jpg",
+ "snapshot": "https://web.archive.org/web/20260207112838id_/https://musclewiki.com/workout/upper-body-beginner-workout",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8",
+   "notes": "",
+   "block": null,
+   "exerciseId": 377,
+   "name": "Dumbbell Bench Press",
+   "slug": "dumbbells/male/triceps/dumbbell-bench-press",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Chest"
+   ],
+   "musclesSecondary": [
+    "Triceps"
+   ],
+   "steps": [
+    "Start by lying flat on a bench with a dumbbell in each hand.",
+    "Hold the dumbbells at chest level with your palms facing forward.",
+    "Engage your core and press the dumbbells upward until your arms are fully extended."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-bench-press-front_y8zKZJl.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-bench-press-side_rqe1iTe.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-dumbbell-bench-press-front_9Asgczg.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-dumbbell-bench-press-side_5wGWrBA.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": null,
+   "exerciseId": 456,
+   "name": "Dumbbell Single Arm Row",
+   "slug": "dumbbells/male/biceps/dumbbell-single-arm-row",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Lats"
+   ],
+   "musclesSecondary": [
+    "Biceps"
+   ],
+   "steps": [
+    "Start by standing in front of a flat bench with your feet shoulder-width apart and holding a dumbbell in one hand.",
+    "Place your other hand on the bench for support, and bend at the waist so that your chest is parallel to the ground.",
+    "From this starting position, row the dumbbell up towards your chest, squeezing your shoulder blade together as you do so.",
+    "Make sure to keep your elbow close to your body and your core engaged throughout the movement."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-single-arm-row-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-single-arm-row-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-single-arm-row-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-single-arm-row-side.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "3",
+   "measure": "reps",
+   "count": "12",
+   "notes": "",
+   "block": null,
+   "exerciseId": 20,
+   "name": "Dumbbell Lateral Raise",
+   "slug": "dumbbells/male/shoulders/dumbbell-lateral-raise",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Shoulders",
+    "Lateral Deltoid",
+    "Front Shoulders"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Stand up straight with dumbbells at either side, palms facing your hips.",
+    "Raise your arms on either side with a slight bend in your elbow until they are parallel with the floor. Pause at the top of the motion.",
+    "Slowly return your arms down to starting position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-lateral-raise-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-lateral-raise-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-lateral-raise-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-lateral-raise-side.mp4"
+   ]
+  },
+  {
+   "sort": 4,
+   "sets": "2",
+   "measure": "reps",
+   "count": "8",
+   "notes": "",
+   "block": null,
+   "exerciseId": 1023,
+   "name": "Cable Bar Pushdown",
+   "slug": "cables/male/triceps/cable-bar-pushdown",
+   "category": "Cables",
+   "categoryId": 9,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Triceps"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Use the bar attachment. The cable should be set all the way at the top of the machine.",
+    "Make sure to keep your upper arm glued at your side. Extend your elbows until you feel your triceps contract."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-bar-pushdown-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-bar-pushdown-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Cables-cable-bar-pushdown-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Cables-cable-bar-pushdown-side.mp4"
+   ]
+  },
+  {
+   "sort": 5,
+   "sets": "2",
+   "measure": "reps",
+   "count": "8",
+   "notes": "",
+   "block": null,
+   "exerciseId": 1021,
+   "name": "Cable Bar Curl",
+   "slug": "cables/male/biceps/cable-bar-curl",
+   "category": "Cables",
+   "categoryId": 9,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Biceps",
+    "Long Head Bicep",
+    "Short Head Bicep"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Use a bar attachment. The cable should be set all the way to the bottom of the machine.",
+    "Face the cable machine.",
+    "Stagger your stance so you have a better base of support. Face your palm forward. Flex at the elbow and extend."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-bar-curl-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-bar-curl-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Cables-cable-bar-curl-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Cables-cable-bar-curl-side.mp4"
+   ]
+  }
+ ]
+}

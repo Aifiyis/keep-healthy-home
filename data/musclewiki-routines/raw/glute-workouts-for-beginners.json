@@ -1,0 +1,113 @@
+{
+ "id": 24,
+ "slug": "glute-workouts-for-beginners",
+ "name": "Beginner Glute Workout",
+ "description": "Glute workout for beginners!",
+ "goal": "Gain Muscle",
+ "difficultyId": 1,
+ "equipmentIds": [
+  2
+ ],
+ "musclesTargeted": [
+  "Glutes",
+  "Gluteus Medius",
+  "Gluteus Maximus"
+ ],
+ "srcImage": "https://media.musclewiki.com/media/uploads/beg._glutes.jpg",
+ "snapshot": "https://web.archive.org/web/20260219031511id_/https://musclewiki.com/workout/glute-workouts-for-beginners",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "4",
+   "measure": "reps",
+   "count": "10-15",
+   "notes": "",
+   "block": null,
+   "exerciseId": 11,
+   "name": "Dumbbell Goblet Squat",
+   "slug": "dumbbells/male/glutes/dumbbell-goblet-squat",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Glutes",
+    "Quads"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Hold the weight tucked into your upper chest area, keeping your elbows in. Your feet should be slightly wider than shoulder width.",
+    "Sink down into the squat, keeping your elbows inside the track of your knees.",
+    "Push through your heels while keeping your chest up and return to starting position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-goblet-squat-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-goblet-squat-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-dumbbell-goblet-squat-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-dumbbell-goblet-squat-side.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "4",
+   "measure": "reps",
+   "count": "10-15",
+   "notes": "",
+   "block": null,
+   "exerciseId": 286,
+   "name": "Dumbbell Hip Thrust",
+   "slug": "dumbbells/male/glutes/dumbbell-hip-thrust",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Glutes"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Place your shoulder blades against a box or bench that won't move.",
+    "Both your feet should be planted and your heels should not come off the floor. Point your toes forward.",
+    "Break at the hips. Seek the longest range of motion possible. Focus on the top end of the movement. Push your hips as high as possible on each rep."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-hip-thrust-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-hip-thrust-front.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-hip-thrust-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-hip-thrust-side.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "2",
+   "measure": "reps",
+   "count": "12-15",
+   "notes": "",
+   "block": null,
+   "exerciseId": 580,
+   "name": "Dumbbell Standing Hip Abduction",
+   "slug": "dumbbells/male/glutes/dumbbell-standing-hip-abduction",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Glutes"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Stand with a dumbbell held on the side of your leg.",
+    "Raise that leg laterally as high as your hip range of motion allows for."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-standing-hip-abduction-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-standing-hip-abduction-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-dumbbell-standing-hip-abduction-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-dumbbell-standing-hip-abduction-side.mp4"
+   ]
+  }
+ ]
+}

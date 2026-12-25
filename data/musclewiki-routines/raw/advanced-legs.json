@@ -1,0 +1,156 @@
+{
+ "id": 86,
+ "slug": "advanced-legs",
+ "name": "Legs for Advanced Lifters",
+ "description": null,
+ "goal": "Gain Muscle",
+ "difficultyId": 3,
+ "equipmentIds": [
+  1,
+  4
+ ],
+ "musclesTargeted": [
+  "Calves",
+  "Glutes",
+  "Hamstrings",
+  "Quads"
+ ],
+ "srcImage": "https://media.musclewiki.com/media/uploads/advanced-legs-workout.jpg",
+ "snapshot": "https://web.archive.org/web/20251213041852id_/https://musclewiki.com/workout/advanced-legs",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8",
+   "notes": "",
+   "block": null,
+   "exerciseId": 299,
+   "name": "Barbell Front Squat Bodybuilding",
+   "slug": "barbell/male/glutes/barbell-front-squat-bodybuilding",
+   "category": "Barbell",
+   "categoryId": 1,
+   "difficulty": "Advanced",
+   "musclesPrimary": [
+    "Glutes",
+    "Quads"
+   ],
+   "musclesSecondary": [
+    "Abdominals"
+   ],
+   "steps": [
+    "Measure your shoulders against the bar to make sure you're even. Throw your shoulders under the bar. The bar should be digging into your neck slightly.",
+    "Make sure to push your elbows up to the ceiling for the entire rep. To make sure you don't get too pitched forward.",
+    "Use the squat stance you would use for a back or goblet squat. Push your hips back to initiate the squat. Break at the knees until you hit parallel depth.",
+    "Squat back up to a standing position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-front-squat-bodybuilding-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-front-squat-bodybuilding-front.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-front-squat-bodybuilding-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-front-squat-bodybuilding-front.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8",
+   "notes": "",
+   "block": null,
+   "exerciseId": 301,
+   "name": "Barbell Low Bar Good Morning",
+   "slug": "barbell/male/lowerback/barbell-low-bar-good-morning",
+   "category": "Barbell",
+   "categoryId": 1,
+   "difficulty": "Advanced",
+   "musclesPrimary": [
+    "Hamstrings",
+    "Lateral Hamstrings"
+   ],
+   "musclesSecondary": [
+    "Glutes"
+   ],
+   "steps": [
+    "Place the bar between your traps and rear delts. Pull your shoulder blades back to give the bar a shelf to sit on.",
+    "Push your hips back until you feel a stretch in your hamstrings. This means you're nearing the end of your Range of Motion with out rounding your spine.",
+    "When you feel the stretch push your hips forward until you'e in a standing position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-low-bar-good-morning-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-low-bar-good-morning-front.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-low-bar-good-morning-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-low-bar-good-morning-front.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "3",
+   "measure": "reps",
+   "count": "12",
+   "notes": "",
+   "block": null,
+   "exerciseId": 9,
+   "name": "Machine Leg Press",
+   "slug": "machine/male/glutes/machine-leg-press",
+   "category": "Machine",
+   "categoryId": 4,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Glutes",
+    "Quads"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Place your legs on the platform with your feet at shoulder width.",
+    "Release the weight and extend your legs fully, without locking your knees.",
+    "Lower the weight until your legs are at a 90° angle (but DO NOT allow your butt and lower back to rise off of the pad. This will put your lower back in a rounded position, which is very dangerous.)",
+    "Raise the weight back to starting position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-machine-leg-press-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-machine-leg-press-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Machine-leg-press-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Machine-leg-press-side.mp4"
+   ]
+  },
+  {
+   "sort": 4,
+   "sets": "5",
+   "measure": "reps",
+   "count": "15",
+   "notes": "",
+   "block": null,
+   "exerciseId": 33,
+   "name": "Machine Standing Calf Raises",
+   "slug": "machine/male/calves/machine-standing-calf-raises",
+   "category": "Machine",
+   "categoryId": 4,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Calves"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Adjust the machine in accordance with your height and place your shoulders underneath the padded lever.",
+    "The balls of your feet should be supporting your weight on the calve block, your heels extending off of it.",
+    "Extend your heels upwards while keeping your knees stationary, and pause at the contracted position.",
+    "Slowly return to the starting position. Repeat."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-machine-standing-calf-raises-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-machine-standing-calf-raises-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-machine-standing-calf-raises-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-machine-standing-calf-raises-side.mp4"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,152 @@
+{
+ "id": 83,
+ "slug": "legs-for-intermediates",
+ "name": "Legs for Intermediates",
+ "description": null,
+ "goal": "Gain Muscle",
+ "difficultyId": 2,
+ "equipmentIds": [
+  1,
+  4
+ ],
+ "musclesTargeted": [
+  "Calves",
+  "Glutes",
+  "Hamstrings",
+  "Quads"
+ ],
+ "srcImage": "https://media.musclewiki.com/media/uploads/legs-intermediate-workout.jpg",
+ "snapshot": "https://web.archive.org/web/20251214232417id_/https://musclewiki.com/workout/legs-for-intermediates",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8",
+   "notes": "",
+   "block": null,
+   "exerciseId": 314,
+   "name": "Barbell High Bar Squat",
+   "slug": "barbell/male/glutes/barbell-high-bar-squat",
+   "category": "Barbell",
+   "categoryId": 1,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Glutes",
+    "Quads"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Place the bar on top of your traps.",
+    "Push your hips back and break at the knees. Push your elbows forward to keep yourself from getting pitched too far forward.",
+    "Aim to get your hamstrings to parallel with the floor.",
+    "Push your heels into the floor and squat back to a standing position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-high-bar-squat-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-high-bar-squat-front.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-high-bar-squat-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-high-bar-squat-front.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8",
+   "notes": "",
+   "block": null,
+   "exerciseId": 313,
+   "name": "Barbell Romanian Deadlift",
+   "slug": "barbell/male/lowerback/barbell-romanian-deadlift",
+   "category": "Barbell",
+   "categoryId": 1,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Glutes",
+    "Hamstrings",
+    "Lateral Hamstrings"
+   ],
+   "musclesSecondary": [
+    "Lower back"
+   ],
+   "steps": [
+    "Take a shoulder width, double overhand or mixed grip.",
+    "Push your hips back while leaving your knees mostly extended. Look for a stretch in your hamstrings.",
+    "When you feel the stretch, push your hips forward until you're back in a standing position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-romanian-deadlift-side_dnNh5UH.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-romanian-deadlift-front.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-romanian-deadlift-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-romanian-deadlift-side.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "2",
+   "measure": "reps",
+   "count": "12",
+   "notes": "",
+   "block": null,
+   "exerciseId": 10,
+   "name": "Machine Leg Extension",
+   "slug": "machine/male/quads/machine-leg-extension",
+   "category": "Machine",
+   "categoryId": 4,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Quads"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Sit on the machine with your back against the cushion and adjust the machine you are using so that your knees are at a 90 degree angle at the starting position.",
+    "Raise the weight by extending your knees outward, then lower your leg to the starting position. Both movements should be done in a slow, controlled motion."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-machine-leg-extension-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-machine-leg-extension-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-machine-leg-extension-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-machine-leg-extension-side.mp4"
+   ]
+  },
+  {
+   "sort": 4,
+   "sets": "5",
+   "measure": "reps",
+   "count": "20",
+   "notes": "",
+   "block": null,
+   "exerciseId": 33,
+   "name": "Machine Standing Calf Raises",
+   "slug": "machine/male/calves/machine-standing-calf-raises",
+   "category": "Machine",
+   "categoryId": 4,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Calves"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Adjust the machine in accordance with your height and place your shoulders underneath the padded lever.",
+    "The balls of your feet should be supporting your weight on the calve block, your heels extending off of it.",
+    "Extend your heels upwards while keeping your knees stationary, and pause at the contracted position.",
+    "Slowly return to the starting position. Repeat."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-machine-standing-calf-raises-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-machine-standing-calf-raises-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-machine-standing-calf-raises-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-machine-standing-calf-raises-side.mp4"
+   ]
+  }
+ ]
+}

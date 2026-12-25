@@ -1,0 +1,158 @@
+{
+ "id": 11,
+ "slug": "beginner-bodybuilder-chest-and-shoulders",
+ "name": "Beginner Bodybuilder - Chest and Shoulders",
+ "description": "Beginner bodybuilding routine for those new to the gym.",
+ "goal": "Gain Muscle",
+ "difficultyId": 1,
+ "equipmentIds": [
+  1,
+  2
+ ],
+ "musclesTargeted": [
+  "Shoulders",
+  "Chest"
+ ],
+ "srcImage": "https://media.musclewiki.com/media/uploads/chest_and_shou.jpg",
+ "snapshot": "https://web.archive.org/web/20260113191432id_/https://musclewiki.com/workout/beginner-bodybuilder-chest-and-shoulders",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "3",
+   "measure": "reps",
+   "count": "5-8",
+   "notes": "Start first exercise in this routine at light weight for warmup. If you're trying to improve your set weight, lower the reps and raise the weights and incrementally increase your reps at the same weight in following weeks.",
+   "block": null,
+   "exerciseId": 4,
+   "name": "Barbell Bench Press",
+   "slug": "barbell/male/chest/barbell-bench-press",
+   "category": "Barbell",
+   "categoryId": 1,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Chest"
+   ],
+   "musclesSecondary": [
+    "Triceps",
+    "Lateral Head Triceps",
+    "Medial Head Triceps"
+   ],
+   "steps": [
+    "Lay flat on the bench with your feet on the ground. With straight arms unrack the bar.",
+    "Lower the bar to your mid chest",
+    "Raise the bar until you've locked your elbows."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-barbell-bench-press-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-barbell-bench-press-side_KciuhbB.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-barbell-bench-press-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-barbell-bench-press-side.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "2",
+   "measure": "reps",
+   "count": "6-10",
+   "notes": "",
+   "block": null,
+   "exerciseId": 55,
+   "name": "Barbell Incline Bench Press",
+   "slug": "barbell/male/anterior-deltoid/barbell-incline-bench-press",
+   "category": "Barbell",
+   "categoryId": 1,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Chest"
+   ],
+   "musclesSecondary": [
+    "Shoulders",
+    "Triceps"
+   ],
+   "steps": [
+    "Position the bench between 30 and 45 degrees.",
+    "Lay flat on the bench with your feet on the ground. With straight arms unrack the bar.",
+    "Lower the bar to your mid chest",
+    "Raise the bar (slowly and controlled) until you've locked your elbows."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-incline-bench-press-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-incline-bench-press-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-incline-bench-press-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-incline-bench-press-side.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "2",
+   "measure": "reps",
+   "count": "5-8",
+   "notes": "",
+   "block": null,
+   "exerciseId": 45,
+   "name": "Dumbbell Seated Overhead Press",
+   "slug": "dumbbells/male/shoulders/dumbbell-seated-overhead-press",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Shoulders",
+    "Anterior Deltoid",
+    "Front Shoulders"
+   ],
+   "musclesSecondary": [
+    "Lateral Deltoid",
+    "Triceps"
+   ],
+   "steps": [
+    "Sit on a bench with back support. Raise the dumbbells to shoulder height with your palms forward.",
+    "Raise the dumbbells upwards and pause at the contracted position.",
+    "Lower the weights back to starting position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-seated-overhead-press-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-seated-overhead-press-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-dumbbell-seated-overhead-press-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-dumbbell-seated-overhead-press-side.mp4"
+   ]
+  },
+  {
+   "sort": 5,
+   "sets": "2",
+   "measure": "reps",
+   "count": "6-10",
+   "notes": "",
+   "block": null,
+   "exerciseId": 376,
+   "name": "Dumbbell Bayesian Lateral Raise",
+   "slug": "dumbbells/male/shoulders/dumbbell-bayesian-lateral-raise",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Shoulders",
+    "Lateral Deltoid",
+    "Front Shoulders"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Lay on an incline bench and let your arms freely.",
+    "Lateral raise your arms straight out to the side until your arms are about parallel with the ground."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-bayesian-lateral-raise-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-bayesian-lateral-raise-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-dumbbell-bayesian-lateral-raise-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-dumbbell-bayesian-lateral-raise-side.mp4"
+   ]
+  }
+ ]
+}

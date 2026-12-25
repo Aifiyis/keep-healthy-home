@@ -1,0 +1,257 @@
+{
+ "id": 107,
+ "slug": "coach-ty-full-body-advanced-bodybuilding-day-1",
+ "name": "Coach Ty's Advanced Full Body Bodybuilding -  Day 1",
+ "description": null,
+ "goal": "Gain Muscle",
+ "difficultyId": 3,
+ "equipmentIds": [
+  1,
+  2,
+  4
+ ],
+ "musclesTargeted": [
+  "Biceps",
+  "Calves",
+  "Hamstrings",
+  "Lats",
+  "Triceps",
+  "Quads",
+  "Chest"
+ ],
+ "srcImage": null,
+ "snapshot": "https://web.archive.org/web/20261225180749id_/https://musclewiki.com/workout/coach-ty-full-body-advanced-bodybuilding-day-1",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "4",
+   "measure": "reps",
+   "count": "8",
+   "notes": "",
+   "block": "superset",
+   "exerciseId": 314,
+   "name": "Barbell High Bar Squat",
+   "slug": "barbell-high-bar-squat",
+   "category": "Barbell",
+   "categoryId": 1,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Glutes",
+    "Quads"
+   ],
+   "musclesSecondary": [
+    "Lower back"
+   ],
+   "steps": [
+    "Place the bar on top of your traps.",
+    "Push your hips back and break at the knees. Push your elbows forward to keep yourself from getting pitched too far forward.",
+    "Aim to get your hamstrings to parallel with the floor.",
+    "Push your heels into the floor and squat back to a standing position."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Barbell-barbell-high-bar-squat-side.mp4",
+    "/api-next/videos/male-Barbell-barbell-high-bar-squat-front.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Barbell-barbell-high-bar-squat-side.mp4",
+    "/api-next/videos/female-Barbell-barbell-high-bar-squat-front.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "2",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": "superset",
+   "exerciseId": 705,
+   "name": "Glute Ham Raise",
+   "slug": "glute-ham-raise",
+   "category": "Machine",
+   "categoryId": 4,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Hamstrings"
+   ],
+   "musclesSecondary": [
+    "Glutes"
+   ],
+   "steps": [
+    "Position yourself on a glute ham raise machine or find a suitable substitute like a stability ball or bench.",
+    "Adjust the equipment to fit your body by setting the footplate at an appropriate height and making sure your feet are securely anchored.",
+    "Begin the movement by slowly lowering your upper body towards the ground while keeping your torso and legs aligned.",
+    "Once you reach the lowest point where your body is parallel to the ground or as far as you can comfortably go, pause briefly.",
+    "Engage your glutes and hamstrings again as you push yourself back up to the starting position, using the strength of your posterior chain muscles."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-machine-glute-ham-raise-front.mp4",
+    "/api-next/videos/male-machine-glute-ham-raise-side.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-machine-glute-ham-raise-side.mp4",
+    "/api-next/videos/female-machine-glute-ham-raise-front.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "2",
+   "measure": "reps",
+   "count": "12",
+   "notes": "",
+   "block": "superset",
+   "exerciseId": 404,
+   "name": "Dumbbell Internally Rotated Incline Chest Fly",
+   "slug": "dumbbell-internally-rotated-incline-chest-fly",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Chest"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Lay on an incline bench with two dumbbells extended in front of you.",
+    "You should have a slight bend in your elbows and maintain that bend. Your shoulder joint should do all the movement. You should have an overhand grip.",
+    "Bring the dumbbells out to your side. Stop the dumbbells before going behind your body.",
+    "Bring the dumbbells back together at the top."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Dumbbells-dumbbell-internally-rotated-incline-chest-fly-front.mp4",
+    "/api-next/videos/male-Dumbbells-dumbbell-internally-rotated-incline-chest-fly-side.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Dumbbells-dumbbell-internally-rotated-incline-chest-fly-front.mp4",
+    "/api-next/videos/female-Dumbbells-dumbbell-internally-rotated-incline-chest-fly-side.mp4"
+   ]
+  },
+  {
+   "sort": 4,
+   "sets": "3",
+   "measure": "reps",
+   "count": "12",
+   "notes": "",
+   "block": "superset",
+   "exerciseId": 456,
+   "name": "Dumbbell Single Arm Row",
+   "slug": "dumbbell-single-arm-row",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Lats"
+   ],
+   "musclesSecondary": [
+    "Biceps"
+   ],
+   "steps": [
+    "Start by standing in front of a flat bench with your feet shoulder-width apart and holding a dumbbell in one hand.",
+    "Place your other hand on the bench for support, and bend at the waist so that your chest is parallel to the ground.",
+    "From this starting position, row the dumbbell up towards your chest, squeezing your shoulder blade together as you do so.",
+    "Make sure to keep your elbow close to your body and your core engaged throughout the movement."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Dumbbells-dumbbell-single-arm-row-front.mp4",
+    "/api-next/videos/male-Dumbbells-dumbbell-single-arm-row-side.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Dumbbells-dumbbell-single-arm-row-front.mp4",
+    "/api-next/videos/female-Dumbbells-dumbbell-single-arm-row-side.mp4"
+   ]
+  },
+  {
+   "sort": 5,
+   "sets": "2",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": "superset",
+   "exerciseId": 2,
+   "name": "Dumbbell Curl",
+   "slug": "dumbbell-curl",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Biceps"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Stand up straight with a dumbbell in each hand at arm's length.",
+    "Raise one dumbbell and twist your forearm until it is vertical and your palm faces the shoulder.",
+    "Lower to original position and repeat with opposite arm"
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Dumbbells-dumbbell-curl-front.mp4",
+    "/api-next/videos/male-Dumbbells-dumbbell-curl-side.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Dumbbells-dumbbell-curl-front.mp4",
+    "/api-next/videos/female-Dumbbells-dumbbell-curl-side.mp4"
+   ]
+  },
+  {
+   "sort": 6,
+   "sets": "2",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": "superset",
+   "exerciseId": 444,
+   "name": "Dumbbell Overhead Tricep Extension",
+   "slug": "dumbbell-overhead-tricep-extension",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Triceps",
+    "Long Head Tricep"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Hold a dumbbell overhead.",
+    "Flex at the elbows until the dumbbell is behind your head.",
+    "Then extend your elbows until the dumbbell is back in the starting position."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Dumbbells-dumbbell-overhead-tricep-extension-side.mp4",
+    "/api-next/videos/male-Dumbbells-dumbbell-overhead-tricep-extension-front.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Dumbbells-dumbbell-overhead-tricep-extension-front.mp4",
+    "/api-next/videos/female-Dumbbells-dumbbell-overhead-tricep-extension-side.mp4"
+   ]
+  },
+  {
+   "sort": 7,
+   "sets": "4",
+   "measure": "reps",
+   "count": "15",
+   "notes": "",
+   "block": "straight",
+   "exerciseId": 33,
+   "name": "Machine Standing Calf Raises",
+   "slug": "machine-standing-calf-raises",
+   "category": "Machine",
+   "categoryId": 4,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Calves"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Adjust the machine in accordance with your height and place your shoulders underneath the padded lever.",
+    "The balls of your feet should be supporting your weight on the calve block, your heels extending off of it.",
+    "Extend your heels upwards while keeping your knees stationary, and pause at the contracted position.",
+    "Slowly return to the starting position. Repeat."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-machine-standing-calf-raises-front.mp4",
+    "/api-next/videos/male-machine-standing-calf-raises-side.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-machine-standing-calf-raises-front.mp4",
+    "/api-next/videos/female-machine-standing-calf-raises-side.mp4"
+   ]
+  }
+ ]
+}

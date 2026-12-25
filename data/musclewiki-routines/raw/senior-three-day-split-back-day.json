@@ -1,0 +1,153 @@
+{
+ "id": 61,
+ "slug": "senior-three-day-split-back-day",
+ "name": "Senior Three Day Split - Back Day",
+ "description": "Back day includes bicep work, focusing on pulling exercise. Ensure you use light enough weight when you exercise your rear deltoids to avoid injuries.",
+ "goal": "Get Stronger",
+ "difficultyId": 1,
+ "equipmentIds": [
+  2,
+  4
+ ],
+ "musclesTargeted": [
+  "Biceps",
+  "Traps (mid-back)",
+  "Lats",
+  "Posterior Deltoid"
+ ],
+ "srcImage": "https://media.musclewiki.com/media/uploads/senior_workout_2.jpg",
+ "snapshot": "https://web.archive.org/web/20260118181128id_/https://musclewiki.com/workout/senior-three-day-split-back-day",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10-12",
+   "notes": "",
+   "block": null,
+   "exerciseId": 824,
+   "name": "Narrow Pulldown",
+   "slug": "machine/male/biceps/narrow-pulldown",
+   "category": "Machine",
+   "categoryId": 4,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Lats"
+   ],
+   "musclesSecondary": [
+    "Biceps",
+    "Traps (mid-back)"
+   ],
+   "steps": [
+    "Use the Straight Bar attachment.",
+    "Hold the attachment as you sit on the machine and put your legs under the leg pads.",
+    "Pull the bar to your clavicle, then raise back up until your arm are extended."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Machine-narrow-pulldown-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Machine-narrow-pulldown-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Machine-narrow-pulldown-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Machine-narrow-pulldown-side.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10-12",
+   "notes": "",
+   "block": null,
+   "exerciseId": 21,
+   "name": "Dumbbell Rear Delt Fly",
+   "slug": "dumbbells/male/shoulders/dumbbell-rear-delt-fly",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Shoulders",
+    "Posterior Deltoid",
+    "Rear Shoulders"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "With dumbbells in either hand, bend your knees with your feet slightly bowed out. Arch your back above your knees, and start with the weights touching in front of your chest.",
+    "With bent elbows, raise your arms up to shoulder level, pausing at the at the end of the motion.",
+    "Slowly lower your arms back to starting position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-rear-delt-fly-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-rear-delt-fly-front.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-rear-delt-fly-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-rear-delt-fly-side.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10-12",
+   "notes": "",
+   "block": null,
+   "exerciseId": 433,
+   "name": "Dumbbell Kneeling Single Arm Row",
+   "slug": "dumbbells/male/biceps/dumbbell-kneeling-single-arm-row",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Lats"
+   ],
+   "musclesSecondary": [
+    "Biceps"
+   ],
+   "steps": [
+    "Place one hand and one knee on a bench. Make sure you keep a flat back.",
+    "Pull the dumbbell toward the ceiling.",
+    "Make sure to avoid any jerking or rotating."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-kneeling-single-arm-row-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-kneeling-single-arm-row-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-kneeling-single-arm-row-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-kneeling-single-arm-row-side.mp4"
+   ]
+  },
+  {
+   "sort": 4,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10-12",
+   "notes": "",
+   "block": null,
+   "exerciseId": 2,
+   "name": "Dumbbell Curl",
+   "slug": "dumbbells/male/biceps/dumbbell-curl",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Biceps"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Stand up straight with a dumbbell in each hand at arm's length.",
+    "Raise one dumbbell and twist your forearm until it is vertical and your palm faces the shoulder.",
+    "Lower to original position and repeat with opposite arm"
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-curl-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-curl-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-curl-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-curl-side.mp4"
+   ]
+  }
+ ]
+}

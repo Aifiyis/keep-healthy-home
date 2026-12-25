@@ -1,0 +1,211 @@
+{
+ "id": 9,
+ "slug": "intermediate-bodyweight-workout",
+ "name": "Intermediate Bodyweight Workout",
+ "description": "All bodyweight intermediate level workout to be done from home or at a park.",
+ "goal": "Gain Muscle",
+ "difficultyId": 2,
+ "equipmentIds": [
+  3
+ ],
+ "musclesTargeted": [
+  "Abdominals",
+  "Calves",
+  "Glutes",
+  "Triceps",
+  "Quads",
+  "Chest"
+ ],
+ "srcImage": "https://media.musclewiki.com/media/uploads/int_bw.jpg",
+ "snapshot": "https://web.archive.org/web/20251207223551id_/https://musclewiki.com/workout/intermediate-bodyweight-workout",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "4",
+   "measure": "reps",
+   "count": "6-10",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 190,
+   "name": "Forward Lunges",
+   "slug": "bodyweight/male/glutes/forward-lunges",
+   "category": "Bodyweight",
+   "categoryId": 3,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Glutes",
+    "Quads"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Step forward with one leg.",
+    "Lower your body until your rear knee nearly touches the ground.",
+    "Ensure you remain upright, and your front knee stay above the front foot.",
+    "Push off the floor with your front foot until you return to the starting position. Switch legs."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-forward-lunges-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-forward-lunges-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Bodyweight-forward-lunges-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Bodyweight-forward-lunges-side.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8-12",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 182,
+   "name": "Push Up",
+   "slug": "bodyweight/male/chest/push-up",
+   "category": "Bodyweight",
+   "categoryId": 3,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Chest"
+   ],
+   "musclesSecondary": [
+    "Anterior Deltoid",
+    "Triceps"
+   ],
+   "steps": [
+    "Place your hands firmly on the ground, directly under shoulders.",
+    "Flatten your back so your entire body is straight and slowly lower your body",
+    "Draw shoulder blades back and down, keeping elbows tucked close to your body",
+    "Exhale as you push back to the starting position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-push-up-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-push-up-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Bodyweight-push-up-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Bodyweight-push-up-side.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "3",
+   "measure": "duration",
+   "count": "15-20",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 473,
+   "name": "Dumbbell Elbow Side Plank",
+   "slug": "dumbbells/male/obliques/dumbbell-elbow-side-plank",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Obliques"
+   ],
+   "musclesSecondary": [],
+   "steps": [],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-elbow-side-plank-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-elbow-side-plank-front.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-elbow-side-plank-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-elbow-side-plank-front.mp4"
+   ]
+  },
+  {
+   "sort": 4,
+   "sets": "3",
+   "measure": "duration",
+   "count": "30-45",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 327,
+   "name": "Hand Plank",
+   "slug": "bodyweight/male/abdominals/hand-plank",
+   "category": "Bodyweight",
+   "categoryId": 3,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Abdominals"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Start in a kneeling position with your hands planted on the ground.",
+    "Pick your knees up off the ground. Hold in this position with a flat back."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-bodyweight-hand-plank-side_GnZ2NZh.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-bodyweight-hand-plank-front_ZnMlFBF.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-bodyweight-hand-plank-side_PurCsSV.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-bodyweight-hand-plank-front_SFgElyI.mp4"
+   ]
+  },
+  {
+   "sort": 5,
+   "sets": "3",
+   "measure": "reps",
+   "count": "12-20",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 196,
+   "name": "Kickbacks",
+   "slug": "bodyweight/male/glutes/kickbacks",
+   "category": "Bodyweight",
+   "categoryId": 3,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Hamstrings"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Get down on all fours and position your hands under your shoulders and your knees under your hips.",
+    "Kick back with one leg and squeeze your glutes.",
+    "Slowly return to starting position by bending your knee and lowering your leg.",
+    "Switch Legs. Repeat."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-kickbacks-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-kickbacks-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Bodyweight-kickbacks-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Bodyweight-kickbacks-side.mp4"
+   ]
+  },
+  {
+   "sort": 6,
+   "sets": "3",
+   "measure": "reps",
+   "count": "12-20",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 202,
+   "name": "Calf Raises",
+   "slug": "bodyweight/male/calves/calf-raises",
+   "category": "Bodyweight",
+   "categoryId": 3,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Calves"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Balance on the balls of your feet on the platform or plates, leaning forward to use the wall to assist with balance.",
+    "Lower the heels of your feet towards the ground and pause, then push through the balls of your feet like you are standing tip toe, pausing at the apex of the motion.",
+    "Repeat as necessary."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-calf-raises-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-calf-raises-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Bodyweight-calf-raises-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Bodyweight-calf-raises-front.mp4"
+   ]
+  }
+ ]
+}

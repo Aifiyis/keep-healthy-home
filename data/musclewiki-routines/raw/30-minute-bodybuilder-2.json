@@ -1,0 +1,163 @@
+{
+ "id": 116,
+ "slug": "30-minute-bodybuilder-2",
+ "name": "30 Minute Bodybuilder Workout 2",
+ "description": null,
+ "goal": "Gain Muscle",
+ "difficultyId": 1,
+ "equipmentIds": [
+  1,
+  4
+ ],
+ "musclesTargeted": [
+  "Biceps",
+  "Glutes",
+  "Hamstrings",
+  "Lats",
+  "Triceps",
+  "Quads",
+  "Chest"
+ ],
+ "srcImage": "/api-next/images/30min-workout-app.jpg",
+ "snapshot": "https://web.archive.org/web/20261225181912id_/https://musclewiki.com/workout/30-minute-bodybuilder-2",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "2",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": "superset",
+   "exerciseId": 313,
+   "name": "Barbell Romanian Deadlift",
+   "slug": "barbell-romanian-deadlift",
+   "category": "Barbell",
+   "categoryId": 1,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Glutes",
+    "Gluteus Maximus",
+    "Hamstrings",
+    "Lateral Hamstrings"
+   ],
+   "musclesSecondary": [
+    "Lower back"
+   ],
+   "steps": [
+    "Take a shoulder width, double overhand or mixed grip.",
+    "Push your hips back while leaving your knees mostly extended. Look for a stretch in your hamstrings.",
+    "When you feel the stretch, push your hips forward until you're back in a standing position."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Barbell-barbell-romanian-deadlift-side_dnNh5UH.mp4",
+    "/api-next/videos/male-Barbell-barbell-romanian-deadlift-front.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Barbell-barbell-romanian-deadlift-front.mp4",
+    "/api-next/videos/female-Barbell-barbell-romanian-deadlift-side.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "2",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": "superset",
+   "exerciseId": 377,
+   "name": "Dumbbell Bench Press",
+   "slug": "dumbbell-bench-press",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Chest"
+   ],
+   "musclesSecondary": [
+    "Anterior Deltoid",
+    "Triceps",
+    "Front Shoulders"
+   ],
+   "steps": [
+    "Start by lying flat on a bench with a dumbbell in each hand.",
+    "Hold the dumbbells at chest level with your palms facing forward.",
+    "Engage your core and press the dumbbells upward until your arms are fully extended."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-dumbbell-bench-press-front_y8zKZJl.mp4",
+    "/api-next/videos/male-dumbbell-bench-press-side_rqe1iTe.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-dumbbell-bench-press-front_9Asgczg.mp4",
+    "/api-next/videos/female-dumbbell-bench-press-side_5wGWrBA.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "2",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": "superset",
+   "exerciseId": 414,
+   "name": "Dumbbell Reverse Lunge",
+   "slug": "dumbbell-reverse-lunge",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Glutes",
+    "Quads"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Hold two dumbbells by your side.",
+    "Take a big step backwards with your left leg, lowering your body until your left thigh is parallel to the ground and your right knee is bent at a 90-degree angle.",
+    "Push through your right heel to return to standing, bringing your left leg back to starting position.",
+    "Repeat the movement on the other side, stepping backwards with your right leg and lowering your body until your right thigh is parallel to the ground and your left knee is bent at a 90-degree angle."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Dumbbells-dumbbell-reverse-lunge-side.mp4",
+    "/api-next/videos/male-Dumbbells-dumbbell-reverse-lunge-front.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Dumbbells-dumbbell-reverse-lunge-side.mp4",
+    "/api-next/videos/female-Dumbbells-dumbbell-reverse-lunge-front.mp4"
+   ]
+  },
+  {
+   "sort": 4,
+   "sets": "2",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": "superset",
+   "exerciseId": 23,
+   "name": "Machine Pulldown",
+   "slug": "machine-pulldown",
+   "category": "Machine",
+   "categoryId": 4,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Lats"
+   ],
+   "musclesSecondary": [
+    "Biceps"
+   ],
+   "steps": [
+    "Grip the bar with the palms facing forward, your hands need to be spaced out at a distance wider than shoulder width.",
+    "As you have both arms extended in front of you holding the bar, bring your torso back around 30 degrees while sticking your chest out.",
+    "Pull the bar down to about chin level or a little lower in a smooth movement whilst squeezing the shoulder blades together.",
+    "After a second of squeezing, slowly raise the bar back to the starting position when your arms are fully extended."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-machine-pulldown-front.mp4",
+    "/api-next/videos/male-machine-pulldown-side.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-machine-pulldown-front.mp4",
+    "/api-next/videos/female-machine-pulldown-side.mp4"
+   ]
+  }
+ ]
+}

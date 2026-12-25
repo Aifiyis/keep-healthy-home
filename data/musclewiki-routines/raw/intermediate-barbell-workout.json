@@ -1,0 +1,224 @@
+{
+ "id": 3,
+ "slug": "intermediate-barbell-workout",
+ "name": "Intermediate Barbell Workout",
+ "description": "All barbell intermediate",
+ "goal": "Gain Muscle",
+ "difficultyId": 2,
+ "equipmentIds": [
+  1
+ ],
+ "musclesTargeted": [
+  "Biceps",
+  "Calves",
+  "Glutes",
+  "Lats",
+  "Shoulders",
+  "Quads",
+  "Chest"
+ ],
+ "srcImage": "https://media.musclewiki.com/media/uploads/intermediate_bb.jpg",
+ "snapshot": "https://web.archive.org/web/20260217043913id_/https://musclewiki.com/workout/intermediate-barbell-workout",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "3",
+   "measure": "reps",
+   "count": "6-10",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 4,
+   "name": "Barbell Bench Press",
+   "slug": "barbell/male/chest/barbell-bench-press",
+   "category": "Barbell",
+   "categoryId": 1,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Chest"
+   ],
+   "musclesSecondary": [
+    "Triceps",
+    "Lateral Head Triceps",
+    "Medial Head Triceps"
+   ],
+   "steps": [
+    "Lay flat on the bench with your feet on the ground. With straight arms unrack the bar.",
+    "Lower the bar to your mid chest",
+    "Raise the bar until you've locked your elbows."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-barbell-bench-press-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-barbell-bench-press-side_KciuhbB.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-barbell-bench-press-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-barbell-bench-press-side.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "3",
+   "measure": "reps",
+   "count": "6-10",
+   "notes": "2",
+   "block": null,
+   "exerciseId": 348,
+   "name": "Barbell Reverse Lunge",
+   "slug": "barbell/male/glutes/barbell-reverse-lunge",
+   "category": "Barbell",
+   "categoryId": 1,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Quads"
+   ],
+   "musclesSecondary": [
+    "Glutes"
+   ],
+   "steps": [
+    "Start by standing with your feet about hip-width apart, with a barbell on your shoulders. Your feet should be slightly pointed outward, and your shoulders should be down and relaxed.",
+    "Step backward with one foot, lowering your body until your front thigh is parallel to the ground and your back knee is hovering just above the ground.",
+    "Push off your back foot, returning to the starting position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-barbell-reverse-lunge-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-barbell-reverse-lunge-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-barbell-reverse-lunge-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-barbell-reverse-lunge-side.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8-12",
+   "notes": "34",
+   "block": null,
+   "exerciseId": 303,
+   "name": "Barbell Overhead Press",
+   "slug": "barbell/male/shoulders/barbell-overhead-press",
+   "category": "Barbell",
+   "categoryId": 1,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Shoulders",
+    "Front Shoulders"
+   ],
+   "musclesSecondary": [
+    "Triceps"
+   ],
+   "steps": [
+    "Take a roughly shoulder width grip. There should be a straight line from your elbow to fist (vertical forearms).",
+    "Pull your chin back and press the weight toward the ceiling by extending at the elbow joint and flexing at the shoulder joint.",
+    "Press until your elbows are extended and push your head forward slightly.",
+    "Return to the start position with control. Pulling your chin back to allow the bar to pass your face safely."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-overhead-press-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-overhead-press-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-overhead-press-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-overhead-press-side.mp4"
+   ]
+  },
+  {
+   "sort": 4,
+   "sets": "4",
+   "measure": "reps",
+   "count": "12-15",
+   "notes": "4",
+   "block": null,
+   "exerciseId": 350,
+   "name": "Barbell Seated Calf Raise",
+   "slug": "barbell/male/calves/barbell-seated-calf-raise",
+   "category": "Barbell",
+   "categoryId": 1,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Calves"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Start by sitting on a bench with a barbell resting on your knees. Your feet should be flat on the ground, about hip-width apart.",
+    "Place your hands on the barbell for support, and lift your heels off the ground.",
+    "Hold this position for a moment, then slowly lower your heels back to the ground."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-barbell-seated-calf-raise-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-barbell-seated-calf-raise-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-barbell-seated-calf-raise-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-barbell-seated-calf-raise-side.mp4"
+   ]
+  },
+  {
+   "sort": 5,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8-12",
+   "notes": "5",
+   "block": null,
+   "exerciseId": 30,
+   "name": "Barbell Hip Thrust",
+   "slug": "barbell/male/glutes/barbell-hip-thrust",
+   "category": "Barbell",
+   "categoryId": 1,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Glutes"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Sit on the ground with a bench behind you. Have the barbell over your legs just above your hips.",
+    "Lean back against the bench so that your shoulders are resting upon it, stretch your arms out to either side using the bench as support.",
+    "Raise the weight by driving through your feet and extending your hips upwards. Support the weight with your shoulders and feet.",
+    "Slowly extend as far as you can, and then slowly return to the starting position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-hip-thrust-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-hip-thrust-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-hip-thrust-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-hip-thrust-front.mp4"
+   ]
+  },
+  {
+   "sort": 6,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8-12",
+   "notes": "6",
+   "block": null,
+   "exerciseId": 48,
+   "name": "Barbell Bent Over Row",
+   "slug": "barbell/male/biceps/barbell-bent-over-row",
+   "category": "Barbell",
+   "categoryId": 1,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Lats"
+   ],
+   "musclesSecondary": [
+    "Biceps"
+   ],
+   "steps": [
+    "Grab a barbell with a shoulder width pronated or supinated grip.",
+    "Bend forward at your hips while maintaining a flat back.",
+    "Pull the weight toward your upper abdomen.",
+    "Lower the weight in a controlled manner and repeat."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-barbell-bent-over-row-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-barbell-bent-over-row-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-barbell-bent-over-row-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-barbell-bent-over-row-side.mp4"
+   ]
+  }
+ ]
+}

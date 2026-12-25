@@ -1,0 +1,292 @@
+{
+ "id": 10,
+ "slug": "advanced-bodyweight-workout",
+ "name": "Advanced Bodyweight Workout",
+ "description": "Bodyweight workout for advanced trainees. Great for at home, in a hotel room, or at a park.",
+ "goal": "Gain Muscle",
+ "difficultyId": 3,
+ "equipmentIds": [
+  3
+ ],
+ "musclesTargeted": [
+  "Biceps",
+  "Abdominals",
+  "Calves",
+  "Glutes",
+  "Hamstrings",
+  "Lats",
+  "Shoulders",
+  "Triceps",
+  "Quads",
+  "Chest",
+  "Obliques"
+ ],
+ "srcImage": "https://media.musclewiki.com/media/uploads/adv_bw.jpg",
+ "snapshot": "https://web.archive.org/web/20251207124536id_/https://musclewiki.com/workout/advanced-bodyweight-workout",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "3",
+   "measure": "reps",
+   "count": "6-10",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 184,
+   "name": "Chin Ups",
+   "slug": "bodyweight/male/biceps/chin-ups",
+   "category": "Bodyweight",
+   "categoryId": 3,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Lats"
+   ],
+   "musclesSecondary": [
+    "Biceps"
+   ],
+   "steps": [
+    "Grab the bar shoulder width apart with a supinated grip (palms facing you)",
+    "With your body hanging and arms fully extended, pull yourself up until your chin is past the bar.",
+    "Slowly return to starting position. Repeat."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-bodyweight-chinup-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-bodyweight-chinup-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-bodyweight-chinup-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-bodyweight-chinup-side.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8-12",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 202,
+   "name": "Calf Raises",
+   "slug": "bodyweight/male/calves/calf-raises",
+   "category": "Bodyweight",
+   "categoryId": 3,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Calves"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Balance on the balls of your feet on the platform or plates, leaning forward to use the wall to assist with balance.",
+    "Lower the heels of your feet towards the ground and pause, then push through the balls of your feet like you are standing tip toe, pausing at the apex of the motion.",
+    "Repeat as necessary."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-calf-raises-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-calf-raises-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Bodyweight-calf-raises-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Bodyweight-calf-raises-front.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "3",
+   "measure": "reps",
+   "count": "6-10",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 372,
+   "name": "Lateral Lunge",
+   "slug": "bodyweight/male/glutes/lateral-lunge",
+   "category": "Bodyweight",
+   "categoryId": 3,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Glutes",
+    "Quads"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Engage your core by drawing your belly button towards your spine. This will help to stabilize your body.",
+    "Take a large step to the side with your right foot, planting it firmly on the ground.",
+    "As you step, bend your right knee and lower your hips until your right thigh is parallel to the ground. Your left leg should remain straight.",
+    "Push through your right heel to return to the starting position. Repeat on the opposite side by stepping out with your left foot."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-lateral-lunge-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-lateral-lunge-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Bodyweight-lateral-lunge-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Bodyweight-lateral-lunge-side.mp4"
+   ]
+  },
+  {
+   "sort": 4,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8-12",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 5,
+   "name": "Box Dips",
+   "slug": "bodyweight/male/triceps/box-dips",
+   "category": "Bodyweight",
+   "categoryId": 3,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Chest"
+   ],
+   "musclesSecondary": [
+    "Triceps"
+   ],
+   "steps": [
+    "Hold your body with arms locked above the equipment",
+    "Lower your body slowly while leaning forward, flare out your elbows",
+    "Raise your body above the bars until your arms are locked."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-dips-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-dips-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Bodyweight-dips-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Bodyweight-dips-side.mp4"
+   ]
+  },
+  {
+   "sort": 5,
+   "sets": "3",
+   "measure": "duration",
+   "count": "15-25",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 328,
+   "name": "Hollow Hold",
+   "slug": "bodyweight/male/abdominals/hollow-hold",
+   "category": "Bodyweight",
+   "categoryId": 3,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Abdominals"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Lay flat on the ground with your arms extended over head.",
+    "Pick your upper back and your legs off the ground. Your body should be in a banana shape.",
+    "Hold in this position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-hollow-hold-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-hollow-hold-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Bodyweight-hollow-hold-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Bodyweight-hollow-hold-side.mp4"
+   ]
+  },
+  {
+   "sort": 6,
+   "sets": "3",
+   "measure": "reps",
+   "count": "6-10",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 323,
+   "name": "Side Plank Reach Through",
+   "slug": "bodyweight/male/obliques/side-plank-reach-through",
+   "category": "Bodyweight",
+   "categoryId": 3,
+   "difficulty": "Advanced",
+   "musclesPrimary": [
+    "Obliques"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Begin in an elbow side plank position.",
+    "Reach for the ceiling with your off hand.",
+    "Rotate at the mid and upper spine and reach through the open space between the floor and your torso.",
+    "Reach backwards, and then rotate back into the starting position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-bodyweight-side-plank-reach-through-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-bodyweight-side-plank-reach-through-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-bodyweight-side-plank-reach-through-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-bodyweight-side-plank-reach-through-side.mp4"
+   ]
+  },
+  {
+   "sort": 7,
+   "sets": "3",
+   "measure": "reps",
+   "count": "6-10",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 208,
+   "name": "Nordic Hamstring Curl",
+   "slug": "bodyweight/male/hamstrings/nordic-hamstring-curl",
+   "category": "Bodyweight",
+   "categoryId": 3,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Hamstrings"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Go to your knees and ask someone to hold your ankles.",
+    "Put your hands in front of you",
+    "With a slight bend in your knees slowly bring your body to the ground (slower is better)",
+    "Push up and reset to the starting position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-nordic-hamstring-curl-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-nordic-hamstring-curl-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Bodyweight-nordic-hamstring-curl-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Bodyweight-nordic-hamstring-curl-side.mp4"
+   ]
+  },
+  {
+   "sort": 8,
+   "sets": "3",
+   "measure": "reps",
+   "count": "6-10",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 198,
+   "name": "Elevated Pike Press",
+   "slug": "bodyweight/male/traps-middle/elevated-pike-press",
+   "category": "Bodyweight",
+   "categoryId": 3,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Traps (mid-back)",
+    "Shoulders",
+    "Lateral Deltoid",
+    "Anterior Deltoid",
+    "Front Shoulders"
+   ],
+   "musclesSecondary": [
+    "Traps",
+    "Upper Traps"
+   ],
+   "steps": [
+    "Use a bench or an object to elevate your feet.",
+    "Lower your head towards the floor by bending your elbows",
+    "Push through your hands and return to the starting pike position.",
+    "Repeat"
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-elevated-pike-press-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-elevated-pike-press-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Bodyweight-elevated-pike-press-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Bodyweight-elevated-pike-press-side.mp4"
+   ]
+  }
+ ]
+}

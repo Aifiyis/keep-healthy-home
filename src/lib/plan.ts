@@ -25,7 +25,7 @@ export const MAX_KG = 200;
 export const MAX_WORKOUTS = 7;
 
 export const EQUIPMENT = [
-  { id: 'bodyweight', label: 'Bodyweight only' },
+  { id: 'bodyweight', label: 'Bodyweight' },
   { id: 'dumbbells', label: 'Dumbbells' },
   { id: 'bench', label: 'Flat bench' },
   { id: 'incline-bench', label: 'Adjustable / incline bench' },
@@ -114,6 +114,9 @@ export const planExerciseSchema = z.object({
   steps: z.array(z.string().max(300)).min(1).max(8),
   avoid: z.string().max(300),
   swap: z.string().max(300).optional(),
+  /** Direct demonstration video (front/side), e.g. from the imported
+   *  MuscleWiki library for exercises outside the core catalog. */
+  video: z.object({ front: z.string().max(300), side: z.string().max(300).optional() }).optional(),
 });
 export type PlanExercise = z.infer<typeof planExerciseSchema>;
 

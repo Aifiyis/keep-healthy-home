@@ -1,0 +1,126 @@
+{
+ "id": 103,
+ "slug": "novice-upper-body-workout",
+ "name": "Novice Upper Body Workout",
+ "description": null,
+ "goal": "Gain Muscle",
+ "difficultyId": 4,
+ "equipmentIds": [
+  2,
+  3,
+  4
+ ],
+ "musclesTargeted": [
+  "Lats",
+  "Chest",
+  "Front Shoulders"
+ ],
+ "srcImage": "https://media.musclewiki.com/media/uploads/novice-upper-body.jpg",
+ "snapshot": "https://web.archive.org/web/20260307081542id_/https://musclewiki.com/workout/novice-upper-body-workout",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10",
+   "notes": "Can be done from knees instead of toes.",
+   "block": null,
+   "exerciseId": 182,
+   "name": "Push Up",
+   "slug": "bodyweight/male/chest/push-up",
+   "category": "Bodyweight",
+   "categoryId": 3,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Chest"
+   ],
+   "musclesSecondary": [
+    "Anterior Deltoid",
+    "Triceps"
+   ],
+   "steps": [
+    "Place your hands firmly on the ground, directly under shoulders.",
+    "Flatten your back so your entire body is straight and slowly lower your body",
+    "Draw shoulder blades back and down, keeping elbows tucked close to your body",
+    "Exhale as you push back to the starting position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-push-up-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-push-up-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Bodyweight-push-up-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Bodyweight-push-up-side.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "3",
+   "measure": "reps",
+   "count": "12",
+   "notes": "",
+   "block": null,
+   "exerciseId": 24,
+   "name": "Machine Seated Cable Row",
+   "slug": "machine/male/biceps/machine-seated-cable-row",
+   "category": "Machine",
+   "categoryId": 4,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Lats"
+   ],
+   "musclesSecondary": [
+    "Biceps"
+   ],
+   "steps": [
+    "Sit with your back straight on the machine and grip the handles.",
+    "Pull the handles back using your arms. Your legs and torso should be at a 90° angle. Push out your chest.",
+    "Pull the handles towards your body until your hands are beside your abdomen."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-machine-seated-cable-row-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-machine-seated-cable-row-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-machine-seated-cable-row-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-machine-seated-cable-row-side.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": null,
+   "exerciseId": 45,
+   "name": "Dumbbell Seated Overhead Press",
+   "slug": "dumbbells/male/shoulders/dumbbell-seated-overhead-press",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Shoulders",
+    "Anterior Deltoid",
+    "Front Shoulders"
+   ],
+   "musclesSecondary": [
+    "Lateral Deltoid",
+    "Triceps"
+   ],
+   "steps": [
+    "Sit on a bench with back support. Raise the dumbbells to shoulder height with your palms forward.",
+    "Raise the dumbbells upwards and pause at the contracted position.",
+    "Lower the weights back to starting position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-seated-overhead-press-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-seated-overhead-press-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-dumbbell-seated-overhead-press-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-dumbbell-seated-overhead-press-side.mp4"
+   ]
+  }
+ ]
+}

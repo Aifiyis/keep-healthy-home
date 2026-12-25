@@ -1,0 +1,150 @@
+{
+ "id": 69,
+ "slug": "full-body-novice-workout-3",
+ "name": "Full Body Novice Workout - Day 3",
+ "description": null,
+ "goal": "Lose Body Fat",
+ "difficultyId": 4,
+ "equipmentIds": [
+  3
+ ],
+ "musclesTargeted": [
+  "Abdominals",
+  "Calves",
+  "Lats",
+  "Triceps"
+ ],
+ "srcImage": "https://media.musclewiki.com/media/uploads/at_home_3.jpg",
+ "snapshot": "https://web.archive.org/web/20260207130539id_/https://musclewiki.com/workout/full-body-novice-workout-3",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": null,
+   "exerciseId": 1137,
+   "name": "Bodyweight Diamond Knee Push Ups",
+   "slug": "bodyweight/male/triceps/bodyweight-diamond-knee-push-ups",
+   "category": "Bodyweight",
+   "categoryId": 3,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Chest"
+   ],
+   "musclesSecondary": [
+    "Triceps"
+   ],
+   "steps": [
+    "Begin in a push-up position with your hands forming a diamond shape under your chest.",
+    "Lower your body, keeping elbows close.",
+    "Push back up to the starting position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-bodyweight-diamond-knee-push-ups-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-bodyweight-diamond-knee-push-ups-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Bodyweight-bodyweight-diamond-knee-push-ups-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Bodyweight-bodyweight-diamond-knee-push-ups-side.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "3",
+   "measure": "reps",
+   "count": "12",
+   "notes": "",
+   "block": null,
+   "exerciseId": 35,
+   "name": "Crunches",
+   "slug": "bodyweight/male/abdominals/crunches",
+   "category": "Bodyweight",
+   "categoryId": 3,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Abdominals"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Lay flat on your back with your knees bent and your feet flat on the ground, about a foot from your lower back.",
+    "Place your fingertips on your temples with your palms facing out.",
+    "Draw your belly into the base of your spine to engage the muscles, then raise your head and shoulders off the floor. Return to starting position and repeat."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-bodyweight-crunch-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-bodyweight-crunch-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-bodyweight-crunch-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-bodyweight-crunch-side.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "3",
+   "measure": "reps",
+   "count": "12",
+   "notes": "",
+   "block": null,
+   "exerciseId": 183,
+   "name": "Inverted Row",
+   "slug": "bodyweight/male/traps-middle/inverted-row",
+   "category": "Bodyweight",
+   "categoryId": 3,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Traps (mid-back)",
+    "Lats"
+   ],
+   "musclesSecondary": [
+    "Biceps"
+   ],
+   "steps": [
+    "Lay underneath a fixed horizontal bar and grab the bar with a wide overhand grip.",
+    "Pull your body straight up to the bar.",
+    "Return to the starting position, your arms fully extended. Repeat."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-bodyweight-reverse-row-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-bodyweight-reverse-row-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-bodyweight-reverse-row-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-bodyweight-reverse-row-side.mp4"
+   ]
+  },
+  {
+   "sort": 4,
+   "sets": "4",
+   "measure": "reps",
+   "count": "15",
+   "notes": "",
+   "block": null,
+   "exerciseId": 202,
+   "name": "Calf Raises",
+   "slug": "bodyweight/male/calves/calf-raises",
+   "category": "Bodyweight",
+   "categoryId": 3,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Calves"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Balance on the balls of your feet on the platform or plates, leaning forward to use the wall to assist with balance.",
+    "Lower the heels of your feet towards the ground and pause, then push through the balls of your feet like you are standing tip toe, pausing at the apex of the motion.",
+    "Repeat as necessary."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-calf-raises-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-calf-raises-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Bodyweight-calf-raises-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Bodyweight-calf-raises-front.mp4"
+   ]
+  }
+ ]
+}

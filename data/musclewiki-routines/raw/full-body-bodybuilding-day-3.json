@@ -1,0 +1,223 @@
+{
+ "id": 35,
+ "slug": "full-body-bodybuilding-day-3",
+ "name": "Full Body Bodybuilding - Day 3",
+ "description": null,
+ "goal": "Gain Muscle",
+ "difficultyId": 1,
+ "equipmentIds": [
+  1,
+  2,
+  4,
+  9
+ ],
+ "musclesTargeted": [
+  "Hamstrings",
+  "Lats",
+  "Shoulders",
+  "Quads",
+  "Chest"
+ ],
+ "srcImage": "https://media.musclewiki.com/media/uploads/fullbbday3.jpg",
+ "snapshot": "https://web.archive.org/web/20251208094944id_/https://musclewiki.com/workout/full-body-bodybuilding-day-3",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "3",
+   "measure": "reps",
+   "count": "4-8",
+   "notes": "",
+   "block": null,
+   "exerciseId": 313,
+   "name": "Barbell Romanian Deadlift",
+   "slug": "barbell/male/lowerback/barbell-romanian-deadlift",
+   "category": "Barbell",
+   "categoryId": 1,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Glutes",
+    "Hamstrings",
+    "Lateral Hamstrings"
+   ],
+   "musclesSecondary": [
+    "Lower back"
+   ],
+   "steps": [
+    "Take a shoulder width, double overhand or mixed grip.",
+    "Push your hips back while leaving your knees mostly extended. Look for a stretch in your hamstrings.",
+    "When you feel the stretch, push your hips forward until you're back in a standing position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-romanian-deadlift-side_dnNh5UH.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-romanian-deadlift-front.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-romanian-deadlift-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-romanian-deadlift-side.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "3",
+   "measure": "reps",
+   "count": "6-10",
+   "notes": "",
+   "block": null,
+   "exerciseId": 217,
+   "name": "Cable Chest Press",
+   "slug": "cables/male/anterior-deltoid/cable-chest-press",
+   "category": "Cables",
+   "categoryId": 9,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Chest"
+   ],
+   "musclesSecondary": [
+    "Anterior Deltoid",
+    "Triceps"
+   ],
+   "steps": [
+    "Use a handle attachment. The cables should be set to shoulder height.",
+    "Bring both of the handles to your chest and make sure you are in the center of the cable crossover.",
+    "Walk a few steps forward. Then press the weight forward.",
+    "From there, you should flex and extend at both the shoulders and elbows simultaneously."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-cable-chestpress-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-cable-chestpress-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-cable-chestpress-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-cable-chestpress-side.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "4",
+   "measure": "reps",
+   "count": "12-15",
+   "notes": "",
+   "block": null,
+   "exerciseId": 228,
+   "name": "Cable High Single Arm Rear Delt Fly",
+   "slug": "cables/male/shoulders/cable-high-single-arm-rear-delt-fly",
+   "category": "Cables",
+   "categoryId": 9,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Shoulders",
+    "Posterior Deltoid",
+    "Rear Shoulders"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Use a handle attachment or no attachment at all. The cable should be set to the top.",
+    "Walk a few steps away with the cable coming from the opposing side of the working arm.",
+    "From there, your shoulders should horizontally abduct and adduct, while your elbows stay in a fixed position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-rear-delt-fly-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-rear-delt-fly-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Cables-cable-rear-delt-fly-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Cables-cable-rear-delt-fly-side.mp4"
+   ]
+  },
+  {
+   "sort": 4,
+   "sets": "3",
+   "measure": "reps",
+   "count": "6-10",
+   "notes": "",
+   "block": null,
+   "exerciseId": 232,
+   "name": "Cable Lat Prayer",
+   "slug": "cables/male/lats/cable-lat-prayer",
+   "category": "Cables",
+   "categoryId": 9,
+   "difficulty": "Advanced",
+   "musclesPrimary": [
+    "Lats"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "You can use any attachment. Cable should be set all the way to the top of the machine.",
+    "Grab your attachment and walk a few steps back. Push your butt back to where you are leaning forward. Your ears should be between your arms.",
+    "Initiate the movement with your shoulders and not your elbows. As you flex at the shoulder joint push your hips forward until your hips meet the attachment."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-lat-prayer-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-lat-prayer-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Cables-cable-lat-prayer-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Cables-cable-lat-prayer-side.mp4"
+   ]
+  },
+  {
+   "sort": 5,
+   "sets": "4",
+   "measure": "reps",
+   "count": "6-10",
+   "notes": "",
+   "block": null,
+   "exerciseId": 10,
+   "name": "Machine Leg Extension",
+   "slug": "machine/male/quads/machine-leg-extension",
+   "category": "Machine",
+   "categoryId": 4,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Quads"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Sit on the machine with your back against the cushion and adjust the machine you are using so that your knees are at a 90 degree angle at the starting position.",
+    "Raise the weight by extending your knees outward, then lower your leg to the starting position. Both movements should be done in a slow, controlled motion."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-machine-leg-extension-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-machine-leg-extension-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-machine-leg-extension-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-machine-leg-extension-side.mp4"
+   ]
+  },
+  {
+   "sort": 6,
+   "sets": "3",
+   "measure": "reps",
+   "count": "6-10",
+   "notes": "",
+   "block": null,
+   "exerciseId": 530,
+   "name": "Plate Full Lateral Raise",
+   "slug": "plate/male/shoulders/plate-full-lateral-raise",
+   "category": "Plate",
+   "categoryId": 11,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Shoulders",
+    "Lateral Deltoid",
+    "Anterior Deltoid",
+    "Front Shoulders"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Stand tall holding two plates at your side.",
+    "Lateral raise the plates to your side and continue until the plates are pointed at the ceiling.",
+    "Let your shoulder joint naturally rotate. At the bottom you should have a neutral or overhand grip. By the time the plates are overhead, your palms should be facing forward."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-plate-full-lateral-raise-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-plate-full-lateral-raise-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-plate-full-lateral-raise-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-plate-full-lateral-raise-side.mp4"
+   ]
+  }
+ ]
+}

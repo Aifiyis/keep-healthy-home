@@ -1,0 +1,158 @@
+{
+ "id": 95,
+ "slug": "powerbuilding-squat-day",
+ "name": "Powerbuilding - Squat Day",
+ "description": null,
+ "goal": "Get Stronger",
+ "difficultyId": 2,
+ "equipmentIds": [
+  1,
+  2,
+  4
+ ],
+ "musclesTargeted": [
+  "Calves",
+  "Glutes",
+  "Hamstrings",
+  "Quads"
+ ],
+ "srcImage": "https://media.musclewiki.com/media/uploads/powerbuilding-squat.jpg",
+ "snapshot": "https://web.archive.org/web/20251111224105id_/https://musclewiki.com/workout/powerbuilding-squat-day",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "4",
+   "measure": "reps",
+   "count": "5",
+   "notes": "",
+   "block": null,
+   "exerciseId": 8,
+   "name": "Barbell Squat",
+   "slug": "barbell/male/glutes/barbell-squat",
+   "category": "Barbell",
+   "categoryId": 1,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Quads"
+   ],
+   "musclesSecondary": [
+    "Glutes"
+   ],
+   "steps": [
+    "Stand with your feet shoulder-width apart. Maintain the natural arch in your back, squeezing your shoulder blades and raising your chest.",
+    "Grip the bar across your shoulders and support it on your upper back. Unwrack the bar by straightening your legs, and take a step back.",
+    "Bend your knees as you lower the weight without altering the form of your back until your hips are below your knees.",
+    "Raise the bar back to starting position, lift with your legs and exhale at the top."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-squat-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-squat-front.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-squat-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-squat-front.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "2",
+   "measure": "reps",
+   "count": "6",
+   "notes": "",
+   "block": null,
+   "exerciseId": 306,
+   "name": "Barbell Staggered Deadlift",
+   "slug": "barbell/male/lowerback/barbell-staggered-deadlift",
+   "category": "Barbell",
+   "categoryId": 1,
+   "difficulty": "Advanced",
+   "musclesPrimary": [
+    "Glutes",
+    "Gluteus Maximus",
+    "Hamstrings",
+    "Lateral Hamstrings"
+   ],
+   "musclesSecondary": [
+    "Lower back"
+   ],
+   "steps": [
+    "Place one foot behind. You should only be on your toes on that back foot. Your front foot should be planted flat the entire time.",
+    "Bend your back knee and push your hips back. Look for a stretch in your front hamstring.",
+    "When you feel the stretch, push your hips forward again until you're back in a standing position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-staggered-deadlift-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-staggered-deadlift-front.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-staggered-deadlift-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-staggered-deadlift-side.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "2",
+   "measure": "reps",
+   "count": "12",
+   "notes": "",
+   "block": null,
+   "exerciseId": 414,
+   "name": "Dumbbell Reverse Lunge",
+   "slug": "dumbbells/male/glutes/dumbbell-reverse-lunge",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Glutes",
+    "Quads"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Hold two dumbbells by your side.",
+    "Take a big step backwards with your left leg, lowering your body until your left thigh is parallel to the ground and your right knee is bent at a 90-degree angle.",
+    "Push through your right heel to return to standing, bringing your left leg back to starting position.",
+    "Repeat the movement on the other side, stepping backwards with your right leg and lowering your body until your right thigh is parallel to the ground and your left knee is bent at a 90-degree angle."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-reverse-lunge-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-reverse-lunge-front.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-reverse-lunge-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-reverse-lunge-front.mp4"
+   ]
+  },
+  {
+   "sort": 4,
+   "sets": "4",
+   "measure": "reps",
+   "count": "15",
+   "notes": "",
+   "block": null,
+   "exerciseId": 33,
+   "name": "Machine Standing Calf Raises",
+   "slug": "machine/male/calves/machine-standing-calf-raises",
+   "category": "Machine",
+   "categoryId": 4,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Calves"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Adjust the machine in accordance with your height and place your shoulders underneath the padded lever.",
+    "The balls of your feet should be supporting your weight on the calve block, your heels extending off of it.",
+    "Extend your heels upwards while keeping your knees stationary, and pause at the contracted position.",
+    "Slowly return to the starting position. Repeat."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-machine-standing-calf-raises-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-machine-standing-calf-raises-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-machine-standing-calf-raises-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-machine-standing-calf-raises-side.mp4"
+   ]
+  }
+ ]
+}

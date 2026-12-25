@@ -1,0 +1,120 @@
+{
+ "id": 88,
+ "slug": "pull-novice-workout",
+ "name": "Pull for Novices",
+ "description": null,
+ "goal": "Gain Muscle",
+ "difficultyId": 4,
+ "equipmentIds": [
+  2,
+  10
+ ],
+ "musclesTargeted": [
+  "Biceps",
+  "Lats",
+  "Rear Shoulders"
+ ],
+ "srcImage": "https://media.musclewiki.com/media/uploads/pull-workout-novice.jpg",
+ "snapshot": "https://web.archive.org/web/20251209233341id_/https://musclewiki.com/workout/pull-novice-workout",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "4",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": null,
+   "exerciseId": 456,
+   "name": "Dumbbell Single Arm Row",
+   "slug": "dumbbells/male/biceps/dumbbell-single-arm-row",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Lats"
+   ],
+   "musclesSecondary": [
+    "Biceps"
+   ],
+   "steps": [
+    "Start by standing in front of a flat bench with your feet shoulder-width apart and holding a dumbbell in one hand.",
+    "Place your other hand on the bench for support, and bend at the waist so that your chest is parallel to the ground.",
+    "From this starting position, row the dumbbell up towards your chest, squeezing your shoulder blade together as you do so.",
+    "Make sure to keep your elbow close to your body and your core engaged throughout the movement."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-single-arm-row-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-single-arm-row-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-single-arm-row-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-single-arm-row-side.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "4",
+   "measure": "reps",
+   "count": "15",
+   "notes": "",
+   "block": null,
+   "exerciseId": 269,
+   "name": "Band Pull Apart",
+   "slug": "band/male/traps-middle/band-pull-apart",
+   "category": "Band",
+   "categoryId": 10,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Shoulders",
+    "Posterior Deltoid",
+    "Rear Shoulders"
+   ],
+   "musclesSecondary": [
+    "Traps (mid-back)"
+   ],
+   "steps": [
+    "Grab the band with a shoulder width grip. Point your arms straight in front of you.",
+    "Retract your shoulder blades and shoulder joint until the band taps your chest."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Band-band-pull-apart-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Band-band-pull-apart-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Band-band-pull-apart-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Band-band-pull-apart-side.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "2",
+   "measure": "reps",
+   "count": "8",
+   "notes": "",
+   "block": null,
+   "exerciseId": 2,
+   "name": "Dumbbell Curl",
+   "slug": "dumbbells/male/biceps/dumbbell-curl",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Biceps"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Stand up straight with a dumbbell in each hand at arm's length.",
+    "Raise one dumbbell and twist your forearm until it is vertical and your palm faces the shoulder.",
+    "Lower to original position and repeat with opposite arm"
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-curl-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-curl-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-curl-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-curl-side.mp4"
+   ]
+  }
+ ]
+}

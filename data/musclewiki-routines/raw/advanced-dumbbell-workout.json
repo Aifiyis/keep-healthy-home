@@ -1,0 +1,252 @@
+{
+ "id": 7,
+ "slug": "advanced-dumbbell-workout",
+ "name": "Advanced Dumbbell Workout",
+ "description": "Dumbbell workout for advanced trainees. (Not for the faint of heart)",
+ "goal": "Gain Muscle",
+ "difficultyId": 3,
+ "equipmentIds": [
+  2
+ ],
+ "musclesTargeted": [
+  "Biceps",
+  "Calves",
+  "Glutes",
+  "Hamstrings",
+  "Shoulders",
+  "Posterior Deltoid",
+  "Triceps",
+  "Quads"
+ ],
+ "srcImage": "https://media.musclewiki.com/media/uploads/adv_db.jpg",
+ "snapshot": "https://web.archive.org/web/20260207045955id_/https://musclewiki.com/workout/advanced-dumbbell-workout",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "4",
+   "measure": "reps",
+   "count": "6-10",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 317,
+   "name": "Dumbbell Bulgarian Split Squat",
+   "slug": "dumbbells/male/glutes/dumbbell-bulgarian-split-squat",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Glutes",
+    "Quads"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Find a box or bench that is roughly knee height or a few inches lower. (The lower the box is the lower the mobility requirement).",
+    "You can either place your toes or the top of your foot on the box. Point your front foot forward or slightly turned outwards and break at the knees and hips simultaneously.",
+    "Aim to get your front leg to hit parallel depth (hamstring parallel with the ground) or lower.",
+    "The further forward your front foot is, the longer the Range of Motion is at your hips. The further back your front foot is, the longer the ROM at your knees."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-bulgarian-split-squat-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-bulgarian-split-squat-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-bulgarian-split-squat-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-bulgarian-split-squat-side.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "4",
+   "measure": "reps",
+   "count": "12-15",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 407,
+   "name": "Dumbbell Laying Reverse Fly",
+   "slug": "dumbbells/male/shoulders/dumbbell-laying-reverse-fly",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Shoulders",
+    "Posterior Deltoid",
+    "Rear Shoulders"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "With dumbbells in either hand, lay on an incline bench that's at about 15-30 degrees.",
+    "With bent elbows, raise your arms up to shoulder level, pausing at the at the end of the motion.",
+    "Slowly lower your arms back to starting position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-laying-reverse-fly-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-laying-reverse-fly-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-dumbbell-laying-reverse-fly-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-dumbbell-laying-reverse-fly-side.mp4"
+   ]
+  },
+  {
+   "sort": 4,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8-12",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 20,
+   "name": "Dumbbell Lateral Raise",
+   "slug": "dumbbells/male/shoulders/dumbbell-lateral-raise",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Shoulders",
+    "Lateral Deltoid",
+    "Front Shoulders"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Stand up straight with dumbbells at either side, palms facing your hips.",
+    "Raise your arms on either side with a slight bend in your elbow until they are parallel with the floor. Pause at the top of the motion.",
+    "Slowly return your arms down to starting position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-lateral-raise-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-lateral-raise-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-lateral-raise-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-lateral-raise-side.mp4"
+   ]
+  },
+  {
+   "sort": 5,
+   "sets": "3",
+   "measure": "reps",
+   "count": "6-10",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 291,
+   "name": "Dumbbell Romanian Deadlift",
+   "slug": "dumbbells/male/lowerback/dumbbell-romanian-deadlift",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Glutes",
+    "Gluteus Maximus",
+    "Hamstrings",
+    "Lateral Hamstrings"
+   ],
+   "musclesSecondary": [
+    "Lower back"
+   ],
+   "steps": [
+    "Stand with a shoulder width stance. Push your butt back while leaving your knees MOSTLY extended.",
+    "You should feel a stretch in your hamstrings. When you feel the stretch, push your hips forward to complete the rep.",
+    "Do not push your hips all the way forward. This will hyperextend your spine. Just go to a normal standing position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-romanian-deadlift-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-romanian-deadlift-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-romanian-deadlift-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-romanian-deadlift-side.mp4"
+   ]
+  },
+  {
+   "sort": 6,
+   "sets": "4",
+   "measure": "reps",
+   "count": "12-15",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 294,
+   "name": "Dumbbell Calf Raise",
+   "slug": "dumbbells/male/calves/dumbbell-calf-raise",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Calves"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Stand tall with your feet on the ground. You can put the the balls of your feet on top of a plate to extend the range of motion.",
+    "Imagine you have a string attached to your heels and pull your heels up toward the ceiling."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-calf-raise-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-calf-raise-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-calf-raise-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-calf-raise-side.mp4"
+   ]
+  },
+  {
+   "sort": 7,
+   "sets": "3",
+   "measure": "reps",
+   "count": "6-10",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 471,
+   "name": "Dumbbell Twisting Curl",
+   "slug": "dumbbells/male/biceps/dumbbell-twisting-curl",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Biceps"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Start by standing with your feet shoulder-width apart and holding a dumbbell in each hand.",
+    "Bring the dumbbells to your sides, with your palms facing inward and your elbows bent.",
+    "From this starting position, curl the dumbbells up towards your shoulders while rotating your wrists so that your palms face your shoulders at the top of the movement."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-twisting-curl-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-twisting-curl-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-dumbbell-twisting-curl-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-dumbbell-twisting-curl-side.mp4"
+   ]
+  },
+  {
+   "sort": 8,
+   "sets": "3",
+   "measure": "reps",
+   "count": "6-10",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 285,
+   "name": "Dumbbell Skullcrusher",
+   "slug": "dumbbells/male/triceps/dumbbell-skullcrusher",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Triceps",
+    "Long Head Tricep"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Lay flat on the floor or a bench with your fists extended to the ceiling and a neutral grip.",
+    "Break at the elbows until your fists are by your temples. Then extend your elbows and flex your triceps at the top."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-skullcrusher-front_hgKANkM.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-skullcrusher-side_bgn7Uzz.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-dumbbell-skullcrusher-front_GclHKmS.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-dumbbell-skullcrusher-side_BixlAFc.mp4"
+   ]
+  }
+ ]
+}

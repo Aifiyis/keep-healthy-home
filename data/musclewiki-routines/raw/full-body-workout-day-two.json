@@ -1,0 +1,155 @@
+{
+ "id": 68,
+ "slug": "full-body-workout-day-two",
+ "name": "Full Body Novice Workout - Day 2",
+ "description": null,
+ "goal": "Lose Body Fat",
+ "difficultyId": 4,
+ "equipmentIds": [
+  3
+ ],
+ "musclesTargeted": [
+  "Glutes",
+  "Hamstrings",
+  "Lats",
+  "Quads",
+  "Obliques"
+ ],
+ "srcImage": "https://media.musclewiki.com/media/uploads/at_home_intermediate.jpg",
+ "snapshot": "https://web.archive.org/web/20251214140013id_/https://musclewiki.com/workout/full-body-workout-day-two",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8",
+   "notes": "",
+   "block": null,
+   "exerciseId": 373,
+   "name": "Bodyweight Reverse Lunge",
+   "slug": "bodyweight/male/hamstrings/bodyweight-reverse-lunge",
+   "category": "Bodyweight",
+   "categoryId": 3,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Glutes",
+    "Quads"
+   ],
+   "musclesSecondary": [
+    "Glutes",
+    "Quads"
+   ],
+   "steps": [
+    "Take a big step backwards with your left leg, lowering your body until your left thigh is parallel to the ground and your right knee is bent at a 90-degree angle.",
+    "Push through your right heel to return to standing, bringing your left leg back to starting position.",
+    "Repeat the movement on the other side, stepping backwards with your right leg and lowering your body until your right thigh is parallel to the ground and your left knee is bent at a 90-degree angle."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-bodyweight-reverse-lunge-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-bodyweight-reverse-lunge-front.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Bodyweight-bodyweight-reverse-lunge-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Bodyweight-bodyweight-reverse-lunge-side.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "3",
+   "measure": "reps",
+   "count": "12",
+   "notes": "Hold on to chair or hands on wall if help with balance is needed.",
+   "block": null,
+   "exerciseId": 197,
+   "name": "Single Legged Romanian Deadlifts",
+   "slug": "bodyweight/male/lowerback/single-legged-romanian-deadlifts",
+   "category": "Bodyweight",
+   "categoryId": 3,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Glutes",
+    "Gluteus Maximus",
+    "Hamstrings",
+    "Lateral Hamstrings"
+   ],
+   "musclesSecondary": [
+    "Lower back"
+   ],
+   "steps": [
+    "Stand with your feet shoulder-width apart and knees slightly bent and raise one leg.",
+    "Without changing the bend in your knee, bend at your hips, and lower your torso until it's almost parallel to the floor.",
+    "Tense your glutes and then bring yourself back to the starting position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-single-legged-romanian-deadlifts-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-single-legged-romanian-deadlifts-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Bodyweight-single-legged-romanian-deadlifts-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Bodyweight-single-legged-romanian-deadlifts-side.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "3",
+   "measure": "duration",
+   "count": "15",
+   "notes": "",
+   "block": null,
+   "exerciseId": 326,
+   "name": "Hand Side Plank",
+   "slug": "bodyweight/male/obliques/hand-side-plank",
+   "category": "Bodyweight",
+   "categoryId": 3,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Obliques"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Press your hand into the ground and pick up your hip off the ground.",
+    "Open your chest and maintain this position for the allotted amount of time."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-bodyweight-hand-side-plank-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-bodyweight-hand-side-plank-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-bodyweight-hand-side-plank-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-bodyweight-hand-side-plank-side.mp4"
+   ]
+  },
+  {
+   "sort": 4,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8",
+   "notes": "",
+   "block": null,
+   "exerciseId": 1558,
+   "name": "Bodyweight Assisted Chin Up",
+   "slug": "bodyweight/male/biceps/bodyweight-assisted-chin-up",
+   "category": "Bodyweight",
+   "categoryId": 3,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Biceps",
+    "Lats"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Grasp the chin-up bar with an underhand grip, shoulder-width apart.",
+    "Place your feet on the ground, legs bent slightly.",
+    "Use your legs to assist as you pull your chin above the bar."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-bodyweight-assisted-chin-up-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-bodyweight-assisted-chin-up-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Bodyweight-bodyweight-assisted-chin-up-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Bodyweight-bodyweight-assisted-chin-up-side.mp4"
+   ]
+  }
+ ]
+}

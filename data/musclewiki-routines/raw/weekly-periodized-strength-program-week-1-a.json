@@ -1,0 +1,129 @@
+{
+ "id": 43,
+ "slug": "weekly-periodized-strength-program-week-1-a",
+ "name": "Weekly Periodized Strength Program - Week 1 - A",
+ "description": null,
+ "goal": "Get Stronger",
+ "difficultyId": 2,
+ "equipmentIds": [
+  1
+ ],
+ "musclesTargeted": [
+  "Lower back",
+  "Glutes",
+  "Quads",
+  "Chest"
+ ],
+ "srcImage": "https://media.musclewiki.com/media/uploads/texasmethodweek1a.jpg",
+ "snapshot": "https://web.archive.org/web/20260214143935id_/https://musclewiki.com/workout/texas-method-week-1-a",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "5",
+   "measure": "reps",
+   "count": "5",
+   "notes": "90% of 5RM",
+   "block": null,
+   "exerciseId": 8,
+   "name": "Barbell Squat",
+   "slug": "barbell/male/glutes/barbell-squat",
+   "category": "Barbell",
+   "categoryId": 1,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Quads"
+   ],
+   "musclesSecondary": [
+    "Glutes"
+   ],
+   "steps": [
+    "Stand with your feet shoulder-width apart. Maintain the natural arch in your back, squeezing your shoulder blades and raising your chest.",
+    "Grip the bar across your shoulders and support it on your upper back. Unwrack the bar by straightening your legs, and take a step back.",
+    "Bend your knees as you lower the weight without altering the form of your back until your hips are below your knees.",
+    "Raise the bar back to starting position, lift with your legs and exhale at the top."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-squat-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-squat-front.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-squat-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-squat-front.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "5",
+   "measure": "reps",
+   "count": "5",
+   "notes": "90% of 5RM",
+   "block": null,
+   "exerciseId": 4,
+   "name": "Barbell Bench Press",
+   "slug": "barbell/male/chest/barbell-bench-press",
+   "category": "Barbell",
+   "categoryId": 1,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Chest"
+   ],
+   "musclesSecondary": [
+    "Triceps",
+    "Lateral Head Triceps",
+    "Medial Head Triceps"
+   ],
+   "steps": [
+    "Lay flat on the bench with your feet on the ground. With straight arms unrack the bar.",
+    "Lower the bar to your mid chest",
+    "Raise the bar until you've locked your elbows."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-barbell-bench-press-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-barbell-bench-press-side_KciuhbB.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-barbell-bench-press-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-barbell-bench-press-side.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "1",
+   "measure": "reps",
+   "count": "5",
+   "notes": "90% of 5RM",
+   "block": null,
+   "exerciseId": 39,
+   "name": "Barbell Deadlift",
+   "slug": "barbell/male/traps-middle/barbell-deadlift",
+   "category": "Barbell",
+   "categoryId": 1,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Traps (mid-back)",
+    "Lower back"
+   ],
+   "musclesSecondary": [
+    "Glutes"
+   ],
+   "steps": [
+    "Stand with your mid-foot under the bar and grip the bar with your hands, about a shoulder width apart.",
+    "Bend your knees, then lift the bar by straightening your back. It is important to keep your back straight.",
+    "Stand to your full height and hold.",
+    "Lower the bar to the floor by bending your knees and keeping your back straight."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-deadlift-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-deadlift-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-deadlift-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-deadlift-side.mp4"
+   ]
+  }
+ ],
+ "renamedFrom": {
+  "slug": "texas-method-week-1-a",
+  "name": "The Texas Method - Week 1 - A"
+ }
+}

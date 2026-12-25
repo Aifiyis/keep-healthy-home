@@ -1,0 +1,212 @@
+{
+ "id": 64,
+ "slug": "advanced-arms-and-abs",
+ "name": "Advanced Arms and Abs",
+ "description": "Ryan Watsons favorite arms and abs workout",
+ "goal": "Gain Muscle",
+ "difficultyId": 3,
+ "equipmentIds": [
+  2,
+  3,
+  9
+ ],
+ "musclesTargeted": [
+  "Biceps",
+  "Abdominals",
+  "Triceps"
+ ],
+ "srcImage": "/api-next/images/ryanworkout.jpg",
+ "snapshot": "https://web.archive.org/web/20261221220419id_/https://musclewiki.com/workout/advanced-arms-and-abs",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "3",
+   "measure": "duration",
+   "count": "60",
+   "notes": "",
+   "block": "straight",
+   "exerciseId": 543,
+   "name": "Weighted Forearm Plank",
+   "slug": "weighted-forearm-plank",
+   "category": "Plate",
+   "categoryId": 11,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Abdominals"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Get into a kneeling position with both forearms pressed into the ground.",
+    "Place a weight plate on your back (or have a partner do it for you).",
+    "Hold the plank for the allotted amount of time."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-plate-weighted-forearm-plank-front.mp4",
+    "/api-next/videos/male-plate-weighted-forearm-plank-side.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-plate-weighted-forearm-plank-front.mp4",
+    "/api-next/videos/female-plate-weighted-forearm-plank-side.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": "straight",
+   "exerciseId": 184,
+   "name": "Chin Ups",
+   "slug": "chin-ups",
+   "category": "Bodyweight",
+   "categoryId": 3,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Lats"
+   ],
+   "musclesSecondary": [
+    "Biceps"
+   ],
+   "steps": [
+    "Grab the bar shoulder width apart with a supinated grip (palms facing you)",
+    "With your body hanging and arms fully extended, pull yourself up until your chin is past the bar.",
+    "Slowly return to starting position. Repeat."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-bodyweight-chinup-front.mp4",
+    "/api-next/videos/male-bodyweight-chinup-side.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-bodyweight-chinup-front.mp4",
+    "/api-next/videos/female-bodyweight-chinup-side.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": "straight",
+   "exerciseId": 243,
+   "name": "Cable Rope Skullcrusher",
+   "slug": "cable-rope-skullcrusher",
+   "category": "Cables",
+   "categoryId": 9,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Triceps",
+    "Long Head Tricep"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Use a rope attachment. The cable should be set all the way to the top of the machine.",
+    "Face away from the machine with your elbows up and the attachment just behind your head.",
+    "Extend at the elbows until you feel a contraction in your triceps and then flex at the elbow back to the starting position."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Cables-cable-skullcrusher-front.mp4",
+    "/api-next/videos/male-Cables-cable-skullcrusher-side.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Cables-cable-skullcrusher-side.mp4",
+    "/api-next/videos/female-Cables-cable-skullcrusher-front.mp4"
+   ]
+  },
+  {
+   "sort": 4,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": "straight",
+   "exerciseId": 206,
+   "name": "Hanging Knee Raises",
+   "slug": "hanging-knee-raises",
+   "category": "Bodyweight",
+   "categoryId": 3,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Abdominals"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Grab the bar and hang, your body still and your legs straight.",
+    "Slowly draw your knees up to your chest",
+    "Once you have raised your knees as high as possible, lower your legs and repeat. Duration of these movements should be slow so that you do not utilize momentum, enabling you to get the most out of the exercise.",
+    "Duration of these movements should be slow so that you do not utilize momentum, enabling you to get the most out of the exercise."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-bodyweight-hanging-knee-raises-front.mp4",
+    "/api-next/videos/male-bodyweight-hanging-knee-raises-side.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-bodyweight-hanging-knee-raises-front.mp4",
+    "/api-next/videos/female-bodyweight-hanging-knee-raises-side.mp4"
+   ]
+  },
+  {
+   "sort": 5,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": "straight",
+   "exerciseId": 3,
+   "name": "Dumbbell Hammer Curl",
+   "slug": "dumbbell-hammer-curl",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Biceps"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Hold the dumbbells with a neutral grip (thumbs facing the ceiling).",
+    "Slowly lift the dumbbell up to chest height",
+    "Return to starting position and repeat."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Dumbbells-dumbbell-hammer-curl-front.mp4",
+    "/api-next/videos/male-Dumbbells-dumbbell-hammer-curl-side.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Dumbbells-dumbbell-hammer-curl-side.mp4",
+    "/api-next/videos/female-Dumbbells-dumbbell-hammer-curl-front.mp4"
+   ]
+  },
+  {
+   "sort": 6,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": "straight",
+   "exerciseId": 307,
+   "name": "Barbell Skullcrusher",
+   "slug": "barbell-skullcrusher",
+   "category": "Barbell",
+   "categoryId": 1,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Triceps",
+    "Long Head Tricep"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Take a shoulder width grip. Break at the elbows. Try to keep your elbows tucked in. Don't let them flare out.",
+    "Stop the bar a few inches from your forehead and extend your elbows back up."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Barbell-barbell-skullcrusher-front.mp4",
+    "/api-next/videos/male-Barbell-barbell-skullcrusher-side.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Barbell-barbell-skullcrusher-side.mp4",
+    "/api-next/videos/female-Barbell-barbell-skullcrusher-front.mp4"
+   ]
+  }
+ ]
+}

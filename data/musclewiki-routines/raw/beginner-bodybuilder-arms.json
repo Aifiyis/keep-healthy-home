@@ -1,0 +1,177 @@
+{
+ "id": 14,
+ "slug": "beginner-bodybuilder-arms",
+ "name": "Beginner Bodybuilder - Arms",
+ "description": "Beginner bodybuilding routine for those new to the gym.",
+ "goal": "Gain Muscle",
+ "difficultyId": 1,
+ "equipmentIds": [
+  1,
+  2,
+  3
+ ],
+ "musclesTargeted": [
+  "Biceps",
+  "Triceps"
+ ],
+ "srcImage": "https://media.musclewiki.com/media/uploads/bb_arms.jpg",
+ "snapshot": "https://web.archive.org/web/20260216204848id_/https://musclewiki.com/workout/beginner-bodybuilder-arms",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "4",
+   "measure": "reps",
+   "count": "8-10",
+   "notes": "Start with a warmup set at light weight to begin the workout.",
+   "block": null,
+   "exerciseId": 307,
+   "name": "Barbell Skullcrusher",
+   "slug": "barbell/male/triceps/barbell-skullcrusher",
+   "category": "Barbell",
+   "categoryId": 1,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Triceps"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Take a shoulder width grip. Break at the elbows. Try to keep your elbows tucked in. Don't let them flare out.",
+    "Stop the bar a few inches from your forehead and extend your elbows back up."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-skullcrusher-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-skullcrusher-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-skullcrusher-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-skullcrusher-front.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8-10",
+   "notes": "",
+   "block": null,
+   "exerciseId": 1,
+   "name": "Barbell Curl",
+   "slug": "barbell/male/biceps/barbell-curl",
+   "category": "Barbell",
+   "categoryId": 1,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Biceps"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "While holding the upper arms stationary, curl the weights forward while contracting the biceps as you breathe out.",
+    "Continue the movement until your biceps are fully contracted and the bar is at shoulder level.",
+    "Hold the contracted position for a second and squeeze the biceps hard.",
+    "Slowly bring the weight back down to the starting position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-curl-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-curl-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-curl-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-curl-front.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8-10",
+   "notes": "You can add weight to this exercise with a weighted plate on your legs as you improve in this exercise.",
+   "block": null,
+   "exerciseId": 18,
+   "name": "Bench Dips",
+   "slug": "bodyweight/male/triceps/bench-dips",
+   "category": "Bodyweight",
+   "categoryId": 3,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Triceps"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Grip the edge of the bench with your hands, Keep your feet together and legs straight.",
+    "Lower your body straight down.",
+    "Slowly press back up to the starting point.",
+    "TIP: Make this harder by raising your feet off the floor and adding weight."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-bench-dips-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-bench-dips-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Bodyweight-bench-dips-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Bodyweight-bench-dips-front.mp4"
+   ]
+  },
+  {
+   "sort": 4,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8-10",
+   "notes": "",
+   "block": null,
+   "exerciseId": 3,
+   "name": "Dumbbell Hammer Curl",
+   "slug": "dumbbells/male/biceps/dumbbell-hammer-curl",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Biceps"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Hold the dumbbells with a neutral grip (thumbs facing the ceiling).",
+    "Slowly lift the dumbbell up to chest height",
+    "Return to starting position and repeat."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-hammer-curl-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-hammer-curl-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-hammer-curl-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-hammer-curl-front.mp4"
+   ]
+  },
+  {
+   "sort": 5,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8-10",
+   "notes": "",
+   "block": null,
+   "exerciseId": 17,
+   "name": "Machine Cable V Bar Push Downs",
+   "slug": "machine/male/triceps/machine-cable-v-bar-push-downs",
+   "category": "Machine",
+   "categoryId": 4,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Triceps"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Grip the pulley bar with palms facing down at shoulder width.",
+    "Stand straight with a small forward incline. Keep your upper arms close to your body, and slowly bring the pulley bar down until your arms are fully extended.",
+    "Pause when you are at the contracted position of the motion, then slowly raise the pulley bar back to the starting point."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-cable-push-downs-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-cable-push-downs-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-machine-cable-pull-down-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-machine-cable-pull-down-side.mp4"
+   ]
+  }
+ ]
+}

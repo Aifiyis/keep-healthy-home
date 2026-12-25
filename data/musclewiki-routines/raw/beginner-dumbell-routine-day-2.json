@@ -1,0 +1,186 @@
+{
+ "id": 112,
+ "slug": "beginner-dumbell-routine-day-2",
+ "name": "Beginner's Dumbbell Routine - Day 2",
+ "description": null,
+ "goal": "Gain Muscle",
+ "difficultyId": 1,
+ "equipmentIds": [
+  2
+ ],
+ "musclesTargeted": [
+  "Biceps",
+  "Glutes",
+  "Lats",
+  "Triceps",
+  "Quads",
+  "Front Shoulders"
+ ],
+ "srcImage": "/api-next/images/Beginners_Dumbbell_Routine_-_Day_2.jpg",
+ "snapshot": "https://web.archive.org/web/20261225180805id_/https://musclewiki.com/workout/beginner-dumbell-routine-day-2",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "3",
+   "measure": "reps",
+   "count": "12",
+   "notes": "",
+   "block": "superset",
+   "exerciseId": 413,
+   "name": "Dumbbell Pullover",
+   "slug": "dumbbell-pullover",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Lats"
+   ],
+   "musclesSecondary": [
+    "Triceps"
+   ],
+   "steps": [
+    "Grab a dumbbell and hold with both hands. Point your dumbbell at the ceiling.",
+    "Flex at the shoulder joint while keeping your elbows mostly extended.",
+    "Flex until you feel a stretch in your lats then bring the dumbbell back to the ceiling."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Dumbbells-dumbbell-pullover-front.mp4",
+    "/api-next/videos/male-Dumbbells-dumbbell-pullover-side.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Dumbbells-dumbbell-pullover-front.mp4",
+    "/api-next/videos/female-Dumbbells-dumbbell-pullover-side.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8",
+   "notes": "",
+   "block": "superset",
+   "exerciseId": 394,
+   "name": "Dumbbell Goblet Reverse Lunge",
+   "slug": "dumbbell-goblet-reverse-lunge",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Glutes",
+    "Quads"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Hold a dumbbell in a goblet position.",
+    "Take a big step backwards with your left leg, lowering your body until your left thigh is parallel to the ground and your right knee is bent at a 90-degree angle.",
+    "Push through your right heel to return to standing, bringing your left leg back to starting position.",
+    "Repeat the movement on the other side, stepping backwards with your right leg and lowering your body until your right thigh is parallel to the ground and your left knee is bent at a 90-degree angle."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Dumbbells-dumbbell-goblet-reverse-lunge-side.mp4",
+    "/api-next/videos/male-Dumbbells-dumbbell-goblet-reverse-lunge-front.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Dumbbells-dumbbell-goblet-reverse-lunge-side.mp4",
+    "/api-next/videos/female-Dumbbells-dumbbell-goblet-reverse-lunge-front.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "3",
+   "measure": "reps",
+   "count": "12",
+   "notes": "",
+   "block": "superset",
+   "exerciseId": 20,
+   "name": "Dumbbell Lateral Raise",
+   "slug": "dumbbell-lateral-raise",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Shoulders",
+    "Lateral Deltoid",
+    "Front Shoulders"
+   ],
+   "musclesSecondary": [
+    "Anterior Deltoid"
+   ],
+   "steps": [
+    "Stand up straight with dumbbells at either side, palms facing your hips.",
+    "Raise your arms on either side with a slight bend in your elbow until they are parallel with the floor. Pause at the top of the motion.",
+    "Slowly return your arms down to starting position."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Dumbbells-dumbbell-lateral-raise-front.mp4",
+    "/api-next/videos/male-Dumbbells-dumbbell-lateral-raise-side.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Dumbbells-dumbbell-lateral-raise-front.mp4",
+    "/api-next/videos/female-Dumbbells-dumbbell-lateral-raise-side.mp4"
+   ]
+  },
+  {
+   "sort": 4,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": "superset",
+   "exerciseId": 2,
+   "name": "Dumbbell Curl",
+   "slug": "dumbbell-curl",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Biceps"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Stand up straight with a dumbbell in each hand at arm's length.",
+    "Raise one dumbbell and twist your forearm until it is vertical and your palm faces the shoulder.",
+    "Lower to original position and repeat with opposite arm"
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Dumbbells-dumbbell-curl-front.mp4",
+    "/api-next/videos/male-Dumbbells-dumbbell-curl-side.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Dumbbells-dumbbell-curl-front.mp4",
+    "/api-next/videos/female-Dumbbells-dumbbell-curl-side.mp4"
+   ]
+  },
+  {
+   "sort": 5,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": "superset",
+   "exerciseId": 285,
+   "name": "Dumbbell Skullcrusher",
+   "slug": "dumbbell-skullcrusher",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Triceps",
+    "Long Head Tricep"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Lay flat on the floor or a bench with your fists extended to the ceiling and a neutral grip.",
+    "Break at the elbows until your fists are by your temples. Then extend your elbows and flex your triceps at the top."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Dumbbells-dumbbell-skullcrusher-side.mp4",
+    "/api-next/videos/male-Dumbbells-dumbbell-skullcrusher-front.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Dumbbells-dumbbell-skullcrusher-side.mp4",
+    "/api-next/videos/female-Dumbbells-dumbbell-skullcrusher-front.mp4"
+   ]
+  }
+ ]
+}

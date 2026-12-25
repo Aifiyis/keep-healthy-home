@@ -1,0 +1,184 @@
+{
+ "id": 26,
+ "slug": "glute-workout-for-advanced",
+ "name": "Advanced Glute Workout",
+ "description": "This glute workout is not for the faint of heart.",
+ "goal": "Gain Muscle",
+ "difficultyId": 3,
+ "equipmentIds": [
+  1,
+  2,
+  9
+ ],
+ "musclesTargeted": [
+  "Glutes",
+  "Gluteus Medius",
+  "Gluteus Maximus"
+ ],
+ "srcImage": "https://media.musclewiki.com/media/uploads/adv_glute.jpg",
+ "snapshot": "https://web.archive.org/web/20260215231200id_/https://musclewiki.com/workout/glute-workout-for-advanced",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "3",
+   "measure": "reps",
+   "count": "4-8",
+   "notes": "",
+   "block": null,
+   "exerciseId": 317,
+   "name": "Dumbbell Bulgarian Split Squat",
+   "slug": "dumbbells/male/glutes/dumbbell-bulgarian-split-squat",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Glutes",
+    "Quads"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Find a box or bench that is roughly knee height or a few inches lower. (The lower the box is the lower the mobility requirement).",
+    "You can either place your toes or the top of your foot on the box. Point your front foot forward or slightly turned outwards and break at the knees and hips simultaneously.",
+    "Aim to get your front leg to hit parallel depth (hamstring parallel with the ground) or lower.",
+    "The further forward your front foot is, the longer the Range of Motion is at your hips. The further back your front foot is, the longer the ROM at your knees."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-bulgarian-split-squat-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-bulgarian-split-squat-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-bulgarian-split-squat-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-bulgarian-split-squat-side.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "3",
+   "measure": "reps",
+   "count": "4-8",
+   "notes": "",
+   "block": null,
+   "exerciseId": 30,
+   "name": "Barbell Hip Thrust",
+   "slug": "barbell/male/glutes/barbell-hip-thrust",
+   "category": "Barbell",
+   "categoryId": 1,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Glutes"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Sit on the ground with a bench behind you. Have the barbell over your legs just above your hips.",
+    "Lean back against the bench so that your shoulders are resting upon it, stretch your arms out to either side using the bench as support.",
+    "Raise the weight by driving through your feet and extending your hips upwards. Support the weight with your shoulders and feet.",
+    "Slowly extend as far as you can, and then slowly return to the starting position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-hip-thrust-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-hip-thrust-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-hip-thrust-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-hip-thrust-front.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10-15",
+   "notes": "",
+   "block": null,
+   "exerciseId": 224,
+   "name": "Cable Standing Straight Leg Glute Kickback",
+   "slug": "cables/male/lowerback/cable-standing-straight-leg-glute-glute-kickback",
+   "category": "Cables",
+   "categoryId": 9,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Lower back",
+    "Glutes"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Use an ankle attachment. The cable should be set to the bottom of the crossover machine.",
+    "Push your ankle straight back, extending at the hip. Hold for a one count when you feel a contraction in your glutes.",
+    "Then flex at the hips until you are back into your original position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-glute-kickback-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-glute-kickback-front.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Cables-cable-glute-kickback-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Cables-cable-glute-kickback-front.mp4"
+   ]
+  },
+  {
+   "sort": 4,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10-15",
+   "notes": "",
+   "block": null,
+   "exerciseId": 223,
+   "name": "Cable Standing Hip Abduction",
+   "slug": "cables/male/glutes/cable-standing-hip-abduction",
+   "category": "Cables",
+   "categoryId": 9,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Glutes"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Use an ankle attachment. Cable should be set all the way to the bottom.",
+    "Face sideways with the ankle attachment on your outside leg. Walk a few steps away.",
+    "Abduct at the hips and raise your leg out to the side.",
+    "Return to the starting position and stop just short of your foot touching back to the ground (to keep tension on the muscle)."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-hip-abduction-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-hip-abduction-front.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Cables-cable-hip-abduction-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Cables-cable-hip-abduction-front.mp4"
+   ]
+  },
+  {
+   "sort": 5,
+   "sets": "2",
+   "measure": "reps",
+   "count": "20-30",
+   "notes": "",
+   "block": null,
+   "exerciseId": 428,
+   "name": "Dumbbell Goblet Pulse Squat",
+   "slug": "dumbbells/male/glutes/dumbbell-goblet-pulse-squat",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Quads"
+   ],
+   "musclesSecondary": [
+    "Glutes"
+   ],
+   "steps": [
+    "Hold a dumbbell in goblet position.",
+    "Squat down to parallel depth and then halfway back up.",
+    "Stay in this short range of motion for the duration of the set."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-goblet-pulse-squat-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-goblet-pulse-squat-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-dumbbell-goblet-pulse-squat-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-dumbbell-goblet-pulse-squat-side.mp4"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "id": 85,
+ "slug": "pull-workout-for-advanced-lifters",
+ "name": "Pull for Advanced Lifters",
+ "description": null,
+ "goal": "Gain Muscle",
+ "difficultyId": 3,
+ "equipmentIds": [
+  3,
+  4,
+  9
+ ],
+ "musclesTargeted": [
+  "Biceps",
+  "Traps (mid-back)",
+  "Lats",
+  "Rear Shoulders"
+ ],
+ "srcImage": "https://media.musclewiki.com/media/uploads/pull-workout-advanced-lifters.jpg",
+ "snapshot": "https://web.archive.org/web/20251107061715id_/https://musclewiki.com/workout/pull-workout-for-advanced-lifters",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8",
+   "notes": "",
+   "block": null,
+   "exerciseId": 25,
+   "name": "Pull Ups",
+   "slug": "bodyweight/male/traps-middle/pull-ups",
+   "category": "Bodyweight",
+   "categoryId": 3,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Lats"
+   ],
+   "musclesSecondary": [
+    "Biceps",
+    "Traps (mid-back)"
+   ],
+   "steps": [
+    "Grasp the bar with an overhand grip, arms and shoulders fully extended.",
+    "Pull your body up until your chin is above the bar.",
+    "Lower your body back to starting position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-bodyweight-pullup-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-bodyweight-pullup-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-bodyweight-pullup-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-bodyweight-pullup-side.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": null,
+   "exerciseId": 1515,
+   "name": "Machine Neutral Row",
+   "slug": "machine/male/lats/machine-neutral-row",
+   "category": "Machine",
+   "categoryId": 4,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Lats"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Sit on the machine, feet flat, and grab the handles with palms facing each other, keeping your back straight.",
+    "Pull handles towards your lower abdomen, squeezing your shoulder blades together. Keep elbows close to your body.",
+    "Slowly return to the starting position, fully extending your arms without locking elbows. Repeat for desired reps."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Machine-machine-neutral-row-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Machine-machine-neutral-row-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Machine-machine-neutral-row-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Machine-machine-neutral-row-side.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "2",
+   "measure": "reps",
+   "count": "8",
+   "notes": "",
+   "block": null,
+   "exerciseId": 1049,
+   "name": "Cable Bayesian Curl",
+   "slug": "cables/male/biceps/cable-bilateral-bayesian-curl",
+   "category": "Cables",
+   "categoryId": 9,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Biceps"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Use a handle attachment. The cable should be set all the way to the bottom of the machine.",
+    "Face away from the cable machine.",
+    "Stagger your stance so you have a better base of support. Face your palm forward. Flex at the elbow and extend."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-bilateral-bayesian-curl-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-bilateral-bayesian-curl-front.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Cables-cable-bilateral-bayesian-curl-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Cables-cable-bilateral-bayesian-curl-front.mp4"
+   ]
+  },
+  {
+   "sort": 4,
+   "sets": "4",
+   "measure": "reps",
+   "count": "15",
+   "notes": "",
+   "block": null,
+   "exerciseId": 1506,
+   "name": "Machine Reverse Fly",
+   "slug": "machine/male/posterior-deltoid/machine-reverse-fly",
+   "category": "Machine",
+   "categoryId": 4,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Posterior Deltoid",
+    "Rear Shoulders"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Sit on machine and press your chest into the pad.",
+    "Grab the handles with an overhand grip. Keep your elbows mostly extended.",
+    "Bring your arms backwards and squeeze your scapula together."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Machine-machine-reverse-fly-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Machine-machine-reverse-fly-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Machine-machine-reverse-fly-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Machine-machine-reverse-fly-front.mp4"
+   ]
+  }
+ ]
+}

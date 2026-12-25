@@ -1,0 +1,161 @@
+{
+ "id": 5,
+ "slug": "beginners-dumbbell-routine-day-1",
+ "name": "Beginner's Dumbbell Routine - Day 1",
+ "description": "Full body workout for beginners using only dumbbells.",
+ "goal": "Gain Muscle",
+ "difficultyId": 1,
+ "equipmentIds": [
+  2
+ ],
+ "musclesTargeted": [
+  "Glutes",
+  "Hamstrings",
+  "Lats",
+  "Triceps",
+  "Quads",
+  "Chest"
+ ],
+ "srcImage": "https://media.musclewiki.com/media/uploads/db_beginner.jpg",
+ "snapshot": "https://web.archive.org/web/20251207164256id_/https://musclewiki.com/workout/beginners-dumbbell-workout",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8-12",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 377,
+   "name": "Dumbbell Bench Press",
+   "slug": "dumbbells/male/triceps/dumbbell-bench-press",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Chest"
+   ],
+   "musclesSecondary": [
+    "Triceps"
+   ],
+   "steps": [
+    "Start by lying flat on a bench with a dumbbell in each hand.",
+    "Hold the dumbbells at chest level with your palms facing forward.",
+    "Engage your core and press the dumbbells upward until your arms are fully extended."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-bench-press-front_y8zKZJl.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-bench-press-side_rqe1iTe.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-dumbbell-bench-press-front_9Asgczg.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-dumbbell-bench-press-side_5wGWrBA.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8-12",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 456,
+   "name": "Dumbbell Single Arm Row",
+   "slug": "dumbbells/male/biceps/dumbbell-single-arm-row",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Lats"
+   ],
+   "musclesSecondary": [
+    "Biceps"
+   ],
+   "steps": [
+    "Start by standing in front of a flat bench with your feet shoulder-width apart and holding a dumbbell in one hand.",
+    "Place your other hand on the bench for support, and bend at the waist so that your chest is parallel to the ground.",
+    "From this starting position, row the dumbbell up towards your chest, squeezing your shoulder blade together as you do so.",
+    "Make sure to keep your elbow close to your body and your core engaged throughout the movement."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-single-arm-row-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-single-arm-row-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-single-arm-row-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-single-arm-row-side.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8-12",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 291,
+   "name": "Dumbbell Romanian Deadlift",
+   "slug": "dumbbells/male/lowerback/dumbbell-romanian-deadlift",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Glutes",
+    "Gluteus Maximus",
+    "Hamstrings",
+    "Lateral Hamstrings"
+   ],
+   "musclesSecondary": [
+    "Lower back"
+   ],
+   "steps": [
+    "Stand with a shoulder width stance. Push your butt back while leaving your knees MOSTLY extended.",
+    "You should feel a stretch in your hamstrings. When you feel the stretch, push your hips forward to complete the rep.",
+    "Do not push your hips all the way forward. This will hyperextend your spine. Just go to a normal standing position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-romanian-deadlift-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-romanian-deadlift-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-romanian-deadlift-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-romanian-deadlift-side.mp4"
+   ]
+  },
+  {
+   "sort": 4,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8-12",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 430,
+   "name": "Dumbbell Heels Up Goblet Squat",
+   "slug": "dumbbells/male/glutes/dumbbell-heels-up-goblet-squat",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Glutes",
+    "Quads"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Take a half kneeling stance. The dumbbell should start over your knee that is up.",
+    "Rotate at the spine and point the dumbbell to the opposing side."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-heels-up-goblet-squat-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-heels-up-goblet-squat-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-heels-up-goblet-squat-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-heels-up-goblet-squat-front.mp4"
+   ]
+  }
+ ],
+ "renamedFrom": {
+  "slug": "beginners-dumbbell-workout",
+  "name": "Beginner's Dumbbell workout"
+ }
+}

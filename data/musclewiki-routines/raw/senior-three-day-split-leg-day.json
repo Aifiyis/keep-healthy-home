@@ -1,0 +1,181 @@
+{
+ "id": 62,
+ "slug": "senior-three-day-split-leg-day",
+ "name": "Senior Three Day Split - Leg Day",
+ "description": "Get ready, because you're going to feel this one! Leg day is always a challenge, but you cant afford to skip one of the most important muscle groups in your body!",
+ "goal": "Get Stronger",
+ "difficultyId": 1,
+ "equipmentIds": [
+  4,
+  7
+ ],
+ "musclesTargeted": [
+  "Calves",
+  "Glutes",
+  "Hamstrings",
+  "Quads"
+ ],
+ "srcImage": "https://media.musclewiki.com/media/uploads/senior_workout_3.jpg",
+ "snapshot": "https://web.archive.org/web/20260123022130id_/https://musclewiki.com/workout/senior-three-day-split-leg-day",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10-12",
+   "notes": "",
+   "block": null,
+   "exerciseId": 9,
+   "name": "Machine Leg Press",
+   "slug": "machine/male/glutes/machine-leg-press",
+   "category": "Machine",
+   "categoryId": 4,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Glutes",
+    "Quads"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Place your legs on the platform with your feet at shoulder width.",
+    "Release the weight and extend your legs fully, without locking your knees.",
+    "Lower the weight until your legs are at a 90° angle (but DO NOT allow your butt and lower back to rise off of the pad. This will put your lower back in a rounded position, which is very dangerous.)",
+    "Raise the weight back to starting position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Machine-machine-leg-press-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Machine-machine-leg-press-front.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Machine-machine-leg-press-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Machine-machine-leg-press-front.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10-12",
+   "notes": "",
+   "block": null,
+   "exerciseId": 10,
+   "name": "Machine Leg Extension",
+   "slug": "machine/male/quads/machine-leg-extension",
+   "category": "Machine",
+   "categoryId": 4,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Quads"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Sit on the machine with your back against the cushion and adjust the machine you are using so that your knees are at a 90 degree angle at the starting position.",
+    "Raise the weight by extending your knees outward, then lower your leg to the starting position. Both movements should be done in a slow, controlled motion."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-machine-leg-extension-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-machine-leg-extension-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-machine-leg-extension-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-machine-leg-extension-side.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10-12",
+   "notes": "",
+   "block": null,
+   "exerciseId": 202,
+   "name": "Calf Raises",
+   "slug": "bodyweight/male/calves/calf-raises",
+   "category": "Bodyweight",
+   "categoryId": 3,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Calves"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Balance on the balls of your feet on the platform or plates, leaning forward to use the wall to assist with balance.",
+    "Lower the heels of your feet towards the ground and pause, then push through the balls of your feet like you are standing tip toe, pausing at the apex of the motion.",
+    "Repeat as necessary."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-calf-raises-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-calf-raises-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Bodyweight-calf-raises-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Bodyweight-calf-raises-front.mp4"
+   ]
+  },
+  {
+   "sort": 4,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10-12",
+   "notes": "",
+   "block": null,
+   "exerciseId": 28,
+   "name": "Machine Hamstring Curl",
+   "slug": "machine/male/hamstrings/machine-hamstring-curl",
+   "category": "Machine",
+   "categoryId": 4,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Hamstrings"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Lay down on the machine, placing your legs beneath the padded lever. Position your legs so that the padded lever is below your calve muscles.",
+    "Support yourself by grabbing the side handles of the machine, and slowly raise the weight with your legs, toes pointed straight.",
+    "Pause at the apex of the motion, then slowly return to starting position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-machine-hamstring-curl-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-machine-hamstring-curl-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-machine-hamstring-curl-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-machine-hamstring-curl-side.mp4"
+   ]
+  },
+  {
+   "sort": 5,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10-12",
+   "notes": "",
+   "block": null,
+   "exerciseId": 100,
+   "name": "Kettlebell Goblet Squat",
+   "slug": "kettlebells/male/glutes/kettlebell-goblet-squat",
+   "category": "Kettlebells",
+   "categoryId": 7,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Glutes",
+    "Quads"
+   ],
+   "musclesSecondary": [
+    "Lower back"
+   ],
+   "steps": [
+    "Hold the weight tucked into your upper chest area, keeping your elbows in. Your feet should be slightly wider than your shoulders.",
+    "Sink down into the squat, keeping your elbows inside the track of your knees.",
+    "Push through your heels while keeping your chest up and return to the starting position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Kettlebells-kettlebell-goblet-squat-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Kettlebells-kettlebell-goblet-squat-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Kettlebells-kettlebell-goblet-squat-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Kettlebells-kettlebell-goblet-squat-side.mp4"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,159 @@
+{
+ "id": 18,
+ "slug": "beginner-cable-workout",
+ "name": "Beginner Cable Workout",
+ "description": "Workout to be done with cables for beginner trainees.",
+ "goal": "Gain Muscle",
+ "difficultyId": 1,
+ "equipmentIds": [
+  9
+ ],
+ "musclesTargeted": [
+  "Glutes",
+  "Hamstrings",
+  "Lats",
+  "Quads",
+  "Chest"
+ ],
+ "srcImage": "https://media.musclewiki.com/media/uploads/beg_cab.jpg",
+ "snapshot": "https://web.archive.org/web/20260309143314id_/https://musclewiki.com/workout/beginner-cable-workout",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "3",
+   "measure": "reps",
+   "count": "12-15",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 218,
+   "name": "Cable Goblet Squat",
+   "slug": "cables/male/lowerback/cable-goblet-squat",
+   "category": "Cables",
+   "categoryId": 9,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Glutes",
+    "Quads"
+   ],
+   "musclesSecondary": [
+    "Lower back"
+   ],
+   "steps": [
+    "Start with a straight bar or easy bar attachment .",
+    "Get your elbows directly underneath the bar, squat straight up and then walk back a few steps.",
+    "Break at your knees and hips to initiate the squat. Make sure you maintain a flat back.",
+    "Squat all the way back to a standing position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-goblet-squat-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-goblet-squat-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Cables-cable-goblet-squat-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Cables-cable-goblet-squat-front.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8-12",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 217,
+   "name": "Cable Chest Press",
+   "slug": "cables/male/anterior-deltoid/cable-chest-press",
+   "category": "Cables",
+   "categoryId": 9,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Chest"
+   ],
+   "musclesSecondary": [
+    "Anterior Deltoid",
+    "Triceps"
+   ],
+   "steps": [
+    "Use a handle attachment. The cables should be set to shoulder height.",
+    "Bring both of the handles to your chest and make sure you are in the center of the cable crossover.",
+    "Walk a few steps forward. Then press the weight forward.",
+    "From there, you should flex and extend at both the shoulders and elbows simultaneously."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-cable-chestpress-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-cable-chestpress-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-cable-chestpress-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-cable-chestpress-side.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8-12",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 220,
+   "name": "Cable Bar Romanian Deadlift",
+   "slug": "cables/male/lowerback/cable-bar-romanian-deadlift",
+   "category": "Cables",
+   "categoryId": 9,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Glutes",
+    "Gluteus Maximus",
+    "Hamstrings",
+    "Lateral Hamstrings"
+   ],
+   "musclesSecondary": [
+    "Lower back"
+   ],
+   "steps": [
+    "Start with a straight bar or ez bar attachment set to the bottom of the machine. Squat the weight up into a standing position and walk a few steps back",
+    "Push your butt back to initiate the movement and then push your butt forward until you're back in a standing position.",
+    "To protect yourself from injury, always maintain a flat back on any exercise."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-romanian-deadlift-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-romanian-deadlift-front.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Cables-cable-romanian-deadlift-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Cables-cable-romanian-deadlift-side.mp4"
+   ]
+  },
+  {
+   "sort": 4,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8-12",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 233,
+   "name": "Cable Bent Over Bar Pullover",
+   "slug": "cables/male/lats/cable-bent-over-bar-pullover",
+   "category": "Cables",
+   "categoryId": 9,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Lats"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "You can use any attachment. Cable should be set all the way to the top of the machine.",
+    "Grab your attachment and walk a few steps back. Push your butt back to where you are leaning forward somewhat.",
+    "Initiate the movement with your shoulders and not your elbows. Imagine trying to pull the attachment through your thighs at the bottom."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-pullover-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-pullover-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Cables-cable-pullover-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Cables-cable-pullover-side.mp4"
+   ]
+  }
+ ]
+}

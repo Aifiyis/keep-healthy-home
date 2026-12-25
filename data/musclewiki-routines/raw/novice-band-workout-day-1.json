@@ -1,0 +1,149 @@
+{
+ "id": 108,
+ "slug": "novice-band-workout-day-1",
+ "name": "Novice Band Workout - Day 1",
+ "description": null,
+ "goal": "Gain Muscle",
+ "difficultyId": 4,
+ "equipmentIds": [
+  10
+ ],
+ "musclesTargeted": [
+  "Biceps",
+  "Lats",
+  "Triceps",
+  "Quads"
+ ],
+ "srcImage": "/api-next/images/Novice_Band_Workout_-_Day_1.jpg",
+ "snapshot": "https://web.archive.org/web/20261225182858id_/https://musclewiki.com/workout/novice-band-workout-day-1",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "3",
+   "measure": "reps",
+   "count": "12",
+   "notes": "",
+   "block": "superset",
+   "exerciseId": 280,
+   "name": "Band Squat",
+   "slug": "band-squat",
+   "category": "Band",
+   "categoryId": 10,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Glutes",
+    "Quads"
+   ],
+   "musclesSecondary": [
+    "Groin"
+   ],
+   "steps": [
+    "Stand with a shoulder width grip. Both feet should be on the band with the band loops in each of your hand.",
+    "Push your butt back and also break at the knees.",
+    "Try to hit parallel depth (bottom of your leg should be parallel with the ground). If you can't tell your squat depth, then try squatting in front of a mirror and watch your form."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Band-band-squat-front.mp4",
+    "/api-next/videos/male-Band-band-squat-side.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Band-band-squat-side.mp4",
+    "/api-next/videos/female-Band-band-squat-front.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": "superset",
+   "exerciseId": 503,
+   "name": "Band Curl",
+   "slug": "band-curl",
+   "category": "Band",
+   "categoryId": 10,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Biceps"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Stand with your feet shoulder-width apart, with the band under both feet.",
+    "Grasp the handles of the band with both hands, keeping your arms straight and extended in front of you.",
+    "Keep your back straight, abs engaged, and shoulders relaxed as you curl your hands towards your shoulders, bending at the elbows."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-band-curl-front_1YwVVEx.mp4",
+    "/api-next/videos/male-band-curl-side_qegXZDv.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-band-curl-front_EmbIaMv.mp4",
+    "/api-next/videos/female-band-curl-side_qTjg0Wi.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": "superset",
+   "exerciseId": 1878,
+   "name": "Band Single Arm Bent Over Row",
+   "slug": "band-single-arm-bent-over-row",
+   "category": "Band",
+   "categoryId": 10,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Lats"
+   ],
+   "musclesSecondary": [
+    "Biceps"
+   ],
+   "steps": [
+    "Stand on band and hinge at hips, holding handle with arm extended.",
+    "Pull elbow toward your hip, keeping back flat and shoulders square.",
+    "Squeeze back at the top, then lower slowly to full stretch."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Band-band-single-arm-bent-over-row-side.mp4",
+    "/api-next/videos/male-Band-band-single-arm-bent-over-row-front.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Band-band-single-arm-bent-over-row-side.mp4",
+    "/api-next/videos/female-Band-band-single-arm-bent-over-row-front.mp4"
+   ]
+  },
+  {
+   "sort": 4,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": "superset",
+   "exerciseId": 1646,
+   "name": "Band Tricep Kickback",
+   "slug": "band-tricep-kickback",
+   "category": "Band",
+   "categoryId": 10,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Triceps"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Anchor the band to a stable point.",
+    "Hinge forward. Extend and flex at the elbow."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Band-band-tricep-kickback-front.mp4",
+    "/api-next/videos/male-Band-band-tricep-kickback-side.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Band-band-tricep-kickback-side.mp4",
+    "/api-next/videos/female-Band-band-tricep-kickback-front.mp4"
+   ]
+  }
+ ]
+}

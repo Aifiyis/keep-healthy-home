@@ -1,0 +1,160 @@
+{
+ "id": 22,
+ "slug": "beginner-dumbbell-workout",
+ "name": "Beginner Dumbbell Workout",
+ "description": "Quick dumbbell routine for beginners",
+ "goal": "Gain Muscle",
+ "difficultyId": 1,
+ "equipmentIds": [
+  2
+ ],
+ "musclesTargeted": [
+  "Biceps",
+  "Hamstrings",
+  "Lats",
+  "Shoulders",
+  "Quads"
+ ],
+ "srcImage": "/api-next/images/beginnerdb.jpg",
+ "snapshot": "https://web.archive.org/web/20261217065532id_/https://musclewiki.com/workout/beginner-dumbbell-workout",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": "straight",
+   "exerciseId": 11,
+   "name": "Dumbbell Goblet Squat",
+   "slug": "dumbbell-goblet-squat",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Glutes",
+    "Quads"
+   ],
+   "musclesSecondary": [
+    "Lower back"
+   ],
+   "steps": [
+    "Hold the weight tucked into your upper chest area, keeping your elbows in. Your feet should be slightly wider than shoulder width.",
+    "Sink down into the squat, keeping your elbows inside the track of your knees.",
+    "Push through your heels while keeping your chest up and return to starting position."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-dumbbell-goblet-squat-front.mp4",
+    "/api-next/videos/male-dumbbell-goblet-squat-side.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-dumbbell-goblet-squat-front.mp4",
+    "/api-next/videos/female-dumbbell-goblet-squat-side.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": "straight",
+   "exerciseId": 26,
+   "name": "Dumbbell Row Bilateral",
+   "slug": "dumbbell-row-bilateral",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Traps (mid-back)",
+    "Lats"
+   ],
+   "musclesSecondary": [
+    "Biceps"
+   ],
+   "steps": [
+    "Grab both dumbbells and hinge forward at the hips. Make sure you keep a flat back.",
+    "The closer your torso is to parallel with the ground the longer the range of motion will be at your shoulder. The better the results you'll get from the exercise.",
+    "Let your arms hang freely, and then pull your elbow joint straight back toward the ceiling."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Dumbbells-dumbbell-row-bilateral-front.mp4",
+    "/api-next/videos/male-Dumbbells-dumbbell-row-bilateral-side.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Dumbbells-dumbbell-row-bilateral-front.mp4",
+    "/api-next/videos/female-Dumbbells-dumbbell-row-bilateral-side.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": "straight",
+   "exerciseId": 389,
+   "name": "Dumbbell Forward Lunge",
+   "slug": "dumbbell-forward-lunge",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Glutes",
+    "Gluteus Maximus",
+    "Quads"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Stand with your feet hip-width apart and hold a dumbbell in each hand with your palms facing each other.",
+    "Take a big step forward with your right foot, lowering your hips until your right thigh is parallel to the ground and your left knee is hovering just above the floor.",
+    "Push through your right heel to straighten your right leg and return to the starting position."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Dumbbells-dumbbell-forward-lunge-side.mp4",
+    "/api-next/videos/male-Dumbbells-dumbbell-forward-lunge-front.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Dumbbells-dumbbell-forward-lunge-front.mp4",
+    "/api-next/videos/female-Dumbbells-dumbbell-forward-lunge-side.mp4"
+   ]
+  },
+  {
+   "sort": 4,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": "straight",
+   "exerciseId": 441,
+   "name": "Dumbbell Overhead Press",
+   "slug": "dumbbell-overhead-press",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Shoulders",
+    "Anterior Deltoid",
+    "Front Shoulders"
+   ],
+   "musclesSecondary": [
+    "Lateral Deltoid",
+    "Triceps"
+   ],
+   "steps": [
+    "Start by standing with your feet shoulder-width apart and holding a dumbbell in each hand.",
+    "Bring the dumbbells to your shoulders, with your palms facing forward and your elbows bent.",
+    "From this starting position, extend your arms upwards so that the dumbbells are overhead.",
+    "Make sure to keep your core engaged and your back straight throughout the movement."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Dumbbells-dumbbell-overhead-press-side.mp4",
+    "/api-next/videos/male-Dumbbells-dumbbell-overhead-press-front.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Dumbbells-dumbbell-overhead-press-side.mp4",
+    "/api-next/videos/female-Dumbbells-dumbbell-overhead-press-front.mp4"
+   ]
+  }
+ ]
+}

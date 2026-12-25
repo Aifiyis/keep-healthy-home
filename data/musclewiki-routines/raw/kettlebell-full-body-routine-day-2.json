@@ -1,0 +1,195 @@
+{
+ "id": 111,
+ "slug": "kettlebell-full-body-routine-day-2",
+ "name": "Kettlebell Full Body Routine - Day 2",
+ "description": null,
+ "goal": "Gain Muscle",
+ "difficultyId": 2,
+ "equipmentIds": [
+  7
+ ],
+ "musclesTargeted": [
+  "Abdominals",
+  "Glutes",
+  "Quads",
+  "Chest",
+  "Obliques",
+  "Front Shoulders"
+ ],
+ "srcImage": "/api-next/images/Kettlebell_Full_Body_Routine_-_Day_2.jpg",
+ "snapshot": "https://web.archive.org/web/20261225180620id_/https://musclewiki.com/workout/kettlebell-full-body-routine-day-2",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "3",
+   "measure": "reps",
+   "count": "12",
+   "notes": "",
+   "block": "straight",
+   "exerciseId": 79,
+   "name": "Kettlebell Swing",
+   "slug": "kettlebell-swing",
+   "category": "Kettlebells",
+   "categoryId": 7,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Glutes",
+    "Hamstrings"
+   ],
+   "musclesSecondary": [
+    "Lower back"
+   ],
+   "steps": [
+    "Stand with your feet slightly wider than shoulder width apart holding the kettlebell between your legs, with your knees slightly bent.",
+    "Keeping your back straight, swing the kettlebell upwards until the kettlebell is level with your chest and carefully lower.",
+    "Repeat"
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Kettlebells-kettlebell-swing-front.mp4",
+    "/api-next/videos/male-Kettlebells-kettlebell-swing-side.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Kettlebells-kettlebell-swing-side.mp4",
+    "/api-next/videos/female-Kettlebells-kettlebell-swing-front.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8",
+   "notes": "",
+   "block": "straight",
+   "exerciseId": 897,
+   "name": "Kettlebell Clean And Press",
+   "slug": "kettlebell-clean-and-press",
+   "category": "Kettlebells",
+   "categoryId": 7,
+   "difficulty": "Advanced",
+   "musclesPrimary": [
+    "Lower back",
+    "Glutes",
+    "Shoulders",
+    "Anterior Deltoid",
+    "Front Shoulders"
+   ],
+   "musclesSecondary": [
+    "Lateral Deltoid"
+   ],
+   "steps": [
+    "Start with kettlebells between legs.",
+    "Swing kettlebells up to shoulder.",
+    "Press kettlebells overhead."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Kettlebells-kettlebell-clean-and-press-side.mp4",
+    "/api-next/videos/male-Kettlebells-kettlebell-clean-and-press-front.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Kettlebells-kettlebell-clean-and-press-front.mp4",
+    "/api-next/videos/female-Kettlebells-kettlebell-clean-and-press-side.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8",
+   "notes": "",
+   "block": "straight",
+   "exerciseId": 926,
+   "name": "Kettlebell Single Arm Front Rack Reverse Lunge",
+   "slug": "kettlebells-single-arm-front-rack-reverse-lunge",
+   "category": "Kettlebells",
+   "categoryId": 7,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Glutes",
+    "Quads"
+   ],
+   "musclesSecondary": [
+    "Abdominals"
+   ],
+   "steps": [
+    "Hold kettlebell in front rack position.",
+    "Step backward, lunge. Bring your back knee to the floor.",
+    "Extend your knee back into the starting position."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Kettlebells-single-arm-front-rack-reverse-lunge-side.mp4",
+    "/api-next/videos/male-Kettlebells-single-arm-front-rack-reverse-lunge-front.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Kettlebells-single-arm-front-rack-reverse-lunge-front.mp4",
+    "/api-next/videos/female-Kettlebells-single-arm-front-rack-reverse-lunge-side.mp4"
+   ]
+  },
+  {
+   "sort": 4,
+   "sets": "3",
+   "measure": "reps",
+   "count": "12",
+   "notes": "",
+   "block": "straight",
+   "exerciseId": 70,
+   "name": "Kettlebell Walkover Pushup",
+   "slug": "kettlebell-walkover-pushup",
+   "category": "Kettlebells",
+   "categoryId": 7,
+   "difficulty": "Advanced",
+   "musclesPrimary": [
+    "Chest"
+   ],
+   "musclesSecondary": [
+    "Triceps"
+   ],
+   "steps": [
+    "Starting in a press up position with feet wide and one hand resting on the kettlebell, complete a full press up, lowering your chest towards the ground while keeping your body straight and returning to the starting position.",
+    "Swap hands on the kettlebell, placing the hand originally on the kettlebell underneath your shoulder, complete another press up.",
+    "Repeat."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Kettlebells-kettlebell-walkover-pushup-front.mp4",
+    "/api-next/videos/male-Kettlebells-kettlebell-walkover-pushup-side.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Kettlebells-kettlebell-walkover-pushup-front.mp4",
+    "/api-next/videos/female-Kettlebells-kettlebell-walkover-pushup-side.mp4"
+   ]
+  },
+  {
+   "sort": 5,
+   "sets": "3",
+   "measure": "reps",
+   "count": "20",
+   "notes": "",
+   "block": "straight",
+   "exerciseId": 58,
+   "name": "Kettlebell Russian Twist",
+   "slug": "kettlebell-russian-twist",
+   "category": "Kettlebells",
+   "categoryId": 7,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Obliques"
+   ],
+   "musclesSecondary": [
+    "Abdominals"
+   ],
+   "steps": [
+    "Sit on the floor with your legs bent, knees together and feet raised slightly off the floor.",
+    "Starting on one side and sitting up straight with your core muscles engaged, lift the kettlebell off the floor with both hands and bring it across your body to the other side, rotating your chest towards the floor as you do so.",
+    "Tap the kettlebell lightly on the floor and bring the kettlebell back across your body to the starting position, rotating your chest towards the floor.",
+    "Repeat, keeping the legs bent and feet raised throughout the exercise."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Kettlebells-kettlebell-russian-twist-front.mp4",
+    "/api-next/videos/male-Kettlebells-kettlebell-russian-twist-side.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Kettlebells-kettlebell-russian-twist-front.mp4",
+    "/api-next/videos/female-Kettlebells-kettlebell-russian-twist-side.mp4"
+   ]
+  }
+ ]
+}

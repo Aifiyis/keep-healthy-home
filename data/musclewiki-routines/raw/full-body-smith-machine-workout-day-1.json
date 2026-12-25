@@ -1,0 +1,189 @@
+{
+ "id": 54,
+ "slug": "full-body-smith-machine-workout-day-1",
+ "name": "Full Body Smith Machine - 1",
+ "description": null,
+ "goal": "Gain Muscle",
+ "difficultyId": 2,
+ "equipmentIds": [
+  85
+ ],
+ "musclesTargeted": [
+  "Biceps",
+  "Calves",
+  "Glutes",
+  "Lats",
+  "Shoulders",
+  "Quads"
+ ],
+ "srcImage": "https://media.musclewiki.com/media/uploads/smith_machine_1.jpg",
+ "snapshot": "https://web.archive.org/web/20251213031953id_/https://musclewiki.com/workout/full-body-smith-machine-workout-day-1",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "4",
+   "measure": "reps",
+   "count": "8",
+   "notes": "",
+   "block": null,
+   "exerciseId": 967,
+   "name": "Smith Machine Squat",
+   "slug": "smith-machine/male/gluteus-maximus/smith-machine-squat",
+   "category": "Smith-Machine",
+   "categoryId": 85,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Quads"
+   ],
+   "musclesSecondary": [
+    "Glutes"
+   ],
+   "steps": [
+    "Stand with your feet shoulder-width apart. Maintain the natural arch in your back and put the bar on your back. Squeezing your shoulder blades and raise your chest.",
+    "Grip the bar across your shoulders and support it on your upper back. Unwrack the smith machine by straightening your legs.",
+    "Bend your knees as you lower the weight without altering the form of your back until your hips are below your knees.",
+    "Raise the bar back to starting position, lift with your legs and exhale at the top."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Smithmachine-squat-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Smithmachine-squat-front.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Smithmachine-squat-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Smithmachine-squat-side.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "4",
+   "measure": "reps",
+   "count": "15",
+   "notes": "",
+   "block": null,
+   "exerciseId": 960,
+   "name": "Smith Machine Calf Raise",
+   "slug": "smith-machine/male/calves/smith-machine-calf-raise",
+   "category": "Smith-Machine",
+   "categoryId": 85,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Calves"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Place the bar on your back",
+    "Start with feet flat on the ground",
+    "Extend your heels upwards while keeping your knees stationary, and pause at the contracted position.",
+    "Slowly return to the starting position. Repeat."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Smithmachine-calf-raise-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Smithmachine-calf-raise-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Smithmachine-calf-raise-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Smithmachine-calf-raise-side.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8",
+   "notes": "",
+   "block": null,
+   "exerciseId": 957,
+   "name": "Smith Machine Assisted Pullup",
+   "slug": "smith-machine/male/traps-middle/smith-machine-assisted-pullup",
+   "category": "Smith-Machine",
+   "categoryId": 85,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Lats"
+   ],
+   "musclesSecondary": [
+    "Traps (mid-back)"
+   ],
+   "steps": [
+    "Grasp the bar with an overhand grip, arms and shoulders fully extended. Leave your feet on the floor.",
+    "Pull your body up until your chin is above the bar. Use your legs top assist you up.",
+    "Lower your body back to starting position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Smithmachine-assisted-pullup-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Smithmachine-assisted-pullup-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Smithmachine-assisted-pullup-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Smithmachine-assisted-pullup-side.mp4"
+   ]
+  },
+  {
+   "sort": 4,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8",
+   "notes": "",
+   "block": null,
+   "exerciseId": 956,
+   "name": "Smith Machine Upright Row",
+   "slug": "smith-machine/male/shoulders/smith-machine-upright-row",
+   "category": "Smith-Machine",
+   "categoryId": 85,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Shoulders",
+    "Lateral Deltoid",
+    "Front Shoulders"
+   ],
+   "musclesSecondary": [
+    "Traps"
+   ],
+   "steps": [
+    "Take a double overhand roughly shoulder width grip.",
+    "Pull your elbows straight up the ceiling. Aim to get the bar to chin level or slightly higher.",
+    "lower the bar and repeat."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Smithmachine-upright-row-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Smithmachine-upright-row-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Smithmachine-upright-row-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Smithmachine-upright-row-side.mp4"
+   ]
+  },
+  {
+   "sort": 5,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8",
+   "notes": "",
+   "block": null,
+   "exerciseId": 934,
+   "name": "Smith Machine Drag Curl",
+   "slug": "smith-machine/male/biceps/smith-machine-drag-curl",
+   "category": "Smith-Machine",
+   "categoryId": 85,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Biceps",
+    "Long Head Bicep",
+    "Short Head Bicep"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Grab the bar with an underhand grip.",
+    "Pull your elbows straight back and let the bar drag against your upper body (or very close to it)."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Smithmachine-drag-curl-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Smithmachine-drag-curl-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Smithmachine-drag-curl-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Smithmachine-drag-curl-side.mp4"
+   ]
+  }
+ ]
+}

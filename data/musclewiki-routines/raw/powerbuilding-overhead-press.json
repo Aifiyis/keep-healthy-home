@@ -1,0 +1,188 @@
+{
+ "id": 96,
+ "slug": "powerbuilding-overhead-press",
+ "name": "Powerbuilding - Overhead Press Day",
+ "description": null,
+ "goal": "Get Stronger",
+ "difficultyId": 2,
+ "equipmentIds": [
+  1,
+  3,
+  4,
+  9
+ ],
+ "musclesTargeted": [
+  "Lats",
+  "Traps",
+  "Front Shoulders",
+  "Rear Shoulders"
+ ],
+ "srcImage": "https://media.musclewiki.com/media/uploads/powerbuilding-overhead-press.jpg",
+ "snapshot": "https://web.archive.org/web/20260116193243id_/https://musclewiki.com/workout/powerbuilding-overhead-press",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "3",
+   "measure": "reps",
+   "count": "6",
+   "notes": "",
+   "block": null,
+   "exerciseId": 303,
+   "name": "Barbell Overhead Press",
+   "slug": "barbell/male/shoulders/barbell-overhead-press",
+   "category": "Barbell",
+   "categoryId": 1,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Shoulders",
+    "Front Shoulders"
+   ],
+   "musclesSecondary": [
+    "Triceps"
+   ],
+   "steps": [
+    "Take a roughly shoulder width grip. There should be a straight line from your elbow to fist (vertical forearms).",
+    "Pull your chin back and press the weight toward the ceiling by extending at the elbow joint and flexing at the shoulder joint.",
+    "Press until your elbows are extended and push your head forward slightly.",
+    "Return to the start position with control. Pulling your chin back to allow the bar to pass your face safely."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-overhead-press-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-overhead-press-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-overhead-press-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-overhead-press-side.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "4",
+   "measure": "reps",
+   "count": "8",
+   "notes": "",
+   "block": null,
+   "exerciseId": 184,
+   "name": "Chin Ups",
+   "slug": "bodyweight/male/biceps/chin-ups",
+   "category": "Bodyweight",
+   "categoryId": 3,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Lats"
+   ],
+   "musclesSecondary": [
+    "Biceps"
+   ],
+   "steps": [
+    "Grab the bar shoulder width apart with a supinated grip (palms facing you)",
+    "With your body hanging and arms fully extended, pull yourself up until your chin is past the bar.",
+    "Slowly return to starting position. Repeat."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-bodyweight-chinup-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-bodyweight-chinup-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-bodyweight-chinup-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-bodyweight-chinup-side.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "4",
+   "measure": "reps",
+   "count": "15",
+   "notes": "",
+   "block": null,
+   "exerciseId": 1506,
+   "name": "Machine Reverse Fly",
+   "slug": "machine/male/posterior-deltoid/machine-reverse-fly",
+   "category": "Machine",
+   "categoryId": 4,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Posterior Deltoid",
+    "Rear Shoulders"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Sit on machine and press your chest into the pad.",
+    "Grab the handles with an overhand grip. Keep your elbows mostly extended.",
+    "Bring your arms backwards and squeeze your scapula together."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Machine-machine-reverse-fly-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Machine-machine-reverse-fly-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Machine-machine-reverse-fly-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Machine-machine-reverse-fly-front.mp4"
+   ]
+  },
+  {
+   "sort": 4,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": null,
+   "exerciseId": 235,
+   "name": "Cable 30 Degree Shrug",
+   "slug": "cables/male/traps/cable-30-degree-shrug",
+   "category": "Cables",
+   "categoryId": 9,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Traps"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Use a handle attachment on both sides of crossover. With cable attachment set all the way to the bottom.",
+    "Grab both handles and make sure you are centered in the machine. Let your arms hang freely.",
+    "Pull your shoulder blades up and in towards your ears. Let your shoulder blades depress back to the starting position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-30-degree-shrug-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-30-degree-shrug-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Cables-cable-30-degree-shrug-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Cables-cable-30-degree-shrug-front.mp4"
+   ]
+  },
+  {
+   "sort": 5,
+   "sets": "3",
+   "measure": "reps",
+   "count": "12",
+   "notes": "",
+   "block": null,
+   "exerciseId": 24,
+   "name": "Machine Seated Cable Row",
+   "slug": "machine/male/biceps/machine-seated-cable-row",
+   "category": "Machine",
+   "categoryId": 4,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Lats"
+   ],
+   "musclesSecondary": [
+    "Biceps"
+   ],
+   "steps": [
+    "Sit with your back straight on the machine and grip the handles.",
+    "Pull the handles back using your arms. Your legs and torso should be at a 90° angle. Push out your chest.",
+    "Pull the handles towards your body until your hands are beside your abdomen."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-machine-seated-cable-row-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-machine-seated-cable-row-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-machine-seated-cable-row-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-machine-seated-cable-row-side.mp4"
+   ]
+  }
+ ]
+}

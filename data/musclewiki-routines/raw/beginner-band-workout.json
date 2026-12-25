@@ -1,0 +1,156 @@
+{
+ "id": 15,
+ "slug": "beginner-band-workout",
+ "name": "Beginner Band Workout",
+ "description": "All band workout for beginners to be performed from home, at a hotel, or in a park.",
+ "goal": "Gain Muscle",
+ "difficultyId": 1,
+ "equipmentIds": [
+  10
+ ],
+ "musclesTargeted": [
+  "Glutes",
+  "Hamstrings",
+  "Lats",
+  "Triceps",
+  "Quads",
+  "Chest"
+ ],
+ "srcImage": "https://media.musclewiki.com/media/uploads/band_beg.jpg",
+ "snapshot": "https://web.archive.org/web/20260219034157id_/https://musclewiki.com/workout/beginner-band-workout",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "3",
+   "measure": "reps",
+   "count": "12-15",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 280,
+   "name": "Band Squat",
+   "slug": "band/male/glutes/band-squat",
+   "category": "Band",
+   "categoryId": 10,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Glutes",
+    "Quads"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Stand with a shoulder width grip. Both feet should be on the band with the band loops in each of your hand.",
+    "Push your butt back and also break at the knees.",
+    "Try to hit parallel depth (bottom of your leg should be parallel with the ground). If you can't tell your squat depth, then try squatting in front of a mirror and watch your form."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Band-band-squat-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Band-band-squat-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Band-band-squat-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Band-band-squat-front.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8-12",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 273,
+   "name": "Band Pushup",
+   "slug": "band/male/triceps/band-pushup",
+   "category": "Band",
+   "categoryId": 10,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Chest"
+   ],
+   "musclesSecondary": [
+    "Triceps"
+   ],
+   "steps": [
+    "Loop the band around your mid-back. The ends of the bands should be around your hands between your thumb and pointer finger.",
+    "This exercise can be done from the knees or the toes depending on experience level.",
+    "Begin by breaking at the elbows until your upper arm is by your side. Then extend at the elbows back into the top position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-band-pushup-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-band-pushup-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-band-pushup-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-band-pushup-side.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "3",
+   "measure": "reps",
+   "count": "12-15",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 276,
+   "name": "Band Row",
+   "slug": "band/male/biceps/band-row",
+   "category": "Band",
+   "categoryId": 10,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Lats"
+   ],
+   "musclesSecondary": [
+    "Biceps"
+   ],
+   "steps": [
+    "Stand on your band with both feet.",
+    "Hinge forward at the hips while keeping a flat back.",
+    "Let your arms hang freely, then pull your elbows straight back toward the ceiling."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Band-band-row-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Band-band-row-front.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Band-band-row-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Band-band-row-front.mp4"
+   ]
+  },
+  {
+   "sort": 4,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8-12",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 274,
+   "name": "Band Romanian Deadlift",
+   "slug": "band/male/lowerback/band-romanian-deadlift",
+   "category": "Band",
+   "categoryId": 10,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Glutes",
+    "Hamstrings"
+   ],
+   "musclesSecondary": [
+    "Lower back"
+   ],
+   "steps": [
+    "Stand on your band with both feet.",
+    "Hinge forward at the hips while keeping a flat back.",
+    "Hinge until you feel a stretch in your hamstrings.",
+    "Push your hips back forward until you are in a standing position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Band-band-romanian-deadlift-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Band-band-romanian-deadlift-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Band-band-romanian-deadlift-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Band-band-romanian-deadlift-side.mp4"
+   ]
+  }
+ ]
+}

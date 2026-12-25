@@ -1,0 +1,145 @@
+{
+ "id": 80,
+ "slug": "advanced-bodybuilder-arms",
+ "name": "Advanced Bodybuilder - Arms",
+ "description": null,
+ "goal": "Gain Muscle",
+ "difficultyId": 3,
+ "equipmentIds": [
+  2,
+  9
+ ],
+ "musclesTargeted": [
+  "Biceps",
+  "Triceps"
+ ],
+ "srcImage": "https://media.musclewiki.com/media/uploads/advanced-bb-arms.jpg",
+ "snapshot": "https://web.archive.org/web/20260214112451id_/https://musclewiki.com/workout/advanced-bodybuilder-arms",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8",
+   "notes": "",
+   "block": null,
+   "exerciseId": 1049,
+   "name": "Cable Bayesian Curl",
+   "slug": "cables/male/biceps/cable-bilateral-bayesian-curl",
+   "category": "Cables",
+   "categoryId": 9,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Biceps"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Use a handle attachment. The cable should be set all the way to the bottom of the machine.",
+    "Face away from the cable machine.",
+    "Stagger your stance so you have a better base of support. Face your palm forward. Flex at the elbow and extend."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-bilateral-bayesian-curl-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-bilateral-bayesian-curl-front.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Cables-cable-bilateral-bayesian-curl-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Cables-cable-bilateral-bayesian-curl-front.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8",
+   "notes": "",
+   "block": null,
+   "exerciseId": 1026,
+   "name": "Cable Single Arm Skullcrusher",
+   "slug": "cables/male/triceps/cable-single-arm-skullcrusher",
+   "category": "Cables",
+   "categoryId": 9,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Triceps",
+    "Long Head Tricep"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Stand facing away from the cable, which is at the top of the cable stack.",
+    "Keep your elbow pointed forward, and extend and flex your elbow."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-single-arm-skullcrusher-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-single-arm-skullcrusher-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Cables-cable-single-arm-skullcrusher-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Cables-cable-single-arm-skullcrusher-side.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8",
+   "notes": "",
+   "block": null,
+   "exerciseId": 1065,
+   "name": "Dumbbell Incline Skullover",
+   "slug": "dumbbells/male/triceps/dumbbell-incline-skullover",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Advanced",
+   "musclesPrimary": [
+    "Triceps"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Lay flat on an incline bench with two dumbbells pointed toward the ceiling.",
+    "Break at the elbows until your forearms touch your biceps, then flex at the shoulder joint bringing your upper arms to the sides of your head.",
+    "Bring your elbows back up until they are pointed at the ceiling, then extend your elbows."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-incline-skullover-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-incline-skullover-front.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-incline-skullover-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-incline-skullover-front.mp4"
+   ]
+  },
+  {
+   "sort": 4,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8",
+   "notes": "",
+   "block": null,
+   "exerciseId": 1530,
+   "name": "Dumbbell Incline Curl",
+   "slug": "dumbbells/male/biceps/dumbbell-incline-curl",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Biceps",
+    "Long Head Bicep"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Hold the dumbbells with an underhand grip. Seated on an incline bench.",
+    "Slowly lift the dumbbell up to chest height",
+    "Return to starting position and repeat."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-incline-curl-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-incline-curl-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-incline-curl-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-incline-curl-side.mp4"
+   ]
+  }
+ ]
+}

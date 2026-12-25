@@ -1,0 +1,148 @@
+{
+ "id": 89,
+ "slug": "novice-leg-workout",
+ "name": "Legs for Novices",
+ "description": null,
+ "goal": "Gain Muscle",
+ "difficultyId": 4,
+ "equipmentIds": [
+  2,
+  4
+ ],
+ "musclesTargeted": [
+  "Calves",
+  "Glutes",
+  "Hamstrings",
+  "Quads"
+ ],
+ "srcImage": "https://media.musclewiki.com/media/uploads/novice-leg-workout.jpg",
+ "snapshot": "https://web.archive.org/web/20251210045326id_/https://musclewiki.com/workout/novice-leg-workout",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": null,
+   "exerciseId": 11,
+   "name": "Dumbbell Goblet Squat",
+   "slug": "dumbbells/male/glutes/dumbbell-goblet-squat",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Glutes",
+    "Quads"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Hold the weight tucked into your upper chest area, keeping your elbows in. Your feet should be slightly wider than shoulder width.",
+    "Sink down into the squat, keeping your elbows inside the track of your knees.",
+    "Push through your heels while keeping your chest up and return to starting position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-goblet-squat-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-goblet-squat-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-dumbbell-goblet-squat-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-dumbbell-goblet-squat-side.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8",
+   "notes": "",
+   "block": null,
+   "exerciseId": 28,
+   "name": "Machine Hamstring Curl",
+   "slug": "machine/male/hamstrings/machine-hamstring-curl",
+   "category": "Machine",
+   "categoryId": 4,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Hamstrings"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Lay down on the machine, placing your legs beneath the padded lever. Position your legs so that the padded lever is below your calve muscles.",
+    "Support yourself by grabbing the side handles of the machine, and slowly raise the weight with your legs, toes pointed straight.",
+    "Pause at the apex of the motion, then slowly return to starting position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-machine-hamstring-curl-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-machine-hamstring-curl-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-machine-hamstring-curl-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-machine-hamstring-curl-side.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": null,
+   "exerciseId": 286,
+   "name": "Dumbbell Hip Thrust",
+   "slug": "dumbbells/male/glutes/dumbbell-hip-thrust",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Glutes"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Place your shoulder blades against a box or bench that won't move.",
+    "Both your feet should be planted and your heels should not come off the floor. Point your toes forward.",
+    "Break at the hips. Seek the longest range of motion possible. Focus on the top end of the movement. Push your hips as high as possible on each rep."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-hip-thrust-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-hip-thrust-front.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-hip-thrust-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-hip-thrust-side.mp4"
+   ]
+  },
+  {
+   "sort": 4,
+   "sets": "4",
+   "measure": "reps",
+   "count": "15",
+   "notes": "",
+   "block": null,
+   "exerciseId": 33,
+   "name": "Machine Standing Calf Raises",
+   "slug": "machine/male/calves/machine-standing-calf-raises",
+   "category": "Machine",
+   "categoryId": 4,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Calves"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Adjust the machine in accordance with your height and place your shoulders underneath the padded lever.",
+    "The balls of your feet should be supporting your weight on the calve block, your heels extending off of it.",
+    "Extend your heels upwards while keeping your knees stationary, and pause at the contracted position.",
+    "Slowly return to the starting position. Repeat."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-machine-standing-calf-raises-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-machine-standing-calf-raises-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-machine-standing-calf-raises-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-machine-standing-calf-raises-side.mp4"
+   ]
+  }
+ ]
+}

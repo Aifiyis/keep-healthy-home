@@ -1,0 +1,83 @@
+{
+ "id": 28,
+ "slug": "beginner-tricep-workout",
+ "name": "Triceps for Beginners",
+ "description": null,
+ "goal": "Gain Muscle",
+ "difficultyId": 1,
+ "equipmentIds": [
+  2,
+  9
+ ],
+ "musclesTargeted": [
+  "Triceps",
+  "Long Head Tricep",
+  "Lateral Head Triceps",
+  "Medial Head Triceps"
+ ],
+ "srcImage": "/api-next/images/beg_tri.jpg",
+ "snapshot": "https://web.archive.org/web/20261220122104id_/https://musclewiki.com/workout/beginner-tricep-workout",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "2",
+   "measure": "reps",
+   "count": "4-10",
+   "notes": "",
+   "block": "straight",
+   "exerciseId": 285,
+   "name": "Dumbbell Skullcrusher",
+   "slug": "dumbbell-skullcrusher",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Triceps",
+    "Long Head Tricep"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Lay flat on the floor or a bench with your fists extended to the ceiling and a neutral grip.",
+    "Break at the elbows until your fists are by your temples. Then extend your elbows and flex your triceps at the top."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Dumbbells-dumbbell-skullcrusher-side.mp4",
+    "/api-next/videos/male-Dumbbells-dumbbell-skullcrusher-front.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Dumbbells-dumbbell-skullcrusher-side.mp4",
+    "/api-next/videos/female-Dumbbells-dumbbell-skullcrusher-front.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "2",
+   "measure": "reps",
+   "count": "4-10",
+   "notes": "",
+   "block": "straight",
+   "exerciseId": 241,
+   "name": "Cable Rope Pushdown",
+   "slug": "cable-rope-pushdown",
+   "category": "Cables",
+   "categoryId": 9,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Triceps"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "The cable should be set all the way at the top of the machine.",
+    "Make sure to keep your upper arm glued at your side. Extend your elbows until you feel your triceps contract."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Cables-cable-push-down-side.mp4",
+    "/api-next/videos/male-Cables-cable-push-down-front.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Cables-cable-push-down-side.mp4",
+    "/api-next/videos/female-Cables-cable-push-down-front.mp4"
+   ]
+  }
+ ]
+}

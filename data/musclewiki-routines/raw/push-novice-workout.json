@@ -1,0 +1,123 @@
+{
+ "id": 87,
+ "slug": "push-novice-workout",
+ "name": "Push for Novices",
+ "description": null,
+ "goal": "Gain Muscle",
+ "difficultyId": 4,
+ "equipmentIds": [
+  2,
+  3,
+  9
+ ],
+ "musclesTargeted": [
+  "Triceps",
+  "Chest",
+  "Front Shoulders"
+ ],
+ "srcImage": "https://media.musclewiki.com/media/uploads/novice-push-workout.jpg",
+ "snapshot": "https://web.archive.org/web/20251207161200id_/https://musclewiki.com/workout/push-novice-workout",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10",
+   "notes": "Do from knees if toes is too difficult.",
+   "block": null,
+   "exerciseId": 182,
+   "name": "Push Up",
+   "slug": "bodyweight/male/chest/push-up",
+   "category": "Bodyweight",
+   "categoryId": 3,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Chest"
+   ],
+   "musclesSecondary": [
+    "Anterior Deltoid",
+    "Triceps"
+   ],
+   "steps": [
+    "Place your hands firmly on the ground, directly under shoulders.",
+    "Flatten your back so your entire body is straight and slowly lower your body",
+    "Draw shoulder blades back and down, keeping elbows tucked close to your body",
+    "Exhale as you push back to the starting position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-push-up-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-push-up-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Bodyweight-push-up-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Bodyweight-push-up-side.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": null,
+   "exerciseId": 45,
+   "name": "Dumbbell Seated Overhead Press",
+   "slug": "dumbbells/male/shoulders/dumbbell-seated-overhead-press",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Shoulders",
+    "Anterior Deltoid",
+    "Front Shoulders"
+   ],
+   "musclesSecondary": [
+    "Lateral Deltoid",
+    "Triceps"
+   ],
+   "steps": [
+    "Sit on a bench with back support. Raise the dumbbells to shoulder height with your palms forward.",
+    "Raise the dumbbells upwards and pause at the contracted position.",
+    "Lower the weights back to starting position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-seated-overhead-press-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-seated-overhead-press-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-dumbbell-seated-overhead-press-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-dumbbell-seated-overhead-press-side.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "2",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": null,
+   "exerciseId": 241,
+   "name": "Cable Rope Pushdown",
+   "slug": "cables/male/triceps/cable-rope-pushdown",
+   "category": "Cables",
+   "categoryId": 9,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Triceps"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "The cable should be set all the way at the top of the machine.",
+    "Make sure to keep your upper arm glued at your side. Extend your elbows until you feel your triceps contract."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-push-down-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-push-down-front.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Cables-cable-push-down-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Cables-cable-push-down-front.mp4"
+   ]
+  }
+ ]
+}

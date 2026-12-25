@@ -1,0 +1,253 @@
+{
+ "id": 1,
+ "slug": "advanced-kettlebell-workout",
+ "name": "Advanced Kettlebell Workout",
+ "description": "Full body workout",
+ "goal": "Gain Muscle",
+ "difficultyId": 3,
+ "equipmentIds": [
+  7
+ ],
+ "musclesTargeted": [
+  "Biceps",
+  "Abdominals",
+  "Glutes",
+  "Lats",
+  "Triceps",
+  "Quads",
+  "Obliques"
+ ],
+ "srcImage": "/api-next/images/adv_kb.jpg",
+ "snapshot": "https://web.archive.org/web/20261215052318id_/https://musclewiki.com/workout/advanced-kettlebell-workout",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8-12",
+   "notes": "1",
+   "block": "superset",
+   "exerciseId": 102,
+   "name": "Kettlebell Single Arm Reverse Lunge",
+   "slug": "kettlebell-single-arm-reverse-lunge",
+   "category": "Kettlebells",
+   "categoryId": 7,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Glutes",
+    "Quads"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Stand straight with your feet slightly apart and hold a kettlebell in one hand.",
+    "Bring the same leg as the arm holding the kettlebell behind you, squat down until your back knee touches the ground, keeping your back straight.",
+    "Return to the starting position and repeat."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Kettlebells-kettlebell-single-arm-reverse-lunge-front.mp4",
+    "/api-next/videos/male-Kettlebells-kettlebell-single-arm-reverse-lunge-side.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Kettlebells-kettlebell-single-arm-reverse-lunge-side.mp4",
+    "/api-next/videos/female-Kettlebells-kettlebell-single-arm-reverse-lunge-front.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "3",
+   "measure": "reps",
+   "count": "12",
+   "notes": "1",
+   "block": "superset",
+   "exerciseId": 91,
+   "name": "Kettlebell Single Arm Row",
+   "slug": "kettlebell-single-arm-row",
+   "category": "Kettlebells",
+   "categoryId": 7,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Lats"
+   ],
+   "musclesSecondary": [
+    "Biceps"
+   ],
+   "steps": [
+    "Stand with your feet shoulder width apart, shifting one foot behind you. Hold the kettlebell in the same hand as the leg shifted backwards.",
+    "Bend forwards at the hips bringing the kettlebell to the floor while you slightly bend your knee, keeping your back straight.",
+    "Lift the kettlebell upwards towards your chest and lower - repeat."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Kettlebells-kettlebell-single-arm-row-side.mp4",
+    "/api-next/videos/male-Kettlebells-kettlebell-single-arm-row-front.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Kettlebells-kettlebell-single-arm-row-front.mp4",
+    "/api-next/videos/female-Kettlebells-kettlebell-single-arm-row-side.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10",
+   "notes": "1",
+   "block": "superset",
+   "exerciseId": 58,
+   "name": "Kettlebell Russian Twist",
+   "slug": "kettlebell-russian-twist",
+   "category": "Kettlebells",
+   "categoryId": 7,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Obliques"
+   ],
+   "musclesSecondary": [
+    "Abdominals"
+   ],
+   "steps": [
+    "Sit on the floor with your legs bent, knees together and feet raised slightly off the floor.",
+    "Starting on one side and sitting up straight with your core muscles engaged, lift the kettlebell off the floor with both hands and bring it across your body to the other side, rotating your chest towards the floor as you do so.",
+    "Tap the kettlebell lightly on the floor and bring the kettlebell back across your body to the starting position, rotating your chest towards the floor.",
+    "Repeat, keeping the legs bent and feet raised throughout the exercise."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Kettlebells-kettlebell-russian-twist-front.mp4",
+    "/api-next/videos/male-Kettlebells-kettlebell-russian-twist-side.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Kettlebells-kettlebell-russian-twist-front.mp4",
+    "/api-next/videos/female-Kettlebells-kettlebell-russian-twist-side.mp4"
+   ]
+  },
+  {
+   "sort": 4,
+   "sets": "3",
+   "measure": "reps",
+   "count": "12-15",
+   "notes": "1",
+   "block": "superset",
+   "exerciseId": 78,
+   "name": "Kettlebell Deadlift (Single)",
+   "slug": "kettlebell-deadlift-single",
+   "category": "Kettlebells",
+   "categoryId": 7,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Traps (mid-back)",
+    "Glutes",
+    "Hamstrings"
+   ],
+   "musclesSecondary": [
+    "Lower back"
+   ],
+   "steps": [
+    "Stand with your feet shoulder width apart holding the kettlebell with both hands in front of your thighs.",
+    "Bend forward at the hips bringing the kettlebell to the floor while you slightly bend your knees, keeping your back straight.",
+    "Return to standing position and repeat."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Kettlebells-kettlebell-romanian-deadlift-single-front_VRxcefY.mp4",
+    "/api-next/videos/male-Kettlebells-kettlebell-romanian-deadlift-single-side_cdM5Jjj.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Kettlebells-kettlebell-romanian-deadlift-single-front_LLQ00DH.mp4",
+    "/api-next/videos/female-Kettlebells-kettlebell-romanian-deadlift-single-side_4SMG6dA.mp4"
+   ]
+  },
+  {
+   "sort": 5,
+   "sets": null,
+   "measure": "reps",
+   "count": "12",
+   "notes": "1",
+   "block": "superset",
+   "exerciseId": 57,
+   "name": "Kettlebell Situp",
+   "slug": "kettlebell-situp",
+   "category": "Kettlebells",
+   "categoryId": 7,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Abdominals",
+    "Upper Abdominals"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Lay flat on your back with straight legs and hold the kettle bell above your chest at arms length.",
+    "Draw your belly into the base of your spine to engage the muscles, then raise your head and shoulders off the floor with the kettlebell raised at arms length above your chest.",
+    "Return to the starting position and repeat."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Kettlebells-kettlebell-situp-front.mp4",
+    "/api-next/videos/male-Kettlebells-kettlebell-situp-side.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Kettlebells-kettlebell-situp-front.mp4",
+    "/api-next/videos/female-Kettlebells-kettlebell-situp-side.mp4"
+   ]
+  },
+  {
+   "sort": 6,
+   "sets": null,
+   "measure": "reps",
+   "count": "8-12",
+   "notes": "1",
+   "block": "superset",
+   "exerciseId": 62,
+   "name": "Kettlebell Concentration Curl",
+   "slug": "kettlebell-concentration-curl",
+   "category": "Kettlebells",
+   "categoryId": 7,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Biceps"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Sitting on a chair with your legs apart, rest your arm against your thigh and hold the kettlebell with your arm extended towards the floor.",
+    "Bending your arm at the elbow, lift the kettlebell until your palm faces your shoulder.",
+    "Lower to the starting position and repeat."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Kettlebells-kettlebell-concentration-curl-front.mp4",
+    "/api-next/videos/male-Kettlebells-kettlebell-concentration-curl-side.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Kettlebells-kettlebell-concentration-curl-front.mp4",
+    "/api-next/videos/female-Kettlebells-kettlebell-concentration-curl-side.mp4"
+   ]
+  },
+  {
+   "sort": 7,
+   "sets": null,
+   "measure": "reps",
+   "count": "8-12",
+   "notes": "1",
+   "block": "straight",
+   "exerciseId": 56,
+   "name": "Kettlebell Skull Crusher",
+   "slug": "kettlebell-skull-crusher",
+   "category": "Kettlebells",
+   "categoryId": 7,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Triceps"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Lie on your back with knees in the air and soles of your feet flat on the floor.",
+    "Hold the kettlebell in both hands directly above your chest.",
+    "Keeping your upper arms in place, bend your elbows to slowly bring the kettlebell in front of your forehead.",
+    "Return to the starting position and repeat."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Kettlebells-kettlebell-skull-crusher-side.mp4",
+    "/api-next/videos/male-Kettlebells-kettlebell-skull-crusher-front.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Kettlebells-kettlebell-skull-crusher-front.mp4",
+    "/api-next/videos/female-Kettlebells-kettlebell-skull-crusher-side.mp4"
+   ]
+  }
+ ]
+}

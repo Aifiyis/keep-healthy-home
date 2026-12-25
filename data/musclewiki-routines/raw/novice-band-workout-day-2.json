@@ -1,0 +1,164 @@
+{
+ "id": 109,
+ "slug": "novice-band-workout-day-2",
+ "name": "Novice Band Workout - Day 2",
+ "description": null,
+ "goal": "Gain Muscle",
+ "difficultyId": 4,
+ "equipmentIds": [
+  10
+ ],
+ "musclesTargeted": [
+  "Calves",
+  "Hamstrings",
+  "Chest",
+  "Front Shoulders"
+ ],
+ "srcImage": "/api-next/images/Novice_Band_Workout_-_Day_2.jpg",
+ "snapshot": "https://web.archive.org/web/20261225180342id_/https://musclewiki.com/workout/novice-band-workout-day-2",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": "superset",
+   "exerciseId": 274,
+   "name": "Band Romanian Deadlift",
+   "slug": "band-romanian-deadlift",
+   "category": "Band",
+   "categoryId": 10,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Glutes",
+    "Gluteus Maximus",
+    "Hamstrings",
+    "Lateral Hamstrings"
+   ],
+   "musclesSecondary": [
+    "Lower back"
+   ],
+   "steps": [
+    "Stand on your band with both feet.",
+    "Hinge forward at the hips while keeping a flat back.",
+    "Hinge until you feel a stretch in your hamstrings.",
+    "Push your hips back forward until you are in a standing position."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Band-band-romanian-deadlift-front.mp4",
+    "/api-next/videos/male-Band-band-romanian-deadlift-side.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Band-band-romanian-deadlift-front.mp4",
+    "/api-next/videos/female-Band-band-romanian-deadlift-side.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": "superset",
+   "exerciseId": 1876,
+   "name": "Band Floor Press",
+   "slug": "band-floor-press",
+   "category": "Band",
+   "categoryId": 10,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Triceps"
+   ],
+   "musclesSecondary": [
+    "Chest"
+   ],
+   "steps": [
+    "Lie on your back holding band loops with elbows resting on the floor.",
+    "Press arms straight up until elbows extend without locking.",
+    "Lower elbows back to floor under control, keeping tension throughout."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Band-band-floor-press-side.mp4",
+    "/api-next/videos/male-Band-band-floor-press-front.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Band-band-floor-press-front.mp4",
+    "/api-next/videos/female-Band-band-floor-press-side.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "4",
+   "measure": "reps",
+   "count": "20",
+   "notes": "",
+   "block": "superset",
+   "exerciseId": 251,
+   "name": "Band Calf Raise",
+   "slug": "band-calf-raise",
+   "category": "Band",
+   "categoryId": 10,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Calves",
+    "Gastrocnemius"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Attach band to a low anchor point.",
+    "Take a few steps away until the band is taut.",
+    "Lean back slightly. Raise your heels straight up and down"
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Band-band-calf-raise-side.mp4",
+    "/api-next/videos/male-Band-band-calf-raise-front.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Band-band-calf-raise-side.mp4",
+    "/api-next/videos/female-Band-band-calf-raise-front.mp4"
+   ]
+  },
+  {
+   "sort": 4,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": "superset",
+   "exerciseId": 277,
+   "name": "Band Single Arm Overhead Press",
+   "slug": "band-single-arm-overhead-press",
+   "category": "Band",
+   "categoryId": 10,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Shoulders",
+    "Lateral Deltoid",
+    "Anterior Deltoid",
+    "Triceps",
+    "Traps",
+    "Front Shoulders"
+   ],
+   "musclesSecondary": [
+    "Triceps"
+   ],
+   "steps": [
+    "Loop the band under one of your feet. The other end of the bed should be in your hand between your thumb and pointer finger.",
+    "Press the band straight up towards the ceiling. Until your elbow is fully extended."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-band-single-arm-overhead-press-front.mp4",
+    "/api-next/videos/male-band-single-arm-overhead-press-side.mp4",
+    "/api-next/videos/male-Band-band-single-arm-overhead-press-side.mp4",
+    "/api-next/videos/male-Band-band-single-arm-overhead-press-front.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-band-single-arm-overhead-press-front.mp4",
+    "/api-next/videos/female-band-single-arm-overhead-press-side.mp4",
+    "/api-next/videos/female-Band-band-single-arm-overhead-press-side.mp4",
+    "/api-next/videos/female-Band-band-single-arm-overhead-press-front.mp4"
+   ]
+  }
+ ]
+}

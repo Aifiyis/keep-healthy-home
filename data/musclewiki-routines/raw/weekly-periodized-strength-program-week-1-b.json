@@ -1,0 +1,164 @@
+{
+ "id": 44,
+ "slug": "weekly-periodized-strength-program-week-1-b",
+ "name": "Weekly Periodized Strength Program - Week 1 - B",
+ "description": null,
+ "goal": "Get Stronger",
+ "difficultyId": 2,
+ "equipmentIds": [
+  1,
+  3,
+  4
+ ],
+ "musclesTargeted": [
+  "Biceps",
+  "Glutes",
+  "Hamstrings",
+  "Lats",
+  "Triceps",
+  "Quads"
+ ],
+ "srcImage": "https://media.musclewiki.com/media/uploads/texas_method_week_1_b.jpg",
+ "snapshot": "https://web.archive.org/web/20251215060815id_/https://musclewiki.com/workout/texas-method-week-1-b",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "2",
+   "measure": "reps",
+   "count": "5",
+   "notes": "70% of 5RM",
+   "block": null,
+   "exerciseId": 8,
+   "name": "Barbell Squat",
+   "slug": "barbell/male/glutes/barbell-squat",
+   "category": "Barbell",
+   "categoryId": 1,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Quads"
+   ],
+   "musclesSecondary": [
+    "Glutes"
+   ],
+   "steps": [
+    "Stand with your feet shoulder-width apart. Maintain the natural arch in your back, squeezing your shoulder blades and raising your chest.",
+    "Grip the bar across your shoulders and support it on your upper back. Unwrack the bar by straightening your legs, and take a step back.",
+    "Bend your knees as you lower the weight without altering the form of your back until your hips are below your knees.",
+    "Raise the bar back to starting position, lift with your legs and exhale at the top."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-squat-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-squat-front.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-squat-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-squat-front.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "3",
+   "measure": "reps",
+   "count": "5",
+   "notes": "70% of 5RM",
+   "block": null,
+   "exerciseId": 303,
+   "name": "Barbell Overhead Press",
+   "slug": "barbell/male/shoulders/barbell-overhead-press",
+   "category": "Barbell",
+   "categoryId": 1,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Shoulders",
+    "Front Shoulders"
+   ],
+   "musclesSecondary": [
+    "Triceps"
+   ],
+   "steps": [
+    "Take a roughly shoulder width grip. There should be a straight line from your elbow to fist (vertical forearms).",
+    "Pull your chin back and press the weight toward the ceiling by extending at the elbow joint and flexing at the shoulder joint.",
+    "Press until your elbows are extended and push your head forward slightly.",
+    "Return to the start position with control. Pulling your chin back to allow the bar to pass your face safely."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-overhead-press-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-overhead-press-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-overhead-press-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-overhead-press-side.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "3",
+   "measure": "reps",
+   "count": "12",
+   "notes": "3 sets to failure using just bodyweight",
+   "block": null,
+   "exerciseId": 184,
+   "name": "Chin Ups",
+   "slug": "bodyweight/male/biceps/chin-ups",
+   "category": "Bodyweight",
+   "categoryId": 3,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Lats"
+   ],
+   "musclesSecondary": [
+    "Biceps"
+   ],
+   "steps": [
+    "Grab the bar shoulder width apart with a supinated grip (palms facing you)",
+    "With your body hanging and arms fully extended, pull yourself up until your chin is past the bar.",
+    "Slowly return to starting position. Repeat."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-bodyweight-chinup-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-bodyweight-chinup-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-bodyweight-chinup-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-bodyweight-chinup-side.mp4"
+   ]
+  },
+  {
+   "sort": 4,
+   "sets": "5",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": null,
+   "exerciseId": 705,
+   "name": "Glute Ham Raise",
+   "slug": "machine/male/hamstrings/glute-ham-raise",
+   "category": "Machine",
+   "categoryId": 4,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Hamstrings"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Position yourself on a glute ham raise machine or find a suitable substitute like a stability ball or bench.",
+    "Adjust the equipment to fit your body by setting the footplate at an appropriate height and making sure your feet are securely anchored.",
+    "Begin the movement by slowly lowering your upper body towards the ground while keeping your torso and legs aligned.",
+    "Once you reach the lowest point where your body is parallel to the ground or as far as you can comfortably go, pause briefly.",
+    "Engage your glutes and hamstrings again as you push yourself back up to the starting position, using the strength of your posterior chain muscles."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-machine-glute-ham-raise-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-machine-glute-ham-raise-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-machine-glute-ham-raise-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-machine-glute-ham-raise-front.mp4"
+   ]
+  }
+ ],
+ "renamedFrom": {
+  "slug": "texas-method-week-1-b",
+  "name": "The Texas Method - Week 1 - B"
+ }
+}

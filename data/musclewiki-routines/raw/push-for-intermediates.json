@@ -1,0 +1,155 @@
+{
+ "id": 81,
+ "slug": "push-for-intermediates",
+ "name": "Push for Intermediates",
+ "description": null,
+ "goal": "Gain Muscle",
+ "difficultyId": 2,
+ "equipmentIds": [
+  1,
+  3
+ ],
+ "musclesTargeted": [
+  "Abdominals",
+  "Triceps",
+  "Chest",
+  "Front Shoulders"
+ ],
+ "srcImage": "https://media.musclewiki.com/media/uploads/push-workout-intermediates.jpg",
+ "snapshot": "https://web.archive.org/web/20251211221009id_/https://musclewiki.com/workout/push-for-intermediates",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "3",
+   "measure": "reps",
+   "count": "5",
+   "notes": "",
+   "block": null,
+   "exerciseId": 4,
+   "name": "Barbell Bench Press",
+   "slug": "barbell/male/chest/barbell-bench-press",
+   "category": "Barbell",
+   "categoryId": 1,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Chest"
+   ],
+   "musclesSecondary": [
+    "Triceps",
+    "Lateral Head Triceps",
+    "Medial Head Triceps"
+   ],
+   "steps": [
+    "Lay flat on the bench with your feet on the ground. With straight arms unrack the bar.",
+    "Lower the bar to your mid chest",
+    "Raise the bar until you've locked your elbows."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-barbell-bench-press-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-barbell-bench-press-side_KciuhbB.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-barbell-bench-press-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-barbell-bench-press-side.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": null,
+   "exerciseId": 303,
+   "name": "Barbell Overhead Press",
+   "slug": "barbell/male/shoulders/barbell-overhead-press",
+   "category": "Barbell",
+   "categoryId": 1,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Shoulders",
+    "Front Shoulders"
+   ],
+   "musclesSecondary": [
+    "Triceps"
+   ],
+   "steps": [
+    "Take a roughly shoulder width grip. There should be a straight line from your elbow to fist (vertical forearms).",
+    "Pull your chin back and press the weight toward the ceiling by extending at the elbow joint and flexing at the shoulder joint.",
+    "Press until your elbows are extended and push your head forward slightly.",
+    "Return to the start position with control. Pulling your chin back to allow the bar to pass your face safely."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-overhead-press-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-overhead-press-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-overhead-press-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-overhead-press-side.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "2",
+   "measure": "reps",
+   "count": "6",
+   "notes": "",
+   "block": null,
+   "exerciseId": 211,
+   "name": "Barbell Close Grip Bench Press",
+   "slug": "barbell/male/triceps/barbell-close-grip-bench-press",
+   "category": "Barbell",
+   "categoryId": 1,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Triceps"
+   ],
+   "musclesSecondary": [
+    "Chest"
+   ],
+   "steps": [
+    "Lay flat on the bench with your feet on the ground. With a narrow grip on the bar, straighten your arms",
+    "Lower the bar to your lower-mid chest",
+    "Slowly raise the bar until you've locked your elbows."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-close-grip-bench-press-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-close-grip-bench-press-front.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-close-grip-bench-press-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-close-grip-bench-press-side.mp4"
+   ]
+  },
+  {
+   "sort": 4,
+   "sets": "3",
+   "measure": "duration",
+   "count": "30",
+   "notes": "",
+   "block": null,
+   "exerciseId": 327,
+   "name": "Hand Plank",
+   "slug": "bodyweight/male/abdominals/hand-plank",
+   "category": "Bodyweight",
+   "categoryId": 3,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Abdominals"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Start in a kneeling position with your hands planted on the ground.",
+    "Pick your knees up off the ground. Hold in this position with a flat back."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-bodyweight-hand-plank-side_GnZ2NZh.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-bodyweight-hand-plank-front_ZnMlFBF.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-bodyweight-hand-plank-side_PurCsSV.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-bodyweight-hand-plank-front_SFgElyI.mp4"
+   ]
+  }
+ ]
+}

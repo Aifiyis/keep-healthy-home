@@ -1,0 +1,151 @@
+{
+ "id": 91,
+ "slug": "at-home-weight-loss-workout-2",
+ "name": "Lose Weight From Home - Day 2",
+ "description": null,
+ "goal": "Lose Body Fat",
+ "difficultyId": 1,
+ "equipmentIds": [
+  3
+ ],
+ "musclesTargeted": [
+  "Abdominals",
+  "Glutes",
+  "Hamstrings",
+  "Quads",
+  "Chest"
+ ],
+ "srcImage": "https://media.musclewiki.com/media/uploads/at-home-weight-loss-2.jpg",
+ "snapshot": "https://web.archive.org/web/20260311103636id_/https://musclewiki.com/workout/at-home-weight-loss-workout-2",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8",
+   "notes": "",
+   "block": null,
+   "exerciseId": 374,
+   "name": "Split Squat",
+   "slug": "bodyweight/male/glutes/split-squat",
+   "category": "Bodyweight",
+   "categoryId": 3,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Glutes",
+    "Quads"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Take a split stance. Make sure to keep your chest tall.",
+    "Bring your rear knee to the floor or close to it.",
+    "Drive through your front heel and your rear foot back to the starting position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-bodyweight-split-squat-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-bodyweight-split-squat-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-bodyweight-split-squat-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-bodyweight-split-squat-side.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "3",
+   "measure": "reps",
+   "count": "12",
+   "notes": "",
+   "block": null,
+   "exerciseId": 1351,
+   "name": "Hamstring Bridge With Elevated Legs Box Bilateral",
+   "slug": "bodyweight/male/glutes/hamstring-bridge-with-elevated-legs-box-bilateral",
+   "category": "Bodyweight",
+   "categoryId": 3,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Glutes",
+    "Hamstrings"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Lie on your back. Place your heels on a box or bench, having a 90° angle at hips and knees.",
+    "Perform a posterior pelvic tilt (flatten your lower back against the ground).",
+    "Push through your heels into the box, lifting your hips up to the point where there is a straight line from your chest to your knees."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Recovery-hamstring-bridge-with-elevated-legs-box-bilateral-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Recovery-hamstring-bridge-with-elevated-legs-box-bilateral-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Recovery-hamstring-bridge-with-elevated-legs-box-bilateral-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Recovery-hamstring-bridge-with-elevated-legs-box-bilateral-front.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": null,
+   "exerciseId": 186,
+   "name": "Incline Push Up",
+   "slug": "bodyweight/male/triceps/incline-push-up",
+   "category": "Bodyweight",
+   "categoryId": 3,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Chest"
+   ],
+   "musclesSecondary": [
+    "Triceps"
+   ],
+   "steps": [
+    "Stand facing bench or sturdy elevated platform.",
+    "Place hands on edge of bench or platform, slightly wider than shoulder width.",
+    "Slowly lower your body until your chest almost touches the bench.",
+    "Push body up until arms are extended."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-incline-push-up-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-incline-push-up-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Bodyweight-incline-push-up-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Bodyweight-incline-push-up-side.mp4"
+   ]
+  },
+  {
+   "sort": 4,
+   "sets": "3",
+   "measure": "reps",
+   "count": "40",
+   "notes": "",
+   "block": null,
+   "exerciseId": 474,
+   "name": "Mountain Climber",
+   "slug": "bodyweight/male/abdominals/mountain-climber",
+   "category": "Bodyweight",
+   "categoryId": 3,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Abdominals"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "To perform a bodyweight mountain climber, start in a plank position with your hands placed directly under your shoulders.",
+    "Bring your right knee towards your chest, keeping your foot close to your hand. Quickly switch legs, bringing your left knee towards your chest.",
+    "Continue this movement, alternating legs, at a quick pace for a set amount of time or repetitions."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-bodyweight-mountain-climber-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-bodyweight-mountain-climber-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-bodyweight-mountain-climber-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-bodyweight-mountain-climber-side.mp4"
+   ]
+  }
+ ]
+}

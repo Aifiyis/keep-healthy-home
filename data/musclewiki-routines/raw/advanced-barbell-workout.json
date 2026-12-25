@@ -1,0 +1,287 @@
+{
+ "id": 4,
+ "slug": "advanced-barbell-workout",
+ "name": "Advanced Barbell Workout",
+ "description": "Barbell workout for advanced trainees.",
+ "goal": "Gain Muscle",
+ "difficultyId": 3,
+ "equipmentIds": [
+  1
+ ],
+ "musclesTargeted": [
+  "Biceps",
+  "Calves",
+  "Glutes",
+  "Hamstrings",
+  "Lats",
+  "Shoulders",
+  "Triceps",
+  "Quads"
+ ],
+ "srcImage": "https://media.musclewiki.com/media/uploads/adv_bb.jpg",
+ "snapshot": "https://web.archive.org/web/20260219042041id_/https://musclewiki.com/workout/advanced-barbell-workout",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "4",
+   "measure": "reps",
+   "count": "4-8",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 344,
+   "name": "Barbell Pause Squat",
+   "slug": "barbell/male/lowerback/barbell-pause-squat",
+   "category": "Barbell",
+   "categoryId": 1,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Glutes",
+    "Quads"
+   ],
+   "musclesSecondary": [
+    "Lower back"
+   ],
+   "steps": [
+    "Stand with your feet shoulder-width apart and a barbell resting on your upper back.",
+    "Lower your body into a squat position, pausing for a moment at the bottom of the movement before standing back up.",
+    "Push through your heels to return to the standing position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-barbell-pause-box-squat-front_GEhqEjs.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-barbell-pause-box-squat-side_2PFhPFu.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-barbell-pause-box-squat-front_wdR93zG.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-barbell-pause-box-squat-side_kO2gSbl.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8-12",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 338,
+   "name": "Barbell Landmine Row",
+   "slug": "barbell/male/biceps/barbell-landmine-row",
+   "category": "Barbell",
+   "categoryId": 1,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Traps (mid-back)",
+    "Lats"
+   ],
+   "musclesSecondary": [
+    "Biceps"
+   ],
+   "steps": [
+    "Position a barbell in a landmine or corner of a room and stand facing it with your feet shoulder-width apart.",
+    "Grasp the end of the barbell with a neutral grip, keeping your arms straight and your shoulders relaxed.",
+    "Bend at the hips and knees to lower your torso until it is almost parallel to the ground.",
+    "Pull the barbell towards your chest, squeezing your shoulder blades together as you row the weight up."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-barbell-landmine-row-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-barbell-landmine-row-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-barbell-landmine-row-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-barbell-landmine-row-side.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8-12",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 301,
+   "name": "Barbell Low Bar Good Morning",
+   "slug": "barbell/male/lowerback/barbell-low-bar-good-morning",
+   "category": "Barbell",
+   "categoryId": 1,
+   "difficulty": "Advanced",
+   "musclesPrimary": [
+    "Hamstrings",
+    "Lateral Hamstrings"
+   ],
+   "musclesSecondary": [
+    "Glutes"
+   ],
+   "steps": [
+    "Place the bar between your traps and rear delts. Pull your shoulder blades back to give the bar a shelf to sit on.",
+    "Push your hips back until you feel a stretch in your hamstrings. This means you're nearing the end of your Range of Motion with out rounding your spine.",
+    "When you feel the stretch push your hips forward until you'e in a standing position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-low-bar-good-morning-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-low-bar-good-morning-front.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-low-bar-good-morning-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-low-bar-good-morning-front.mp4"
+   ]
+  },
+  {
+   "sort": 4,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8-12",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 304,
+   "name": "Barbell Upright Row",
+   "slug": "barbell/male/shoulders/barbell-upright-row",
+   "category": "Barbell",
+   "categoryId": 1,
+   "difficulty": "Advanced",
+   "musclesPrimary": [
+    "Shoulders",
+    "Lateral Deltoid",
+    "Front Shoulders"
+   ],
+   "musclesSecondary": [
+    "Anterior Deltoid",
+    "Traps"
+   ],
+   "steps": [
+    "Take a double overhand roughly shoulder width grip.",
+    "Pull your elbows straight up the ceiling. Aim to get the bar to chin level or slightly higher."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-upright-row-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-upright-row-front.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-upright-row-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-upright-row-side.mp4"
+   ]
+  },
+  {
+   "sort": 5,
+   "sets": "4",
+   "measure": "reps",
+   "count": "12-15",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 329,
+   "name": "Barbell Calf Jump",
+   "slug": "barbell/male/calves/barbell-calf-jump",
+   "category": "Barbell",
+   "categoryId": 1,
+   "difficulty": "Advanced",
+   "musclesPrimary": [
+    "Calves"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Stand with your feet shoulder-width apart and your knees slightly bent.",
+    "Shift your weight onto the balls of your feet and raise stay flat footed. Using your calf muscles, mimic a jumping motion but don't leave the floor.",
+    "Explode onto your tip toes and hold for a second.",
+    "Bring your heels back to the floor then initiate the next rep."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-barbell-calf-jump-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-barbell-calf-jump-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-barbell-calf-jump-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-barbell-calf-jump-side.mp4"
+   ]
+  },
+  {
+   "sort": 6,
+   "sets": "3",
+   "measure": "reps",
+   "count": "12-15",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 309,
+   "name": "Barbell Situp",
+   "slug": "barbell/male/abdominals/barbell-situp",
+   "category": "Barbell",
+   "categoryId": 1,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Abdominals"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Hold the bar with a slightly wider than shoulder width grip. Push the bar up toward the ceiling and maintain that elbow extension.",
+    "Flex your abs and sit-up. Aim to get your torso vertical while maintaining the barbell overhead."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-situp-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-situp-front.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-situp-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-situp-front.mp4"
+   ]
+  },
+  {
+   "sort": 7,
+   "sets": "3",
+   "measure": "reps",
+   "count": "6-10",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 1,
+   "name": "Barbell Curl",
+   "slug": "barbell/male/biceps/barbell-curl",
+   "category": "Barbell",
+   "categoryId": 1,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Biceps"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "While holding the upper arms stationary, curl the weights forward while contracting the biceps as you breathe out.",
+    "Continue the movement until your biceps are fully contracted and the bar is at shoulder level.",
+    "Hold the contracted position for a second and squeeze the biceps hard.",
+    "Slowly bring the weight back down to the starting position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-curl-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-curl-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-curl-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-curl-front.mp4"
+   ]
+  },
+  {
+   "sort": 8,
+   "sets": "3",
+   "measure": "reps",
+   "count": "6-10",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 307,
+   "name": "Barbell Skullcrusher",
+   "slug": "barbell/male/triceps/barbell-skullcrusher",
+   "category": "Barbell",
+   "categoryId": 1,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Triceps"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Take a shoulder width grip. Break at the elbows. Try to keep your elbows tucked in. Don't let them flare out.",
+    "Stop the bar a few inches from your forehead and extend your elbows back up."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-skullcrusher-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-skullcrusher-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-skullcrusher-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-skullcrusher-front.mp4"
+   ]
+  }
+ ]
+}

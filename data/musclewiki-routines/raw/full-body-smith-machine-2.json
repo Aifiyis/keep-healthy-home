@@ -1,0 +1,220 @@
+{
+ "id": 55,
+ "slug": "full-body-smith-machine-2",
+ "name": "Full Body Smith Machine - 2",
+ "description": null,
+ "goal": "Gain Muscle",
+ "difficultyId": 2,
+ "equipmentIds": [
+  85
+ ],
+ "musclesTargeted": [
+  "Calves",
+  "Glutes",
+  "Hamstrings",
+  "Lats",
+  "Chest",
+  "Obliques"
+ ],
+ "srcImage": "https://media.musclewiki.com/media/uploads/smith_machine_2.jpg",
+ "snapshot": "https://web.archive.org/web/20260121160046id_/https://musclewiki.com/workout/full-body-smith-machine-2",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8",
+   "notes": "",
+   "block": null,
+   "exerciseId": 962,
+   "name": "Smith Machine Staggered Deadlift",
+   "slug": "smith-machine/male/lowerback/smith-machine-staggered-deadlift",
+   "category": "Smith-Machine",
+   "categoryId": 85,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Hamstrings"
+   ],
+   "musclesSecondary": [
+    "Glutes"
+   ],
+   "steps": [
+    "Place one foot behind. You should only be on your toes on that back foot. Your front foot should be planted flat the entire time.",
+    "Bend your back knee and push your hips back. Look for a stretch in your front hamstring.",
+    "When you feel the stretch, push your hips forward again until you're back in a standing position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Smithmachine-staggered-deadlift-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Smithmachine-staggered-deadlift-front.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Smithmachine-staggered-deadlift-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Smithmachine-staggered-deadlift-side.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8",
+   "notes": "",
+   "block": null,
+   "exerciseId": 959,
+   "name": "Smith Machine Side Bend",
+   "slug": "smith-machine/male/obliques/smith-machine-side-bend",
+   "category": "Smith-Machine",
+   "categoryId": 85,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Obliques"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Stand beside the bar.",
+    "Keep your hips and shoulders facing forward, bend to one side slowly",
+    "Return to the upright position.",
+    "Switch hands and repeat."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Smithmachine-side-bend-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Smithmachine-side-bend-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Smithmachine-side-bend-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Smithmachine-side-bend-side.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "4",
+   "measure": "reps",
+   "count": "20",
+   "notes": "",
+   "block": null,
+   "exerciseId": 946,
+   "name": "Smith Machine Seated Calf Raise",
+   "slug": "smith-machine/male/calves/smith-machine-seated-calf-raise",
+   "category": "Smith-Machine",
+   "categoryId": 85,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Calves"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Start by sitting on a bench or box with the bar resting on your knees. Your feet should be flat on the ground, about hip-width apart.",
+    "Place your hands on the barbell for support, and lift your heels off the ground.",
+    "Hold this position for a moment, then slowly lower your heels back to the ground."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Smithmachine-seated-calf-raise-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Smithmachine-seated-calf-raise-front.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Smithmachine-seated-calf-raise-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Smithmachine-seated-calf-raise-side.mp4"
+   ]
+  },
+  {
+   "sort": 4,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8",
+   "notes": "",
+   "block": null,
+   "exerciseId": 950,
+   "name": "Smith Machine Bench Press",
+   "slug": "smith-machine/male/anterior-deltoid/smith-machine-bench-press",
+   "category": "Smith-Machine",
+   "categoryId": 85,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Chest"
+   ],
+   "musclesSecondary": [
+    "Triceps",
+    "Lateral Head Triceps",
+    "Medial Head Triceps"
+   ],
+   "steps": [
+    "Lay flat on the bench with your feet on the ground. With straight arms unrack the bar.",
+    "Lower the bar to your mid chest",
+    "Raise the bar until you've locked your elbows."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Smithmachine-bench-press-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Smithmachine-bench-press-front.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Smithmachine-bench-press-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Smithmachine-bench-press-side.mp4"
+   ]
+  },
+  {
+   "sort": 5,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": null,
+   "exerciseId": 945,
+   "name": "Smith Machine Hip Thrust",
+   "slug": "smith-machine/male/glutes/smith-machine-hip-thrust",
+   "category": "Smith-Machine",
+   "categoryId": 85,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Glutes"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Sit on the ground with a bench behind you. Have the bar over your legs just above your hips.",
+    "Lean back against the bench so that your shoulders are resting upon it, stretch your arms out to either side using the bench as support.",
+    "Raise the weight by driving through your feet and extending your hips upwards. Support the weight with your shoulders and feet.",
+    "Slowly extend as far as you can, and then slowly return to the starting position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Smithmachine-hip-thrust-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Smithmachine-hip-thrust-front.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Smithmachine-hip-thrust-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Smithmachine-hip-thrust-side.mp4"
+   ]
+  },
+  {
+   "sort": 6,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": null,
+   "exerciseId": 954,
+   "name": "Smith Machine Inverted Row",
+   "slug": "smith-machine/male/traps-middle/smith-machine-inverted-row",
+   "category": "Smith-Machine",
+   "categoryId": 85,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Traps (mid-back)",
+    "Lats"
+   ],
+   "musclesSecondary": [
+    "Biceps"
+   ],
+   "steps": [
+    "Lay underneath a fixed horizontal bar and grab the bar with a wide overhand grip.",
+    "Pull your body straight up to the bar.",
+    "Return to the starting position, your arms fully extended. Repeat."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Smithmachine-inverted-row-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Smithmachine-inverted-row-front.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Smithmachine-inverted-row-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Smithmachine-inverted-row-side.mp4"
+   ]
+  }
+ ]
+}

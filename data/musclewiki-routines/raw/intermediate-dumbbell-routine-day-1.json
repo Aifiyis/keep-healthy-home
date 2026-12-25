@@ -1,0 +1,221 @@
+{
+ "id": 6,
+ "slug": "intermediate-dumbbell-routine-day-1",
+ "name": "Intermediate Dumbbell Routine - Day 1",
+ "description": "All dumbbell workout for intermediate trainees.",
+ "goal": "Gain Muscle",
+ "difficultyId": 2,
+ "equipmentIds": [
+  2
+ ],
+ "musclesTargeted": [
+  "Glutes",
+  "Lats",
+  "Shoulders",
+  "Quads",
+  "Chest"
+ ],
+ "srcImage": "https://media.musclewiki.com/media/uploads/int_db.jpg",
+ "snapshot": "https://web.archive.org/web/20251214225545id_/https://musclewiki.com/workout/intermediate-dumbbell-workout",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8-12",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 379,
+   "name": "Dumbbell Chest Fly",
+   "slug": "dumbbells/male/chest/dumbbell-chest-fly",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Chest"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Lay on a bench with two dumbbells extended in front of you.",
+    "You should have a slight bend in your elbows and maintain that bend. Your shoulder joint should do all the movement.",
+    "Bring the dumbbells out to your side. Stop the dumbbells before going behind your body.",
+    "Bring the dumbbells back together at the top."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-chest-fly-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-chest-fly-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-dumbbell-chest-fly-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-dumbbell-chest-fly-side.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8-12",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 456,
+   "name": "Dumbbell Single Arm Row",
+   "slug": "dumbbells/male/biceps/dumbbell-single-arm-row",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Lats"
+   ],
+   "musclesSecondary": [
+    "Biceps"
+   ],
+   "steps": [
+    "Start by standing in front of a flat bench with your feet shoulder-width apart and holding a dumbbell in one hand.",
+    "Place your other hand on the bench for support, and bend at the waist so that your chest is parallel to the ground.",
+    "From this starting position, row the dumbbell up towards your chest, squeezing your shoulder blade together as you do so.",
+    "Make sure to keep your elbow close to your body and your core engaged throughout the movement."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-single-arm-row-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-single-arm-row-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-single-arm-row-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-single-arm-row-side.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "3",
+   "measure": "reps",
+   "count": "6-10",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 414,
+   "name": "Dumbbell Reverse Lunge",
+   "slug": "dumbbells/male/glutes/dumbbell-reverse-lunge",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Glutes",
+    "Quads"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Hold two dumbbells by your side.",
+    "Take a big step backwards with your left leg, lowering your body until your left thigh is parallel to the ground and your right knee is bent at a 90-degree angle.",
+    "Push through your right heel to return to standing, bringing your left leg back to starting position.",
+    "Repeat the movement on the other side, stepping backwards with your right leg and lowering your body until your right thigh is parallel to the ground and your left knee is bent at a 90-degree angle."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-reverse-lunge-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-reverse-lunge-front.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-reverse-lunge-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-reverse-lunge-front.mp4"
+   ]
+  },
+  {
+   "sort": 4,
+   "sets": "3",
+   "measure": "reps",
+   "count": "6-10",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 439,
+   "name": "Dumbbell Neutral Overhead Press",
+   "slug": "dumbbells/male/shoulders/dumbbell-neutral-overhead-press",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Shoulders",
+    "Anterior Deltoid",
+    "Front Shoulders"
+   ],
+   "musclesSecondary": [
+    "Triceps"
+   ],
+   "steps": [
+    "Start with both dumbbells near your shoulders in a neutral grip.",
+    "Press the dumbbells toward the ceiling.",
+    "Make sure you don't arch your back as you fatigue."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-neutral-overhead-press-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-neutral-overhead-press-front.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-neutral-overhead-press-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-neutral-overhead-press-front.mp4"
+   ]
+  },
+  {
+   "sort": 5,
+   "sets": "4",
+   "measure": "reps",
+   "count": "12-15",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 294,
+   "name": "Dumbbell Calf Raise",
+   "slug": "dumbbells/male/calves/dumbbell-calf-raise",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Calves"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Stand tall with your feet on the ground. You can put the the balls of your feet on top of a plate to extend the range of motion.",
+    "Imagine you have a string attached to your heels and pull your heels up toward the ceiling."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-calf-raise-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-calf-raise-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-calf-raise-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-calf-raise-side.mp4"
+   ]
+  },
+  {
+   "sort": 6,
+   "sets": "3",
+   "measure": "reps",
+   "count": "4-8",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 287,
+   "name": "Dumbbell Wood Chopper",
+   "slug": "dumbbells/male/obliques/dumbbell-wood-chopper",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Obliques"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Stand with a shoulder width stance. Begin with the dumbbell near one of your quads.",
+    "Rotate at your upper spine to engage the obliques.",
+    "You can pivot your back foot to keep from generating too much torque at the knee."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-wood-chopper-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-wood-chopper-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-wood-chopper-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-wood-chopper-front.mp4"
+   ]
+  }
+ ],
+ "renamedFrom": {
+  "slug": "intermediate-dumbbell-workout",
+  "name": "Intermediate Dumbbell Workout"
+ }
+}

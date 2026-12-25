@@ -1,0 +1,281 @@
+{
+ "id": 17,
+ "slug": "advanced-band-workout",
+ "name": "Advanced Band Workout",
+ "description": "All band workout for advanced trainees.",
+ "goal": "Gain Muscle",
+ "difficultyId": 3,
+ "equipmentIds": [
+  10
+ ],
+ "musclesTargeted": [
+  "Biceps",
+  "Calves",
+  "Glutes",
+  "Lats",
+  "Posterior Deltoid",
+  "Triceps",
+  "Quads",
+  "Chest"
+ ],
+ "srcImage": "https://media.musclewiki.com/media/uploads/adv_band.jpg",
+ "snapshot": "https://web.archive.org/web/20251215043131id_/https://musclewiki.com/workout/advanced-band-workout",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "4",
+   "measure": "reps",
+   "count": "12-15",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 266,
+   "name": "Band Leg Press",
+   "slug": "band/male/glutes/band-leg-press",
+   "category": "Band",
+   "categoryId": 10,
+   "difficulty": "Advanced",
+   "musclesPrimary": [
+    "Glutes",
+    "Quads"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Lay flat on the ground with your head by the anchor point of the band, which should be 6 to 12 inches above your head",
+    "Place the band around your midfoot and extend at the knees and hip."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Band-band-leg-press-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Band-band-leg-press-front.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Band-band-leg-press-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Band-band-leg-press-side.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "4",
+   "measure": "reps",
+   "count": "8-12",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 273,
+   "name": "Band Pushup",
+   "slug": "band/male/triceps/band-pushup",
+   "category": "Band",
+   "categoryId": 10,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Chest"
+   ],
+   "musclesSecondary": [
+    "Triceps"
+   ],
+   "steps": [
+    "Loop the band around your mid-back. The ends of the bands should be around your hands between your thumb and pointer finger.",
+    "This exercise can be done from the knees or the toes depending on experience level.",
+    "Begin by breaking at the elbows until your upper arm is by your side. Then extend at the elbows back into the top position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-band-pushup-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-band-pushup-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-band-pushup-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-band-pushup-side.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "4",
+   "measure": "reps",
+   "count": "15-20",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 251,
+   "name": "Band Calf Raise",
+   "slug": "band/male/calves/band-calf-raise",
+   "category": "Band",
+   "categoryId": 10,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Calves",
+    "Gastrocnemius"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Attach band to a low anchor point.",
+    "Take a few steps away until the band is taut.",
+    "Lean back slightly. Raise your heels straight up and down"
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Band-band-calf-raise-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Band-band-calf-raise-front.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Band-band-calf-raise-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Band-band-calf-raise-front.mp4"
+   ]
+  },
+  {
+   "sort": 4,
+   "sets": "4",
+   "measure": "reps",
+   "count": "12-15",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 263,
+   "name": "Band Glute Kickback",
+   "slug": "band/male/glutes/band-glute-kickback",
+   "category": "Band",
+   "categoryId": 10,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Glutes"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Get into a quadruped position. Loop the band around both of your wrists and one of your feet.",
+    "Extend your knee and hip straight back until you feel like contraction in the glutes.",
+    "Flex at the knee until back in the starting position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Band-band-glute-kickback-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Band-band-glute-kickback-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Band-band-glute-kickback-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Band-band-glute-kickback-side.mp4"
+   ]
+  },
+  {
+   "sort": 5,
+   "sets": "4",
+   "measure": "reps",
+   "count": "15-20",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 269,
+   "name": "Band Pull Apart",
+   "slug": "band/male/traps-middle/band-pull-apart",
+   "category": "Band",
+   "categoryId": 10,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Shoulders",
+    "Posterior Deltoid",
+    "Rear Shoulders"
+   ],
+   "musclesSecondary": [
+    "Traps (mid-back)"
+   ],
+   "steps": [
+    "Grab the band with a shoulder width grip. Point your arms straight in front of you.",
+    "Retract your shoulder blades and shoulder joint until the band taps your chest."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Band-band-pull-apart-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Band-band-pull-apart-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Band-band-pull-apart-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Band-band-pull-apart-side.mp4"
+   ]
+  },
+  {
+   "sort": 6,
+   "sets": "4",
+   "measure": "reps",
+   "count": "12-15",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 264,
+   "name": "Band Kneeling Single Arm Pulldown",
+   "slug": "band/male/biceps/band-kneeling-single-arm-pulldown",
+   "category": "Band",
+   "categoryId": 10,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Lats"
+   ],
+   "musclesSecondary": [
+    "Biceps"
+   ],
+   "steps": [
+    "Place the band at about eye level. Fall into a kneeling position.",
+    "The knee that is on the ground should be the same side as the working arm. Stick your chest out.",
+    "And then pull your elbow straight back. Flex your lats and then extend into the starting position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-band-kneeling-single-arm-pulldown-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-band-kneeling-single-arm-pulldown-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-band-kneeling-single-arm-pulldown-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-band-kneeling-single-arm-pulldown-side.mp4"
+   ]
+  },
+  {
+   "sort": 7,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8-12",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 279,
+   "name": "Band Skullcrusher",
+   "slug": "band/male/triceps/band-skullcrusher",
+   "category": "Band",
+   "categoryId": 10,
+   "difficulty": "Advanced",
+   "musclesPrimary": [
+    "Triceps"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Anchor a band to a stable point.",
+    "Face away and begin with your elbows bent and fists by your temples.",
+    "Extend your elbows until your triceps contract."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Band-band-skullcrusher-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Band-band-skullcrusher-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Band-band-skullcrusher-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Band-band-skullcrusher-front.mp4"
+   ]
+  },
+  {
+   "sort": 8,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8-12",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 258,
+   "name": "Band Bayesian Curl",
+   "slug": "band/male/biceps/band-bayesian-curl",
+   "category": "Band",
+   "categoryId": 10,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Biceps",
+    "Long Head Bicep"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Attach band to a low anchor point. Point your palms straight forward.",
+    "Flex your elbow until you feel your biceps contract. Then fully extend elbows."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Band-band-bayesian-curl-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Band-band-bayesian-curl-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Band-band-bayesian-curl-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Band-band-bayesian-curl-side.mp4"
+   ]
+  }
+ ]
+}

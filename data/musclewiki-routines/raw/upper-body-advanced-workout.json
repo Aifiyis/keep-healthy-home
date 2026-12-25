@@ -1,0 +1,183 @@
+{
+ "id": 101,
+ "slug": "upper-body-advanced-workout",
+ "name": "Upper Body Advanced Workout",
+ "description": null,
+ "goal": "Gain Muscle",
+ "difficultyId": 3,
+ "equipmentIds": [
+  2,
+  3,
+  9
+ ],
+ "musclesTargeted": [
+  "Biceps",
+  "Lats",
+  "Triceps",
+  "Chest",
+  "Front Shoulders"
+ ],
+ "srcImage": "https://media.musclewiki.com/media/uploads/upper-body-advanced.jpg",
+ "snapshot": "https://web.archive.org/web/20260216120513id_/https://musclewiki.com/workout/upper-body-advanced-workout",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": null,
+   "exerciseId": 396,
+   "name": "Dumbbell Guillotine Bench Press",
+   "slug": "dumbbells/male/triceps/dumbbell-guillotine-bench-press",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Advanced",
+   "musclesPrimary": [
+    "Chest"
+   ],
+   "musclesSecondary": [
+    "Triceps"
+   ],
+   "steps": [
+    "Lie on the flat bench, grasp a pair of dumbbells and hold them at shoulder level with your palms facing forward.",
+    "Slowly lower the dumbbells to your chest, keeping your elbows flared out. As you lower the dumbbells, exhale deeply.",
+    "Once your elbows reach your chest, pause for a moment and then press them back up to the starting position"
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-guillotine-bench-press-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-guillotine-bench-press-side.mp4"
+   ],
+   "femaleVideos": []
+  },
+  {
+   "sort": 2,
+   "sets": "4",
+   "measure": "reps",
+   "count": "8",
+   "notes": "",
+   "block": null,
+   "exerciseId": 25,
+   "name": "Pull Ups",
+   "slug": "bodyweight/male/traps-middle/pull-ups",
+   "category": "Bodyweight",
+   "categoryId": 3,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Lats"
+   ],
+   "musclesSecondary": [
+    "Biceps",
+    "Traps (mid-back)"
+   ],
+   "steps": [
+    "Grasp the bar with an overhand grip, arms and shoulders fully extended.",
+    "Pull your body up until your chin is above the bar.",
+    "Lower your body back to starting position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-bodyweight-pullup-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-bodyweight-pullup-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-bodyweight-pullup-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-bodyweight-pullup-side.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "2",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": null,
+   "exerciseId": 227,
+   "name": "Cable Low Single Arm Lateral Raise",
+   "slug": "cables/male/shoulders/cable-low-single-arm-lateral-raise",
+   "category": "Cables",
+   "categoryId": 9,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Shoulders",
+    "Lateral Deltoid",
+    "Front Shoulders"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Use a handle attachment with the cable set all the way to the bottom of the machine.",
+    "You should vertically abduct at the shoulder raising your arm straight out to the side.",
+    "Raise until your arm is parallel with the ground and then back to the starting position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-lateral-raise-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-lateral-raise-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Cables-cable-lateral-raise-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Cables-cable-lateral-raise-side.mp4"
+   ]
+  },
+  {
+   "sort": 4,
+   "sets": "2",
+   "measure": "reps",
+   "count": "8",
+   "notes": "",
+   "block": null,
+   "exerciseId": 1049,
+   "name": "Cable Bayesian Curl",
+   "slug": "cables/male/biceps/cable-bilateral-bayesian-curl",
+   "category": "Cables",
+   "categoryId": 9,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Biceps"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Use a handle attachment. The cable should be set all the way to the bottom of the machine.",
+    "Face away from the cable machine.",
+    "Stagger your stance so you have a better base of support. Face your palm forward. Flex at the elbow and extend."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-bilateral-bayesian-curl-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-bilateral-bayesian-curl-front.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Cables-cable-bilateral-bayesian-curl-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Cables-cable-bilateral-bayesian-curl-front.mp4"
+   ]
+  },
+  {
+   "sort": 5,
+   "sets": "2",
+   "measure": "reps",
+   "count": "8",
+   "notes": "",
+   "block": null,
+   "exerciseId": 1026,
+   "name": "Cable Single Arm Skullcrusher",
+   "slug": "cables/male/triceps/cable-single-arm-skullcrusher",
+   "category": "Cables",
+   "categoryId": 9,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Triceps",
+    "Long Head Tricep"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Stand facing away from the cable, which is at the top of the cable stack.",
+    "Keep your elbow pointed forward, and extend and flex your elbow."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-single-arm-skullcrusher-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-single-arm-skullcrusher-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Cables-cable-single-arm-skullcrusher-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Cables-cable-single-arm-skullcrusher-side.mp4"
+   ]
+  }
+ ]
+}

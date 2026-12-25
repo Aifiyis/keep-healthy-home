@@ -1,0 +1,152 @@
+{
+ "id": 82,
+ "slug": "pull-for-intermediates",
+ "name": "Pull For Intermediates",
+ "description": null,
+ "goal": "Gain Muscle",
+ "difficultyId": 2,
+ "equipmentIds": [
+  2,
+  3,
+  9
+ ],
+ "musclesTargeted": [
+  "Biceps",
+  "Lats",
+  "Obliques",
+  "Rear Shoulders"
+ ],
+ "srcImage": "https://media.musclewiki.com/media/uploads/intermediate-pull-workout.jpg",
+ "snapshot": "https://web.archive.org/web/20260215235344id_/https://musclewiki.com/workout/pull-for-intermediates",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8",
+   "notes": "",
+   "block": null,
+   "exerciseId": 184,
+   "name": "Chin Ups",
+   "slug": "bodyweight/male/biceps/chin-ups",
+   "category": "Bodyweight",
+   "categoryId": 3,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Lats"
+   ],
+   "musclesSecondary": [
+    "Biceps"
+   ],
+   "steps": [
+    "Grab the bar shoulder width apart with a supinated grip (palms facing you)",
+    "With your body hanging and arms fully extended, pull yourself up until your chin is past the bar.",
+    "Slowly return to starting position. Repeat."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-bodyweight-chinup-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-bodyweight-chinup-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-bodyweight-chinup-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-bodyweight-chinup-side.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "4",
+   "measure": "reps",
+   "count": "15",
+   "notes": "",
+   "block": null,
+   "exerciseId": 1035,
+   "name": "Cable High Reverse Fly",
+   "slug": "cables/male/shoulders/cable-high-reverse-fly",
+   "category": "Cables",
+   "categoryId": 9,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Shoulders",
+    "Posterior Deltoid",
+    "Rear Shoulders"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Use a handle attachment or no attachment at all. The cable should be set to the top.",
+    "Walk a few steps away with the cable coming from the opposing side of the working arm.",
+    "From there, your shoulders should horizontally abduct and adduct, while your elbows stay in a fixed position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-high-reverse-fly-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-high-reverse-fly-front.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Cables-cable-high-reverse-fly-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Cables-cable-high-reverse-fly-side.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "2",
+   "measure": "reps",
+   "count": "8",
+   "notes": "",
+   "block": null,
+   "exerciseId": 1530,
+   "name": "Dumbbell Incline Curl",
+   "slug": "dumbbells/male/biceps/dumbbell-incline-curl",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Biceps",
+    "Long Head Bicep"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Hold the dumbbells with an underhand grip. Seated on an incline bench.",
+    "Slowly lift the dumbbell up to chest height",
+    "Return to starting position and repeat."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-incline-curl-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-incline-curl-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-incline-curl-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-incline-curl-side.mp4"
+   ]
+  },
+  {
+   "sort": 4,
+   "sets": "2",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": null,
+   "exerciseId": 247,
+   "name": "Cable Wood Chopper",
+   "slug": "cables/male/obliques/cable-wood-chopper",
+   "category": "Cables",
+   "categoryId": 9,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Obliques"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Set the cable at about nipple level. Use a handle attachment.",
+    "Face sideways, then rotate your torso with your arms extended against the resistance.",
+    "After completing your given number of reps, face the opposite direction and repeat."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-cable-woodchopper-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-cable-woodchopper-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-cable-woodchopper-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-cable-woodchopper-side.mp4"
+   ]
+  }
+ ]
+}

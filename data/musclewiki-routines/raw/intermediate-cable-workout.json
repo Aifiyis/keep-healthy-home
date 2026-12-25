@@ -1,0 +1,215 @@
+{
+ "id": 19,
+ "slug": "intermediate-cable-workout",
+ "name": "Intermediate Cable Workout",
+ "description": "Workout using cables for intermediate trainees.",
+ "goal": "Gain Muscle",
+ "difficultyId": 2,
+ "equipmentIds": [
+  9
+ ],
+ "musclesTargeted": [
+  "Glutes",
+  "Hamstrings",
+  "Lats",
+  "Traps",
+  "Quads",
+  "Chest"
+ ],
+ "srcImage": "https://media.musclewiki.com/media/uploads/int_cab.jpg",
+ "snapshot": "https://web.archive.org/web/20260219003906id_/https://musclewiki.com/workout/intermediate-cable-workout",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "3",
+   "measure": "reps",
+   "count": "12-15",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 218,
+   "name": "Cable Goblet Squat",
+   "slug": "cables/male/lowerback/cable-goblet-squat",
+   "category": "Cables",
+   "categoryId": 9,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Glutes",
+    "Quads"
+   ],
+   "musclesSecondary": [
+    "Lower back"
+   ],
+   "steps": [
+    "Start with a straight bar or easy bar attachment .",
+    "Get your elbows directly underneath the bar, squat straight up and then walk back a few steps.",
+    "Break at your knees and hips to initiate the squat. Make sure you maintain a flat back.",
+    "Squat all the way back to a standing position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-goblet-squat-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-goblet-squat-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Cables-cable-goblet-squat-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Cables-cable-goblet-squat-front.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "3",
+   "measure": "reps",
+   "count": "12-15",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 233,
+   "name": "Cable Bent Over Bar Pullover",
+   "slug": "cables/male/lats/cable-bent-over-bar-pullover",
+   "category": "Cables",
+   "categoryId": 9,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Lats"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "You can use any attachment. Cable should be set all the way to the top of the machine.",
+    "Grab your attachment and walk a few steps back. Push your butt back to where you are leaning forward somewhat.",
+    "Initiate the movement with your shoulders and not your elbows. Imagine trying to pull the attachment through your thighs at the bottom."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-pullover-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-pullover-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Cables-cable-pullover-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Cables-cable-pullover-side.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8-12",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 216,
+   "name": "Cable Pec Fly",
+   "slug": "cables/male/chest/cable-pec-fly",
+   "category": "Cables",
+   "categoryId": 9,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Chest"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Set the cable pin at shoulder height or just above.",
+    "Bring both of the handles to your chest and make sure you are in the center of the cable crossover.",
+    "Walk a few steps forward. Then press the weight forward. From there, your shoulders should horizontally abduct and adduct while your elbows stay in a fixed position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-cable-pec-fly-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-cable-pec-fly-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-cable-pec-fly-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-cable-pec-fly-side.mp4"
+   ]
+  },
+  {
+   "sort": 4,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8-12",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 235,
+   "name": "Cable 30 Degree Shrug",
+   "slug": "cables/male/traps/cable-30-degree-shrug",
+   "category": "Cables",
+   "categoryId": 9,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Traps"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Use a handle attachment on both sides of crossover. With cable attachment set all the way to the bottom.",
+    "Grab both handles and make sure you are centered in the machine. Let your arms hang freely.",
+    "Pull your shoulder blades up and in towards your ears. Let your shoulder blades depress back to the starting position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-30-degree-shrug-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-30-degree-shrug-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Cables-cable-30-degree-shrug-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Cables-cable-30-degree-shrug-front.mp4"
+   ]
+  },
+  {
+   "sort": 5,
+   "sets": "3",
+   "measure": "reps",
+   "count": "12-15",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 225,
+   "name": "Cable Hamstring Curl",
+   "slug": "cables/male/hamstrings/cable-hamstring-curl",
+   "category": "Cables",
+   "categoryId": 9,
+   "difficulty": "Advanced",
+   "musclesPrimary": [
+    "Hamstrings",
+    "Medial Hamstrings"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Use an ankle attachment with the cable set all the way to the bottom of the machine.",
+    "Stand upright or try bending slightly forward.",
+    "Flex at the knee and pull your ankle straight back."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-cable-hamstring-curl-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-cable-hamstring-curl-front.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-cable-hamstring-curl-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-cable-hamstring-curl-front.mp4"
+   ]
+  },
+  {
+   "sort": 6,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8-12",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 224,
+   "name": "Cable Standing Straight Leg Glute Kickback",
+   "slug": "cables/male/lowerback/cable-standing-straight-leg-glute-glute-kickback",
+   "category": "Cables",
+   "categoryId": 9,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Lower back",
+    "Glutes"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Use an ankle attachment. The cable should be set to the bottom of the crossover machine.",
+    "Push your ankle straight back, extending at the hip. Hold for a one count when you feel a contraction in your glutes.",
+    "Then flex at the hips until you are back into your original position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-glute-kickback-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-glute-kickback-front.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Cables-cable-glute-kickback-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Cables-cable-glute-kickback-front.mp4"
+   ]
+  }
+ ]
+}

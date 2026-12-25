@@ -1,0 +1,151 @@
+{
+ "id": 25,
+ "slug": "glute-workout-for-intermediates",
+ "name": "Intermediate Glute Workout",
+ "description": "Glute workout for the individual with some experience training glutes.",
+ "goal": "Gain Muscle",
+ "difficultyId": 2,
+ "equipmentIds": [
+  1,
+  9
+ ],
+ "musclesTargeted": [
+  "Glutes",
+  "Gluteus Medius",
+  "Gluteus Maximus"
+ ],
+ "srcImage": "https://media.musclewiki.com/media/uploads/intglute.jpg",
+ "snapshot": "https://web.archive.org/web/20260122143320id_/https://musclewiki.com/workout/glute-workout-for-intermediates",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "3",
+   "measure": "reps",
+   "count": "6-10",
+   "notes": "",
+   "block": null,
+   "exerciseId": 8,
+   "name": "Barbell Squat",
+   "slug": "barbell/male/glutes/barbell-squat",
+   "category": "Barbell",
+   "categoryId": 1,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Quads"
+   ],
+   "musclesSecondary": [
+    "Glutes"
+   ],
+   "steps": [
+    "Stand with your feet shoulder-width apart. Maintain the natural arch in your back, squeezing your shoulder blades and raising your chest.",
+    "Grip the bar across your shoulders and support it on your upper back. Unwrack the bar by straightening your legs, and take a step back.",
+    "Bend your knees as you lower the weight without altering the form of your back until your hips are below your knees.",
+    "Raise the bar back to starting position, lift with your legs and exhale at the top."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-squat-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-squat-front.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-squat-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-squat-front.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "3",
+   "measure": "reps",
+   "count": "6-10",
+   "notes": "",
+   "block": null,
+   "exerciseId": 30,
+   "name": "Barbell Hip Thrust",
+   "slug": "barbell/male/glutes/barbell-hip-thrust",
+   "category": "Barbell",
+   "categoryId": 1,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Glutes"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Sit on the ground with a bench behind you. Have the barbell over your legs just above your hips.",
+    "Lean back against the bench so that your shoulders are resting upon it, stretch your arms out to either side using the bench as support.",
+    "Raise the weight by driving through your feet and extending your hips upwards. Support the weight with your shoulders and feet.",
+    "Slowly extend as far as you can, and then slowly return to the starting position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-hip-thrust-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-hip-thrust-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-hip-thrust-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-hip-thrust-front.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "3",
+   "measure": "reps",
+   "count": "12-15",
+   "notes": "",
+   "block": null,
+   "exerciseId": 223,
+   "name": "Cable Standing Hip Abduction",
+   "slug": "cables/male/glutes/cable-standing-hip-abduction",
+   "category": "Cables",
+   "categoryId": 9,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Glutes"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Use an ankle attachment. Cable should be set all the way to the bottom.",
+    "Face sideways with the ankle attachment on your outside leg. Walk a few steps away.",
+    "Abduct at the hips and raise your leg out to the side.",
+    "Return to the starting position and stop just short of your foot touching back to the ground (to keep tension on the muscle)."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-hip-abduction-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-hip-abduction-front.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Cables-cable-hip-abduction-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Cables-cable-hip-abduction-front.mp4"
+   ]
+  },
+  {
+   "sort": 4,
+   "sets": "3",
+   "measure": "reps",
+   "count": "12-15",
+   "notes": "",
+   "block": null,
+   "exerciseId": 224,
+   "name": "Cable Standing Straight Leg Glute Kickback",
+   "slug": "cables/male/lowerback/cable-standing-straight-leg-glute-glute-kickback",
+   "category": "Cables",
+   "categoryId": 9,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Lower back",
+    "Glutes"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Use an ankle attachment. The cable should be set to the bottom of the crossover machine.",
+    "Push your ankle straight back, extending at the hip. Hold for a one count when you feel a contraction in your glutes.",
+    "Then flex at the hips until you are back into your original position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-glute-kickback-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-glute-kickback-front.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Cables-cable-glute-kickback-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Cables-cable-glute-kickback-front.mp4"
+   ]
+  }
+ ]
+}

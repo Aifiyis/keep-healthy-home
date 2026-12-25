@@ -1,0 +1,145 @@
+{
+ "id": 76,
+ "slug": "intermediate-bodybuilder-arms",
+ "name": "Intermediate Bodybuilder - Arms",
+ "description": null,
+ "goal": "Gain Muscle",
+ "difficultyId": 2,
+ "equipmentIds": [
+  1,
+  2,
+  9
+ ],
+ "musclesTargeted": [
+  "Biceps",
+  "Triceps"
+ ],
+ "srcImage": "https://media.musclewiki.com/media/uploads/intermediate-bb-curl.jpg",
+ "snapshot": "https://web.archive.org/web/20260217054146id_/https://musclewiki.com/workout/intermediate-bodybuilder-arms",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "2",
+   "measure": "reps",
+   "count": "6",
+   "notes": "",
+   "block": null,
+   "exerciseId": 3,
+   "name": "Dumbbell Hammer Curl",
+   "slug": "dumbbells/male/biceps/dumbbell-hammer-curl",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Biceps"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Hold the dumbbells with a neutral grip (thumbs facing the ceiling).",
+    "Slowly lift the dumbbell up to chest height",
+    "Return to starting position and repeat."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-hammer-curl-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-hammer-curl-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-hammer-curl-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-hammer-curl-front.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "2",
+   "measure": "reps",
+   "count": "8",
+   "notes": "",
+   "block": null,
+   "exerciseId": 244,
+   "name": "Cable Rope Overhead Tricep Extension",
+   "slug": "cables/male/triceps/cable-rope-overhead-tricep-extension",
+   "category": "Cables",
+   "categoryId": 9,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Triceps"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "You can use any attachment. The cable should be all the way to the bottom of the machine. Face away from the machine.",
+    "Point your elbows straight up toward the ceiling.",
+    "From there, extend your elbows until your fists are pointed straight toward the ceiling."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-overhead-tricep-extension-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-overhead-tricep-extension-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Cables-cable-overhead-tricep-extension-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Cables-cable-overhead-tricep-extension-side.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "2",
+   "measure": "reps",
+   "count": "8",
+   "notes": "",
+   "block": null,
+   "exerciseId": 1,
+   "name": "Barbell Curl",
+   "slug": "barbell/male/biceps/barbell-curl",
+   "category": "Barbell",
+   "categoryId": 1,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Biceps"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "While holding the upper arms stationary, curl the weights forward while contracting the biceps as you breathe out.",
+    "Continue the movement until your biceps are fully contracted and the bar is at shoulder level.",
+    "Hold the contracted position for a second and squeeze the biceps hard.",
+    "Slowly bring the weight back down to the starting position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-curl-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-curl-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-curl-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-curl-front.mp4"
+   ]
+  },
+  {
+   "sort": 4,
+   "sets": "2",
+   "measure": "reps",
+   "count": "8",
+   "notes": "",
+   "block": null,
+   "exerciseId": 307,
+   "name": "Barbell Skullcrusher",
+   "slug": "barbell/male/triceps/barbell-skullcrusher",
+   "category": "Barbell",
+   "categoryId": 1,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Triceps"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Take a shoulder width grip. Break at the elbows. Try to keep your elbows tucked in. Don't let them flare out.",
+    "Stop the bar a few inches from your forehead and extend your elbows back up."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-skullcrusher-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-skullcrusher-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-skullcrusher-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-skullcrusher-front.mp4"
+   ]
+  }
+ ]
+}

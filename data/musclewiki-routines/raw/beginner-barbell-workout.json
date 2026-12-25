@@ -1,0 +1,159 @@
+{
+ "id": 2,
+ "slug": "beginner-barbell-workout",
+ "name": "Beginner Barbell Workout",
+ "description": "Workout for beginner barbell users.",
+ "goal": "Gain Muscle",
+ "difficultyId": 1,
+ "equipmentIds": [
+  1
+ ],
+ "musclesTargeted": [
+  "Glutes",
+  "Lats",
+  "Triceps",
+  "Quads",
+  "Chest"
+ ],
+ "srcImage": "https://media.musclewiki.com/media/uploads/beginner_bb.jpg",
+ "snapshot": "https://web.archive.org/web/20260314053600id_/https://musclewiki.com/workout/beginner-barbell-workout",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8-12",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 314,
+   "name": "Barbell High Bar Squat",
+   "slug": "barbell/male/glutes/barbell-high-bar-squat",
+   "category": "Barbell",
+   "categoryId": 1,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Glutes",
+    "Quads"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Place the bar on top of your traps.",
+    "Push your hips back and break at the knees. Push your elbows forward to keep yourself from getting pitched too far forward.",
+    "Aim to get your hamstrings to parallel with the floor.",
+    "Push your heels into the floor and squat back to a standing position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-high-bar-squat-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-high-bar-squat-front.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-high-bar-squat-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-high-bar-squat-front.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8-12",
+   "notes": "23",
+   "block": null,
+   "exerciseId": 4,
+   "name": "Barbell Bench Press",
+   "slug": "barbell/male/chest/barbell-bench-press",
+   "category": "Barbell",
+   "categoryId": 1,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Chest"
+   ],
+   "musclesSecondary": [
+    "Triceps",
+    "Lateral Head Triceps",
+    "Medial Head Triceps"
+   ],
+   "steps": [
+    "Lay flat on the bench with your feet on the ground. With straight arms unrack the bar.",
+    "Lower the bar to your mid chest",
+    "Raise the bar until you've locked your elbows."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-barbell-bench-press-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-barbell-bench-press-side_KciuhbB.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-barbell-bench-press-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-barbell-bench-press-side.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8-12",
+   "notes": "3",
+   "block": null,
+   "exerciseId": 313,
+   "name": "Barbell Romanian Deadlift",
+   "slug": "barbell/male/lowerback/barbell-romanian-deadlift",
+   "category": "Barbell",
+   "categoryId": 1,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Glutes",
+    "Hamstrings",
+    "Lateral Hamstrings"
+   ],
+   "musclesSecondary": [
+    "Lower back"
+   ],
+   "steps": [
+    "Take a shoulder width, double overhand or mixed grip.",
+    "Push your hips back while leaving your knees mostly extended. Look for a stretch in your hamstrings.",
+    "When you feel the stretch, push your hips forward until you're back in a standing position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-romanian-deadlift-side_dnNh5UH.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-romanian-deadlift-front.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-romanian-deadlift-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-romanian-deadlift-side.mp4"
+   ]
+  },
+  {
+   "sort": 4,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8-12",
+   "notes": "4",
+   "block": null,
+   "exerciseId": 48,
+   "name": "Barbell Bent Over Row",
+   "slug": "barbell/male/biceps/barbell-bent-over-row",
+   "category": "Barbell",
+   "categoryId": 1,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Lats"
+   ],
+   "musclesSecondary": [
+    "Biceps"
+   ],
+   "steps": [
+    "Grab a barbell with a shoulder width pronated or supinated grip.",
+    "Bend forward at your hips while maintaining a flat back.",
+    "Pull the weight toward your upper abdomen.",
+    "Lower the weight in a controlled manner and repeat."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-barbell-bent-over-row-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-barbell-bent-over-row-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-barbell-bent-over-row-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-barbell-bent-over-row-side.mp4"
+   ]
+  }
+ ]
+}

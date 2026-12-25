@@ -1,0 +1,156 @@
+{
+ "id": 60,
+ "slug": "senior-three-day-split-chest-day",
+ "name": "Senior Three Day Split - Chest Day",
+ "description": "The chest day is the first workout in the senior three day split routine. If the barbell is too heavy to start with, you can replace the barbell bench press with a dumbbell bench press to accommodate a lighter lift.",
+ "goal": "Get Stronger",
+ "difficultyId": 1,
+ "equipmentIds": [
+  1,
+  2,
+  9
+ ],
+ "musclesTargeted": [
+  "Traps (mid-back)",
+  "Shoulders",
+  "Posterior Deltoid",
+  "Chest"
+ ],
+ "srcImage": "https://media.musclewiki.com/media/uploads/senior_workout_1.jpg",
+ "snapshot": "https://web.archive.org/web/20260121183450id_/https://musclewiki.com/workout/senior-three-day-split-chest-day",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10-12",
+   "notes": "",
+   "block": null,
+   "exerciseId": 4,
+   "name": "Barbell Bench Press",
+   "slug": "barbell/male/chest/barbell-bench-press",
+   "category": "Barbell",
+   "categoryId": 1,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Chest"
+   ],
+   "musclesSecondary": [
+    "Triceps",
+    "Lateral Head Triceps",
+    "Medial Head Triceps"
+   ],
+   "steps": [
+    "Lay flat on the bench with your feet on the ground. With straight arms unrack the bar.",
+    "Lower the bar to your mid chest",
+    "Raise the bar until you've locked your elbows."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-barbell-bench-press-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-barbell-bench-press-side_KciuhbB.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-barbell-bench-press-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-barbell-bench-press-side.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10-12",
+   "notes": "",
+   "block": null,
+   "exerciseId": 241,
+   "name": "Cable Rope Pushdown",
+   "slug": "cables/male/triceps/cable-rope-pushdown",
+   "category": "Cables",
+   "categoryId": 9,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Triceps"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "The cable should be set all the way at the top of the machine.",
+    "Make sure to keep your upper arm glued at your side. Extend your elbows until you feel your triceps contract."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-push-down-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-push-down-front.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Cables-cable-push-down-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Cables-cable-push-down-front.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10-12",
+   "notes": "",
+   "block": null,
+   "exerciseId": 379,
+   "name": "Dumbbell Chest Fly",
+   "slug": "dumbbells/male/chest/dumbbell-chest-fly",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Chest"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Lay on a bench with two dumbbells extended in front of you.",
+    "You should have a slight bend in your elbows and maintain that bend. Your shoulder joint should do all the movement.",
+    "Bring the dumbbells out to your side. Stop the dumbbells before going behind your body.",
+    "Bring the dumbbells back together at the top."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-chest-fly-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-chest-fly-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-dumbbell-chest-fly-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-dumbbell-chest-fly-side.mp4"
+   ]
+  },
+  {
+   "sort": 4,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10-12",
+   "notes": "",
+   "block": null,
+   "exerciseId": 423,
+   "name": "Dumbbell Arnold Press",
+   "slug": "dumbbells/male/shoulders/dumbbell-arnold-press",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Shoulders",
+    "Anterior Deltoid",
+    "Front Shoulders"
+   ],
+   "musclesSecondary": [
+    "Lateral Deltoid",
+    "Triceps"
+   ],
+   "steps": [
+    "Stand with both palms facing you.",
+    "Begin to press the dumbbells to the ceiling while rotating your palms.",
+    "When you reach elbow extension, your palms should be facing forward."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-arnold-press-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-arnold-press-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-arnold-press-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-arnold-press-side.mp4"
+   ]
+  }
+ ]
+}

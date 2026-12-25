@@ -1,0 +1,116 @@
+{
+ "id": 57,
+ "slug": "ab-workout-1",
+ "name": "Ab Workout 1",
+ "description": null,
+ "goal": "Gain Muscle",
+ "difficultyId": 2,
+ "equipmentIds": [
+  3
+ ],
+ "musclesTargeted": [
+  "Abdominals"
+ ],
+ "srcImage": "https://media.musclewiki.com/media/uploads/ab_workout_1.jpg",
+ "snapshot": "https://web.archive.org/web/20251209223914id_/https://musclewiki.com/workout/ab-workout-1",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "3",
+   "measure": "reps",
+   "count": "15",
+   "notes": "",
+   "block": null,
+   "exerciseId": 35,
+   "name": "Crunches",
+   "slug": "bodyweight/male/abdominals/crunches",
+   "category": "Bodyweight",
+   "categoryId": 3,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Abdominals"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Lay flat on your back with your knees bent and your feet flat on the ground, about a foot from your lower back.",
+    "Place your fingertips on your temples with your palms facing out.",
+    "Draw your belly into the base of your spine to engage the muscles, then raise your head and shoulders off the floor. Return to starting position and repeat."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-bodyweight-crunch-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-bodyweight-crunch-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-bodyweight-crunch-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-bodyweight-crunch-side.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": null,
+   "exerciseId": 206,
+   "name": "Hanging Knee Raises",
+   "slug": "bodyweight/male/abdominals/hanging-knee-raises",
+   "category": "Bodyweight",
+   "categoryId": 3,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Abdominals"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Grab the bar and hang, your body still and your legs straight.",
+    "Slowly draw your knees up to your chest",
+    "Once you have raised your knees as high as possible, lower your legs and repeat. Duration of these movements should be slow so that you do not utilize momentum, enabling you to get the most out of the exercise.",
+    "Duration of these movements should be slow so that you do not utilize momentum, enabling you to get the most out of the exercise."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-bodyweight-hanging-knee-raises-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-bodyweight-hanging-knee-raises-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-bodyweight-hanging-knee-raises-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-bodyweight-hanging-knee-raises-side.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "2",
+   "measure": "reps",
+   "count": "30",
+   "notes": "15 each side",
+   "block": null,
+   "exerciseId": 866,
+   "name": "Bicycle Crunch",
+   "slug": "bodyweight/male/abdominals/bicycle-crunch",
+   "category": "Bodyweight",
+   "categoryId": 3,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Abdominals",
+    "Lower Abdominals",
+    "Upper Abdominals"
+   ],
+   "musclesSecondary": [
+    "Abdominals"
+   ],
+   "steps": [
+    "Lie on your back.",
+    "Bend knees, hands behind head.",
+    "Twist torso, touch elbow to opposite knee. Repeat."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-bicycle-crunch-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-bicycle-crunch-front.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Bodyweight-bicycle-crunch-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Bodyweight-bicycle-crunch-side.mp4"
+   ]
+  }
+ ]
+}

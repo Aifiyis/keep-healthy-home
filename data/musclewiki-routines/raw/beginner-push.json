@@ -1,0 +1,156 @@
+{
+ "id": 30,
+ "slug": "beginner-push",
+ "name": "Push for Beginners",
+ "description": null,
+ "goal": "Gain Muscle",
+ "difficultyId": 1,
+ "equipmentIds": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "musclesTargeted": [
+  "Shoulders",
+  "Triceps",
+  "Chest"
+ ],
+ "srcImage": "https://media.musclewiki.com/media/uploads/push_beg.jpg",
+ "snapshot": "https://web.archive.org/web/20251209071916id_/https://musclewiki.com/workout/beginner-push",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "3",
+   "measure": "reps",
+   "count": "4-8",
+   "notes": "",
+   "block": null,
+   "exerciseId": 377,
+   "name": "Dumbbell Bench Press",
+   "slug": "dumbbells/male/triceps/dumbbell-bench-press",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Chest"
+   ],
+   "musclesSecondary": [
+    "Triceps"
+   ],
+   "steps": [
+    "Start by lying flat on a bench with a dumbbell in each hand.",
+    "Hold the dumbbells at chest level with your palms facing forward.",
+    "Engage your core and press the dumbbells upward until your arms are fully extended."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-bench-press-front_y8zKZJl.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-bench-press-side_rqe1iTe.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-dumbbell-bench-press-front_9Asgczg.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-dumbbell-bench-press-side_5wGWrBA.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "3",
+   "measure": "reps",
+   "count": "6-10",
+   "notes": "",
+   "block": null,
+   "exerciseId": 441,
+   "name": "Dumbbell Overhead Press",
+   "slug": "dumbbells/male/shoulders/dumbbell-overhead-press",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Shoulders",
+    "Anterior Deltoid",
+    "Front Shoulders"
+   ],
+   "musclesSecondary": [
+    "Lateral Deltoid",
+    "Triceps"
+   ],
+   "steps": [
+    "Start by standing with your feet shoulder-width apart and holding a dumbbell in each hand.",
+    "Bring the dumbbells to your shoulders, with your palms facing forward and your elbows bent.",
+    "From this starting position, extend your arms upwards so that the dumbbells are overhead.",
+    "Make sure to keep your core engaged and your back straight throughout the movement."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-overhead-press-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-overhead-press-front.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-overhead-press-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-overhead-press-front.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "2",
+   "measure": "reps",
+   "count": "4-8",
+   "notes": "",
+   "block": null,
+   "exerciseId": 444,
+   "name": "Dumbbell Overhead Tricep Extension",
+   "slug": "dumbbells/male/triceps/dumbbell-overhead-tricep-extension",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Triceps",
+    "Long Head Tricep"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Hold a dumbbell overhead.",
+    "Flex at the elbows until the dumbbell is behind your head.",
+    "Then extend your elbows until the dumbbell is back in the starting position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-overhead-tricep-extension-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-overhead-tricep-extension-front.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-overhead-tricep-extension-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-overhead-tricep-extension-side.mp4"
+   ]
+  },
+  {
+   "sort": 4,
+   "sets": "3",
+   "measure": "duration",
+   "count": "30-60",
+   "notes": "",
+   "block": null,
+   "exerciseId": 204,
+   "name": "Forearm Plank",
+   "slug": "bodyweight/male/abdominals/forearm-plank",
+   "category": "Bodyweight",
+   "categoryId": 3,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Abdominals"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Place forearms on the ground with your elbows bent at a 90° angle aligned beneath your shoulders, with your arms parallel at shoulder-width.",
+    "Your feet should be together, with only your toes touching the floor.",
+    "Lift your belly off the floor and form a straight line from your heels to the crown of your head and hold."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-bodyweight-forearm-plank-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-bodyweight-forearm-plank-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-bodyweight-forearm-plank-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-bodyweight-forearm-plank-side.mp4"
+   ]
+  }
+ ]
+}

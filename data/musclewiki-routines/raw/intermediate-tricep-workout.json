@@ -1,0 +1,85 @@
+{
+ "id": 27,
+ "slug": "intermediate-tricep-workout",
+ "name": "Triceps for Intermediates",
+ "description": null,
+ "goal": "Gain Muscle",
+ "difficultyId": 2,
+ "equipmentIds": [
+  2,
+  9
+ ],
+ "musclesTargeted": [
+  "Triceps",
+  "Long Head Tricep",
+  "Lateral Head Triceps",
+  "Medial Head Triceps"
+ ],
+ "srcImage": "https://media.musclewiki.com/media/uploads/inttri.jpg",
+ "snapshot": "https://web.archive.org/web/20251205082442id_/https://musclewiki.com/workout/intermediate-tricep-workout",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "2",
+   "measure": "reps",
+   "count": "4-8",
+   "notes": "",
+   "block": null,
+   "exerciseId": 444,
+   "name": "Dumbbell Overhead Tricep Extension",
+   "slug": "dumbbells/male/triceps/dumbbell-overhead-tricep-extension",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Triceps",
+    "Long Head Tricep"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Hold a dumbbell overhead.",
+    "Flex at the elbows until the dumbbell is behind your head.",
+    "Then extend your elbows until the dumbbell is back in the starting position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-overhead-tricep-extension-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-overhead-tricep-extension-front.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-overhead-tricep-extension-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-overhead-tricep-extension-side.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "2",
+   "measure": "reps",
+   "count": "6-10",
+   "notes": "",
+   "block": null,
+   "exerciseId": 242,
+   "name": "Cable Cross Pushdown",
+   "slug": "cables/male/triceps/cable-cross-pushdown",
+   "category": "Cables",
+   "categoryId": 9,
+   "difficulty": "Advanced",
+   "musclesPrimary": [
+    "Triceps"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Either use two handles or no attachment at all. Both sides of the cable crossover should be set to the top.",
+    "Stand in the center of the machine holding each Cable in the opposing hand. Your upper arm should be at a 45 degree angle with your torso.",
+    "Extend your elbows until you feel a contraction and then return to the starting position"
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-cross-pushdown-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-cross-pushdown-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Cables-cable-cross-pushdown-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Cables-cable-cross-pushdown-front.mp4"
+   ]
+  }
+ ]
+}

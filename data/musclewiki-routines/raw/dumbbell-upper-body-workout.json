@@ -1,0 +1,189 @@
+{
+ "id": 113,
+ "slug": "dumbbell-upper-body-workout",
+ "name": "All Dumbbell Upper Body Workout",
+ "description": null,
+ "goal": "Gain Muscle",
+ "difficultyId": 2,
+ "equipmentIds": [
+  2
+ ],
+ "musclesTargeted": [
+  "Biceps",
+  "Lats",
+  "Triceps",
+  "Chest",
+  "Front Shoulders"
+ ],
+ "srcImage": "/api-next/images/All_Dumbbell_Upper_Body_Workout.jpg",
+ "snapshot": "https://web.archive.org/web/20261225182932id_/https://musclewiki.com/workout/dumbbell-upper-body-workout",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "4",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": "superset",
+   "exerciseId": 398,
+   "name": "Dumbbell Incline Bench Press",
+   "slug": "dumbbell-incline-bench-press",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Chest",
+    "Upper Pectoralis"
+   ],
+   "musclesSecondary": [
+    "Anterior Deltoid",
+    "Triceps",
+    "Front Shoulders"
+   ],
+   "steps": [
+    "Lay flat on the incline bench with your feet on the ground. Raise the dumbbells until you have straight arms.",
+    "Lower the dumbbells to your mid chest",
+    "Raise the dumbbells until you've locked your elbows."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Dumbbells-dumbbell-incline-bench-press-front.mp4",
+    "/api-next/videos/male-Dumbbells-dumbbell-incline-bench-press-side.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Dumbbells-dumbbell-incline-bench-press-side.mp4",
+    "/api-next/videos/female-Dumbbells-dumbbell-incline-bench-press-front.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "4",
+   "measure": "reps",
+   "count": "12",
+   "notes": "",
+   "block": "superset",
+   "exerciseId": 456,
+   "name": "Dumbbell Single Arm Row",
+   "slug": "dumbbell-single-arm-row",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Lats"
+   ],
+   "musclesSecondary": [
+    "Biceps"
+   ],
+   "steps": [
+    "Start by standing in front of a flat bench with your feet shoulder-width apart and holding a dumbbell in one hand.",
+    "Place your other hand on the bench for support, and bend at the waist so that your chest is parallel to the ground.",
+    "From this starting position, row the dumbbell up towards your chest, squeezing your shoulder blade together as you do so.",
+    "Make sure to keep your elbow close to your body and your core engaged throughout the movement."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Dumbbells-dumbbell-single-arm-row-front.mp4",
+    "/api-next/videos/male-Dumbbells-dumbbell-single-arm-row-side.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Dumbbells-dumbbell-single-arm-row-front.mp4",
+    "/api-next/videos/female-Dumbbells-dumbbell-single-arm-row-side.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "3",
+   "measure": "reps",
+   "count": "12",
+   "notes": "",
+   "block": "superset",
+   "exerciseId": 20,
+   "name": "Dumbbell Lateral Raise",
+   "slug": "dumbbell-lateral-raise",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Shoulders",
+    "Lateral Deltoid",
+    "Front Shoulders"
+   ],
+   "musclesSecondary": [
+    "Anterior Deltoid"
+   ],
+   "steps": [
+    "Stand up straight with dumbbells at either side, palms facing your hips.",
+    "Raise your arms on either side with a slight bend in your elbow until they are parallel with the floor. Pause at the top of the motion.",
+    "Slowly return your arms down to starting position."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Dumbbells-dumbbell-lateral-raise-front.mp4",
+    "/api-next/videos/male-Dumbbells-dumbbell-lateral-raise-side.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Dumbbells-dumbbell-lateral-raise-front.mp4",
+    "/api-next/videos/female-Dumbbells-dumbbell-lateral-raise-side.mp4"
+   ]
+  },
+  {
+   "sort": 4,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": "superset",
+   "exerciseId": 3,
+   "name": "Dumbbell Hammer Curl",
+   "slug": "dumbbell-hammer-curl",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Biceps"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Hold the dumbbells with a neutral grip (thumbs facing the ceiling).",
+    "Slowly lift the dumbbell up to chest height",
+    "Return to starting position and repeat."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Dumbbells-dumbbell-hammer-curl-front.mp4",
+    "/api-next/videos/male-Dumbbells-dumbbell-hammer-curl-side.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Dumbbells-dumbbell-hammer-curl-side.mp4",
+    "/api-next/videos/female-Dumbbells-dumbbell-hammer-curl-front.mp4"
+   ]
+  },
+  {
+   "sort": 5,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": "superset",
+   "exerciseId": 285,
+   "name": "Dumbbell Skullcrusher",
+   "slug": "dumbbell-skullcrusher",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Triceps",
+    "Long Head Tricep"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Lay flat on the floor or a bench with your fists extended to the ceiling and a neutral grip.",
+    "Break at the elbows until your fists are by your temples. Then extend your elbows and flex your triceps at the top."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Dumbbells-dumbbell-skullcrusher-side.mp4",
+    "/api-next/videos/male-Dumbbells-dumbbell-skullcrusher-front.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Dumbbells-dumbbell-skullcrusher-side.mp4",
+    "/api-next/videos/female-Dumbbells-dumbbell-skullcrusher-front.mp4"
+   ]
+  }
+ ]
+}

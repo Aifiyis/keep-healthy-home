@@ -1,0 +1,194 @@
+{
+ "id": 110,
+ "slug": "kettlebell-full-body-routine-day-1",
+ "name": "Kettlebell Full Body Routine - Day 1",
+ "description": null,
+ "goal": "Gain Muscle",
+ "difficultyId": 2,
+ "equipmentIds": [
+  7
+ ],
+ "musclesTargeted": [
+  "Glutes",
+  "Hamstrings",
+  "Quads",
+  "Chest",
+  "Front Shoulders"
+ ],
+ "srcImage": "/api-next/images/Kettlebell_Full_Body_Routine_-_Day_1.jpg",
+ "snapshot": "https://web.archive.org/web/20261225182824id_/https://musclewiki.com/workout/kettlebell-full-body-routine-day-1",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "4",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": "straight",
+   "exerciseId": 100,
+   "name": "Kettlebell Goblet Squat",
+   "slug": "kettlebell-goblet-squat",
+   "category": "Kettlebells",
+   "categoryId": 7,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Glutes",
+    "Quads"
+   ],
+   "musclesSecondary": [
+    "Lower back",
+    "Groin"
+   ],
+   "steps": [
+    "Hold the weight tucked into your upper chest area, keeping your elbows in. Your feet should be slightly wider than your shoulders.",
+    "Sink down into the squat, keeping your elbows inside the track of your knees.",
+    "Push through your heels while keeping your chest up and return to the starting position."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Kettlebells-kettlebell-goblet-squat-front.mp4",
+    "/api-next/videos/male-Kettlebells-kettlebell-goblet-squat-side.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Kettlebells-kettlebell-goblet-squat-front.mp4",
+    "/api-next/videos/female-Kettlebells-kettlebell-goblet-squat-side.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": "straight",
+   "exerciseId": 1175,
+   "name": "Kettlebell Floor Press",
+   "slug": "kettlebell-floor-press",
+   "category": "Kettlebells",
+   "categoryId": 7,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Triceps"
+   ],
+   "musclesSecondary": [
+    "Chest"
+   ],
+   "steps": [
+    "Start flat on your back with the kettlebells extended over you.",
+    "Bring your elbows to the floor, rest for a second to remove all the momentum from the rep, then press to a lockout."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Kettlebells-kettlebell-floor-press-front.mp4",
+    "/api-next/videos/male-Kettlebells-kettlebell-floor-press-side.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Kettlebells-kettlebell-floor-press-front.mp4",
+    "/api-next/videos/female-Kettlebells-kettlebell-floor-press-side.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "3",
+   "measure": "reps",
+   "count": "12",
+   "notes": "",
+   "block": "straight",
+   "exerciseId": 91,
+   "name": "Kettlebell Single Arm Row",
+   "slug": "kettlebell-single-arm-row",
+   "category": "Kettlebells",
+   "categoryId": 7,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Lats"
+   ],
+   "musclesSecondary": [
+    "Biceps"
+   ],
+   "steps": [
+    "Stand with your feet shoulder width apart, shifting one foot behind you. Hold the kettlebell in the same hand as the leg shifted backwards.",
+    "Bend forwards at the hips bringing the kettlebell to the floor while you slightly bend your knee, keeping your back straight.",
+    "Lift the kettlebell upwards towards your chest and lower - repeat."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Kettlebells-kettlebell-single-arm-row-side.mp4",
+    "/api-next/videos/male-Kettlebells-kettlebell-single-arm-row-front.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Kettlebells-kettlebell-single-arm-row-front.mp4",
+    "/api-next/videos/female-Kettlebells-kettlebell-single-arm-row-side.mp4"
+   ]
+  },
+  {
+   "sort": 4,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": "straight",
+   "exerciseId": 919,
+   "name": "Kettlebell Romanian Deadlift",
+   "slug": "kettlebell-romanian-deadlift",
+   "category": "Kettlebells",
+   "categoryId": 7,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Glutes",
+    "Gluteus Maximus",
+    "Hamstrings",
+    "Lateral Hamstrings"
+   ],
+   "musclesSecondary": [
+    "Lower back"
+   ],
+   "steps": [
+    "Stand with feet hip-width apart, holding kettlebells in front.",
+    "Hinge at hips, keeping back straight, and lower kettlebells towards ground.",
+    "Return to start position, squeezing glutes at the top."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Kettlebells-romanian-deadlift-side.mp4",
+    "/api-next/videos/male-Kettlebells-romanian-deadlift-front.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Kettlebells-romanian-deadlift-front.mp4",
+    "/api-next/videos/female-Kettlebells-romanian-deadlift-side.mp4"
+   ]
+  },
+  {
+   "sort": 5,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": "straight",
+   "exerciseId": 915,
+   "name": "Kettlebell Push Press",
+   "slug": "kettlebell-push-press",
+   "category": "Kettlebells",
+   "categoryId": 7,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Shoulders",
+    "Anterior Deltoid",
+    "Front Shoulders"
+   ],
+   "musclesSecondary": [
+    "Lateral Deltoid",
+    "Triceps"
+   ],
+   "steps": [
+    "Start with kettlebell in rack position.",
+    "Dip at knees and hips.",
+    "Explosively push kettlebell overhead, fully extending arms."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Kettlebells-kettlebell-push-press-front.mp4",
+    "/api-next/videos/male-Kettlebells-kettlebell-push-press-side.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Kettlebells-kettlebell-push-press-front.mp4",
+    "/api-next/videos/female-Kettlebells-kettlebell-push-press-side.mp4"
+   ]
+  }
+ ]
+}

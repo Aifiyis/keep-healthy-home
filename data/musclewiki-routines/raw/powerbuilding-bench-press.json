@@ -1,0 +1,153 @@
+{
+ "id": 94,
+ "slug": "powerbuilding-bench-press",
+ "name": "Powerbuilding - Bench Press Day",
+ "description": null,
+ "goal": "Get Stronger",
+ "difficultyId": 2,
+ "equipmentIds": [
+  1,
+  2,
+  4
+ ],
+ "musclesTargeted": [
+  "Triceps",
+  "Chest",
+  "Front Shoulders"
+ ],
+ "srcImage": "https://media.musclewiki.com/media/uploads/powerbuilding-bench-press.jpg",
+ "snapshot": "https://web.archive.org/web/20260309111919id_/https://musclewiki.com/workout/powerbuilding-bench-press",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "3",
+   "measure": "reps",
+   "count": "5",
+   "notes": "",
+   "block": null,
+   "exerciseId": 4,
+   "name": "Barbell Bench Press",
+   "slug": "barbell/male/chest/barbell-bench-press",
+   "category": "Barbell",
+   "categoryId": 1,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Chest"
+   ],
+   "musclesSecondary": [
+    "Triceps",
+    "Lateral Head Triceps",
+    "Medial Head Triceps"
+   ],
+   "steps": [
+    "Lay flat on the bench with your feet on the ground. With straight arms unrack the bar.",
+    "Lower the bar to your mid chest",
+    "Raise the bar until you've locked your elbows."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-barbell-bench-press-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-barbell-bench-press-side_KciuhbB.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-barbell-bench-press-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-barbell-bench-press-side.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8",
+   "notes": "",
+   "block": null,
+   "exerciseId": 211,
+   "name": "Barbell Close Grip Bench Press",
+   "slug": "barbell/male/triceps/barbell-close-grip-bench-press",
+   "category": "Barbell",
+   "categoryId": 1,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Triceps"
+   ],
+   "musclesSecondary": [
+    "Chest"
+   ],
+   "steps": [
+    "Lay flat on the bench with your feet on the ground. With a narrow grip on the bar, straighten your arms",
+    "Lower the bar to your lower-mid chest",
+    "Slowly raise the bar until you've locked your elbows."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-close-grip-bench-press-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-close-grip-bench-press-front.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-close-grip-bench-press-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-close-grip-bench-press-side.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "3",
+   "measure": "reps",
+   "count": "12",
+   "notes": "",
+   "block": null,
+   "exerciseId": 376,
+   "name": "Dumbbell Bayesian Lateral Raise",
+   "slug": "dumbbells/male/shoulders/dumbbell-bayesian-lateral-raise",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Shoulders",
+    "Lateral Deltoid",
+    "Front Shoulders"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Lay on an incline bench and let your arms freely.",
+    "Lateral raise your arms straight out to the side until your arms are about parallel with the ground."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-bayesian-lateral-raise-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-bayesian-lateral-raise-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-dumbbell-bayesian-lateral-raise-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-dumbbell-bayesian-lateral-raise-side.mp4"
+   ]
+  },
+  {
+   "sort": 4,
+   "sets": "2",
+   "measure": "reps",
+   "count": "12",
+   "notes": "",
+   "block": null,
+   "exerciseId": 1507,
+   "name": "Machine Pec Fly",
+   "slug": "machine/male/chest/machine-pec-fly",
+   "category": "Machine",
+   "categoryId": 4,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Chest"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Adjust seat height so handles align with chest. Sit and grip handles with elbows slightly bent.",
+    "Slowly bring handles together in front, keeping tension. Focus on squeezing chest muscles.",
+    "Return handles to starting position with controlled motion. Keep chest up throughout. Repeat for reps."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Machine-machine-pec-fly-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Machine-machine-pec-fly-front.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Machine-machine-pec-fly-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Machine-machine-pec-fly-side.mp4"
+   ]
+  }
+ ]
+}

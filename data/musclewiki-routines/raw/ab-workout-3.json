@@ -1,0 +1,84 @@
+{
+ "id": 59,
+ "slug": "ab-workout-3",
+ "name": "Ab Workout 3",
+ "description": null,
+ "goal": "Gain Muscle",
+ "difficultyId": 2,
+ "equipmentIds": [
+  2,
+  3
+ ],
+ "musclesTargeted": [
+  "Abdominals"
+ ],
+ "srcImage": "https://media.musclewiki.com/media/uploads/ab_workout_3.jpg",
+ "snapshot": "https://web.archive.org/web/20260211191742id_/https://musclewiki.com/workout/ab-workout-3",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "3",
+   "measure": "reps",
+   "count": "15",
+   "notes": "",
+   "block": null,
+   "exerciseId": 37,
+   "name": "Laying Leg Raises",
+   "slug": "bodyweight/male/abdominals/laying-leg-raises",
+   "category": "Bodyweight",
+   "categoryId": 3,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Abdominals"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Lay on your back with your arms palms down on either side.",
+    "Keep your legs together and as straight as possible.",
+    "Slowly raise your legs to a 90° angle, pause at this position, or as high as you can reach your legs, and then slowly lower your legs back down.",
+    "Duration of these movements should be slow so that you do not utilize momentum, enabling you to get the most out of the exercise."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-laying-leg-raises-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-laying-leg-raises-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Bodyweight-laying-leg-raises-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Bodyweight-laying-leg-raises-side.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "3",
+   "measure": "reps",
+   "count": "15",
+   "notes": "15 each side",
+   "block": null,
+   "exerciseId": 289,
+   "name": "Dumbbell Russian Twist",
+   "slug": "dumbbells/male/abdominals/dumbbell-russian-twist",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Obliques"
+   ],
+   "musclesSecondary": [
+    "Abdominals"
+   ],
+   "steps": [
+    "Sit on the floor and flex your knees and hips to a 90 degree angle.",
+    "Your feet should be hovering off the ground. (If that's too hard start with heels on the floor)",
+    "Rotate your upper spine to engage your obliques."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-russian-twist-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-russian-twist-front.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-russian-twist-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Dumbbells-dumbbell-russian-twist-front.mp4"
+   ]
+  }
+ ]
+}

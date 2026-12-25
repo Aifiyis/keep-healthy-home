@@ -1,0 +1,153 @@
+{
+ "id": 92,
+ "slug": "lose-weight-at-home-workout-3",
+ "name": "Lose Weight From Home - Day 3",
+ "description": null,
+ "goal": "Lose Body Fat",
+ "difficultyId": 1,
+ "equipmentIds": [
+  3
+ ],
+ "musclesTargeted": [
+  "Abdominals",
+  "Lats"
+ ],
+ "srcImage": "https://media.musclewiki.com/media/uploads/at-home-weight-loss-3.jpg",
+ "snapshot": "https://web.archive.org/web/20260120032914id_/https://musclewiki.com/workout/lose-weight-at-home-workout-3",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10",
+   "notes": "Do these first three exercises back to back. Then take 40 sec - 1 min of rest in between rounds.",
+   "block": null,
+   "exerciseId": 1565,
+   "name": "Bodyweight Standing Inverted Row",
+   "slug": "bodyweight/male/traps-middle/bodyweight-standing-inverted-row",
+   "category": "Bodyweight",
+   "categoryId": 3,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Traps (mid-back)",
+    "Lats"
+   ],
+   "musclesSecondary": [
+    "Biceps"
+   ],
+   "steps": [
+    "Grab a door frame or a rack and place your feet near the frame.",
+    "Start with your elbows extended, row your body towards your hands.",
+    "Return to the starting position, your arms fully extended. Repeat."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-bodyweight-standing-inverted-row-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-bodyweight-standing-inverted-row-front.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Bodyweight-bodyweight-standing-inverted-row-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Bodyweight-bodyweight-standing-inverted-row-side.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "3",
+   "measure": "reps",
+   "count": "20",
+   "notes": "",
+   "block": null,
+   "exerciseId": 1118,
+   "name": "Cardio Skater",
+   "slug": "cardio/male/glutes/cardio-skater",
+   "category": "Cardio",
+   "categoryId": 27,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Glutes"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Stand, balance on right foot, left foot behind, slightly bent knees.",
+    "Jump to left, landing on left foot, right foot behind, swinging arms.",
+    "Continue leaping side-to-side, maintaining balance and speed, like a speed skater."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Cardio-cardio-skater-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Cardio-cardio-skater-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Cardio-cardio-skater-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Cardio-cardio-skater-front.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "3",
+   "measure": "reps",
+   "count": "30",
+   "notes": "",
+   "block": null,
+   "exerciseId": 866,
+   "name": "Bicycle Crunch",
+   "slug": "bodyweight/male/abdominals/bicycle-crunch",
+   "category": "Bodyweight",
+   "categoryId": 3,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Abdominals",
+    "Lower Abdominals",
+    "Upper Abdominals"
+   ],
+   "musclesSecondary": [
+    "Abdominals"
+   ],
+   "steps": [
+    "Lie on your back.",
+    "Bend knees, hands behind head.",
+    "Twist torso, touch elbow to opposite knee. Repeat."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-bicycle-crunch-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-bicycle-crunch-front.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Bodyweight-bicycle-crunch-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Bodyweight-bicycle-crunch-side.mp4"
+   ]
+  },
+  {
+   "sort": 4,
+   "sets": "3",
+   "measure": "duration",
+   "count": "30",
+   "notes": "30 seconds of rest between sets.",
+   "block": null,
+   "exerciseId": 1099,
+   "name": "Cardio In And Out Forward",
+   "slug": "cardio/male/abdominals/cardio-in-and-out-forward",
+   "category": "Cardio",
+   "categoryId": 27,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Abdominals",
+    "Lower Abdominals",
+    "Glutes",
+    "Quads",
+    "Rectus Femoris"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Bring one leg forward and then the other.",
+    "Bring the original leg backwards and then the other."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Cardio-cardio-in-and-out-forward-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Cardio-cardio-in-and-out-forward-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Cardio-cardio-in-and-out-forward-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Cardio-cardio-in-and-out-forward-side.mp4"
+   ]
+  }
+ ]
+}

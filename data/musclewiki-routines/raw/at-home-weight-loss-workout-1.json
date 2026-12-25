@@ -1,0 +1,159 @@
+{
+ "id": 90,
+ "slug": "at-home-weight-loss-workout-1",
+ "name": "Lose Weight From Home - Day 1",
+ "description": null,
+ "goal": "Lose Body Fat",
+ "difficultyId": 1,
+ "equipmentIds": [
+  3
+ ],
+ "musclesTargeted": [
+  "Lower back",
+  "Abdominals",
+  "Glutes",
+  "Quads",
+  "Chest",
+  "Obliques"
+ ],
+ "srcImage": "https://media.musclewiki.com/media/uploads/at-home-lose-weight-day-1.jpg",
+ "snapshot": "https://web.archive.org/web/20260308181011id_/https://musclewiki.com/workout/at-home-weight-loss-workout-1",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10",
+   "notes": "Do the first three exercises back to back. Take 1 minute break between rounds.",
+   "block": null,
+   "exerciseId": 192,
+   "name": "Bodyweight Squat",
+   "slug": "bodyweight/male/glutes/bodyweight-squat",
+   "category": "Bodyweight",
+   "categoryId": 3,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Glutes",
+    "Quads"
+   ],
+   "musclesSecondary": [
+    "Groin"
+   ],
+   "steps": [
+    "Stand with your feet shoulder width apart.",
+    "flex your knees and hips and sit back into the squat while lowering your body",
+    "Continue down to full depth",
+    "Return to starting position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-bodyweight-squat-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-bodyweight-squat-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Bodyweight-bodyweight-squat-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Bodyweight-bodyweight-squat-side.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": null,
+   "exerciseId": 1182,
+   "name": "Bodyweight Box Assisted Dips",
+   "slug": "bodyweight/male/triceps/bodyweight-box-assisted-dips",
+   "category": "Bodyweight",
+   "categoryId": 3,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Triceps"
+   ],
+   "musclesSecondary": [
+    "Chest"
+   ],
+   "steps": [
+    "Grip the edge of the boxes with your hands, Keep your feet together and legs straight.",
+    "Lower your body straight down.",
+    "Slowly press back up to the starting point.",
+    "TIP: Make this harder by raising your feet off the floor and adding weight."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-bodyweight-box-assisted-dips-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-bodyweight-box-assisted-dips-front.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Bodyweight-bodyweight-box-assisted-dips-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Bodyweight-bodyweight-box-assisted-dips-side.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "3",
+   "measure": "duration",
+   "count": "15",
+   "notes": "",
+   "block": null,
+   "exerciseId": 325,
+   "name": "Elbow Side Plank",
+   "slug": "bodyweight/male/obliques/elbow-side-plank",
+   "category": "Bodyweight",
+   "categoryId": 3,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Obliques"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Press your elbow into the floor.",
+    "Pick your hips up off the ground and maintain this position for the allotted amount of time.",
+    "Make sure you don't let your chest fall forward or backward."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-bodyweight-elbow-side-plank-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-bodyweight-elbow-side-plank-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-bodyweight-elbow-side-plank-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-bodyweight-elbow-side-plank-side.mp4"
+   ]
+  },
+  {
+   "sort": 4,
+   "sets": "2",
+   "measure": "reps",
+   "count": "15",
+   "notes": "",
+   "block": null,
+   "exerciseId": 475,
+   "name": "Burpee",
+   "slug": "bodyweight/male/abdominals/burpee",
+   "category": "Bodyweight",
+   "categoryId": 3,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Abdominals",
+    "Chest"
+   ],
+   "musclesSecondary": [
+    "Quads"
+   ],
+   "steps": [
+    "Start standing with your feet hip-width apart. Lower your body into a squat position, placing your hands on the ground in front of you.",
+    "Quickly jump your feet back into a plank position, keeping your body in a straight line from your head to your toes.",
+    "Perform a push-up, keeping your core tight and your elbows close to your body.",
+    "Jump your feet back towards your hands, and then jump up into the air, reaching your arms overhead.",
+    "Land softly and immediately lower your body back into the squat position to repeat the movement."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-bodyweight-burpee-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-bodyweight-burpee-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-bodyweight-burpee-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-bodyweight-burpee-side.mp4"
+   ]
+  }
+ ]
+}

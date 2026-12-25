@@ -1,0 +1,113 @@
+{
+ "id": 29,
+ "slug": "advanced-tricep-workout",
+ "name": "Advanced Tricep Workout",
+ "description": null,
+ "goal": "Gain Muscle",
+ "difficultyId": 3,
+ "equipmentIds": [
+  2,
+  9
+ ],
+ "musclesTargeted": [
+  "Triceps",
+  "Long Head Tricep",
+  "Lateral Head Triceps",
+  "Medial Head Triceps"
+ ],
+ "srcImage": "https://media.musclewiki.com/media/uploads/adv_tri.jpg",
+ "snapshot": "https://web.archive.org/web/20251111011526id_/https://musclewiki.com/workout/advanced-tricep-workout",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "2",
+   "measure": "reps",
+   "count": "4-8",
+   "notes": "",
+   "block": null,
+   "exerciseId": 415,
+   "name": "Dumbbell Rolling Tricep Extension",
+   "slug": "dumbbells/male/triceps/dumbbell-rolling-tricep-extension",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Advanced",
+   "musclesPrimary": [
+    "Triceps"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Lay flat on a bench with two dumbbells pointed toward the ceiling.",
+    "Break at the elbows until your forearms touch your biceps, then flex at the shoulder joint bringing your upper arms to the sides of your head.",
+    "Bring your elbows back up until they are pointed at the ceiling, then extend your elbows."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-rolling-tricep-extension-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-rolling-tricep-extension-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-dumbbell-rolling-tricep-extension-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-dumbbell-rolling-tricep-extension-side.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "2",
+   "measure": "reps",
+   "count": "8-12",
+   "notes": "",
+   "block": null,
+   "exerciseId": 520,
+   "name": "Band Rapunzel Pushdown",
+   "slug": "band/male/triceps/band-rapunzel-pushdown",
+   "category": "Band",
+   "categoryId": 10,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Triceps"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Anchor the band to a high point and face away. Hold the band with both hands, placing your hands shoulder-width apart and keeping your elbows close to your body.",
+    "Slowly extend your arms downward, keeping your elbows close to your body. Push the band down as far as you can, feeling the contraction in your triceps."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-band-rapunzel-pushdown-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-band-rapunzel-pushdown-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-band-rapunzel-pushdown-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-band-rapunzel-pushdown-side.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "2",
+   "measure": "reps",
+   "count": "8-12",
+   "notes": "",
+   "block": null,
+   "exerciseId": 272,
+   "name": "Band Pushdown",
+   "slug": "band/male/triceps/band-pushdown",
+   "category": "Band",
+   "categoryId": 10,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Triceps"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Place the band just above eye level. Take a few steps away until the band is taut.",
+    "Push your hips back slightly. Extend and flex at the elbows."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-band-pushdown-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-band-pushdown-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-band-pushdown-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-band-pushdown-side.mp4"
+   ]
+  }
+ ]
+}

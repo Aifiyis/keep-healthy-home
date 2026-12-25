@@ -1,0 +1,185 @@
+{
+ "id": 8,
+ "slug": "beginner-bodyweight-workout",
+ "name": "Beginner Bodyweight Workout",
+ "description": "All bodyweight exercises. Great for at home.",
+ "goal": "Gain Muscle",
+ "difficultyId": 1,
+ "equipmentIds": [
+  3
+ ],
+ "musclesTargeted": [
+  "Lower back",
+  "Abdominals",
+  "Glutes",
+  "Quads",
+  "Chest"
+ ],
+ "srcImage": "https://media.musclewiki.com/media/uploads/beginner_bw.jpg",
+ "snapshot": "https://web.archive.org/web/20251115130519id_/https://musclewiki.com/workout/beginner-bodyweight-workout",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "3",
+   "measure": "reps",
+   "count": "6-10",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 373,
+   "name": "Bodyweight Reverse Lunge",
+   "slug": "bodyweight/male/hamstrings/bodyweight-reverse-lunge",
+   "category": "Bodyweight",
+   "categoryId": 3,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Glutes",
+    "Quads"
+   ],
+   "musclesSecondary": [
+    "Glutes",
+    "Quads"
+   ],
+   "steps": [
+    "Take a big step backwards with your left leg, lowering your body until your left thigh is parallel to the ground and your right knee is bent at a 90-degree angle.",
+    "Push through your right heel to return to standing, bringing your left leg back to starting position.",
+    "Repeat the movement on the other side, stepping backwards with your right leg and lowering your body until your right thigh is parallel to the ground and your left knee is bent at a 90-degree angle."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-bodyweight-reverse-lunge-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-bodyweight-reverse-lunge-front.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Bodyweight-bodyweight-reverse-lunge-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Bodyweight-bodyweight-reverse-lunge-side.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "3",
+   "measure": "duration",
+   "count": "30-45",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 204,
+   "name": "Forearm Plank",
+   "slug": "bodyweight/male/abdominals/forearm-plank",
+   "category": "Bodyweight",
+   "categoryId": 3,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Abdominals"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Place forearms on the ground with your elbows bent at a 90° angle aligned beneath your shoulders, with your arms parallel at shoulder-width.",
+    "Your feet should be together, with only your toes touching the floor.",
+    "Lift your belly off the floor and form a straight line from your heels to the crown of your head and hold."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-bodyweight-forearm-plank-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-bodyweight-forearm-plank-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-bodyweight-forearm-plank-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-bodyweight-forearm-plank-side.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "3",
+   "measure": "reps",
+   "count": "6-10",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 187,
+   "name": "Decline Push Up",
+   "slug": "bodyweight/male/triceps/decline-push-up",
+   "category": "Bodyweight",
+   "categoryId": 3,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Chest"
+   ],
+   "musclesSecondary": [
+    "Triceps"
+   ],
+   "steps": [
+    "Use a bench to elevate your feet.",
+    "Put your hands slightly wider than shoulder-width.",
+    "Slowly lower your body until your chest almost touches the ground",
+    "Raise your body until you almost lock your elbows."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-decline-push-up-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-decline-push-up-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Bodyweight-decline-push-up-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Bodyweight-decline-push-up-side.mp4"
+   ]
+  },
+  {
+   "sort": 4,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8-12",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 195,
+   "name": "Supermans",
+   "slug": "bodyweight/male/lowerback/supermans",
+   "category": "Bodyweight",
+   "categoryId": 3,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Lower back"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Lie face down on the floor with your arms fully extended in front of you.",
+    "Simultaneously raise your arms, legs and chest off of the floor and hold the position.",
+    "Slowly lower your arms, legs and chest back to the starting position. Repeat."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-supermans-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-supermans-front.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Bodyweight-supermans-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Bodyweight-supermans-side.mp4"
+   ]
+  },
+  {
+   "sort": 4,
+   "sets": "3",
+   "measure": "reps",
+   "count": "12-15",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 29,
+   "name": "Glute Bridge",
+   "slug": "bodyweight/male/glutes/glute-bridge",
+   "category": "Bodyweight",
+   "categoryId": 3,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Glutes"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Lie down with your knees bent and your feet flat on the floor.",
+    "Push your hips up so that your butt is elevated and your back straight.",
+    "Tense your glutes and raise your hips towards the ceiling.",
+    "Once you are at the highest point you can manage, hold the position for a few seconds, and then slowly return to the starting position"
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-glute-bridge-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-glute-bridge-front.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Bodyweight-glute-bridge-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Bodyweight-glute-bridge-front.mp4"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "id": 66,
+ "slug": "legs-for-advanced-lifters",
+ "name": "Legs For Advanced Lifters",
+ "description": null,
+ "goal": "Gain Muscle",
+ "difficultyId": 3,
+ "equipmentIds": [
+  4
+ ],
+ "musclesTargeted": [
+  "Abdominals"
+ ],
+ "srcImage": "/api-next/images/advanced-legs.jpg",
+ "snapshot": "https://web.archive.org/web/20261225183304id_/https://musclewiki.com/workout/legs-for-advanced-lifters",
+ "exercises": []
+}

@@ -1,0 +1,111 @@
+{
+ "id": 58,
+ "slug": "ab-workout-2",
+ "name": "Ab Workout 2",
+ "description": null,
+ "goal": "Gain Muscle",
+ "difficultyId": 2,
+ "equipmentIds": [
+  3,
+  9
+ ],
+ "musclesTargeted": [
+  "Abdominals"
+ ],
+ "srcImage": "https://media.musclewiki.com/media/uploads/ab_workout_2.jpg",
+ "snapshot": "https://web.archive.org/web/20251215060417id_/https://musclewiki.com/workout/ab-workout-2",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": null,
+   "exerciseId": 1003,
+   "name": "Cable Rope Kneeling Oblique Crunch",
+   "slug": "cables/male/abdominals/cable-rope-kneeling-oblique-crunch",
+   "category": "Cables",
+   "categoryId": 9,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Abdominals"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Use a rope attachment and set the cable all the way to the top.",
+    "Walk a few steps forward then fall into a kneeling position.",
+    "Push your hips back and flex your abs, then push hips forward until in the starting position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-rope-kneeling-oblique-crunch-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-rope-kneeling-oblique-crunch-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Cables-cable-rope-kneeling-oblique-crunch-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Cables-cable-rope-kneeling-oblique-crunch-front.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "3",
+   "measure": "reps",
+   "count": "12",
+   "notes": "",
+   "block": null,
+   "exerciseId": 249,
+   "name": "Cable Row Bar Kneeling Crunch",
+   "slug": "cables/male/abdominals/cable-row-bar-kneeling-crunch",
+   "category": "Cables",
+   "categoryId": 9,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Abdominals"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Use a double handle attachment and set the cable all the way to the top.",
+    "Walk a few steps forward then fall into a kneeling position.",
+    "Push your hips back and flex your abs, then push hips forward until in the starting position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-kneeling-crunch-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-kneeling-crunch-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Cables-cable-kneeling-crunch-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Cables-cable-kneeling-crunch-side.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "2",
+   "measure": "duration",
+   "count": "30",
+   "notes": "",
+   "block": null,
+   "exerciseId": 327,
+   "name": "Hand Plank",
+   "slug": "bodyweight/male/abdominals/hand-plank",
+   "category": "Bodyweight",
+   "categoryId": 3,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Abdominals"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Start in a kneeling position with your hands planted on the ground.",
+    "Pick your knees up off the ground. Hold in this position with a flat back."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-bodyweight-hand-plank-side_GnZ2NZh.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-bodyweight-hand-plank-front_ZnMlFBF.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-bodyweight-hand-plank-side_PurCsSV.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-bodyweight-hand-plank-front_SFgElyI.mp4"
+   ]
+  }
+ ]
+}

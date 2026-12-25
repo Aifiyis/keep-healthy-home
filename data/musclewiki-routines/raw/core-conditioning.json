@@ -1,0 +1,144 @@
+{
+ "id": 56,
+ "slug": "core-conditioning",
+ "name": "Core Conditioning",
+ "description": null,
+ "goal": "Gain Muscle",
+ "difficultyId": 1,
+ "equipmentIds": [
+  2,
+  3
+ ],
+ "musclesTargeted": [
+  "Abdominals"
+ ],
+ "srcImage": "https://media.musclewiki.com/media/uploads/core_conditioning.jpg",
+ "snapshot": "https://web.archive.org/web/20260219070716id_/https://musclewiki.com/workout/core-conditioning",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": null,
+   "exerciseId": 873,
+   "name": "Situp",
+   "slug": "bodyweight/male/abdominals/bodyweight-situp",
+   "category": "Bodyweight",
+   "categoryId": 3,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Upper Abdominals"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Lie flat, knees bent.",
+    "Lift upper body.",
+    "Lower back down"
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-situp-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-situp-front.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Bodyweight-situp-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Bodyweight-situp-side.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "2",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": null,
+   "exerciseId": 37,
+   "name": "Laying Leg Raises",
+   "slug": "bodyweight/male/abdominals/laying-leg-raises",
+   "category": "Bodyweight",
+   "categoryId": 3,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Abdominals"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Lay on your back with your arms palms down on either side.",
+    "Keep your legs together and as straight as possible.",
+    "Slowly raise your legs to a 90° angle, pause at this position, or as high as you can reach your legs, and then slowly lower your legs back down.",
+    "Duration of these movements should be slow so that you do not utilize momentum, enabling you to get the most out of the exercise."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-laying-leg-raises-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-laying-leg-raises-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Bodyweight-laying-leg-raises-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Bodyweight-laying-leg-raises-side.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "3",
+   "measure": "duration",
+   "count": "20",
+   "notes": "",
+   "block": null,
+   "exerciseId": 325,
+   "name": "Elbow Side Plank",
+   "slug": "bodyweight/male/obliques/elbow-side-plank",
+   "category": "Bodyweight",
+   "categoryId": 3,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Obliques"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Press your elbow into the floor.",
+    "Pick your hips up off the ground and maintain this position for the allotted amount of time.",
+    "Make sure you don't let your chest fall forward or backward."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-bodyweight-elbow-side-plank-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-bodyweight-elbow-side-plank-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-bodyweight-elbow-side-plank-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-bodyweight-elbow-side-plank-side.mp4"
+   ]
+  },
+  {
+   "sort": 4,
+   "sets": "2",
+   "measure": "reps",
+   "count": "12",
+   "notes": "",
+   "block": null,
+   "exerciseId": 575,
+   "name": "Dumbbell Side Bend",
+   "slug": "dumbbells/male/obliques/dumbbell-side-bend",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Obliques"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Stand with feet hip-width apart and place your right hand on the right hip.",
+    "Hold a dumbbell with the left hand. Bend at the hips to the side.",
+    "Make sure you don't start to lean forward to try and force a longer range of motion."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-side-bend-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-side-bend-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-dumbbell-side-bend-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-dumbbell-side-bend-side.mp4"
+   ]
+  }
+ ]
+}

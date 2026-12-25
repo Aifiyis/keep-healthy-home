@@ -1,0 +1,103 @@
+{
+ "id": null,
+ "slug": "30-minute-bodybuilder-workout-1",
+ "name": "30 Minute Bodybuilder Workout 1",
+ "description": null,
+ "goal": "Gain Muscle",
+ "difficultyId": 1,
+ "equipmentIds": [],
+ "musclesTargeted": [
+  "Chest",
+  "Glutes",
+  "Lats"
+ ],
+ "srcImage": null,
+ "snapshot": null,
+ "reconstructedFrom": "https://musclewiki.com/routine/30-minute-beginner-bodybuilder",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "2",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": null,
+   "exerciseId": null,
+   "name": "Dumbbell Goblet Squat",
+   "slug": "dumbbell-goblet-squat",
+   "category": "Dumbbells",
+   "categoryId": null,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Glutes"
+   ],
+   "musclesSecondary": [],
+   "steps": [],
+   "maleVideos": [],
+   "femaleVideos": []
+  },
+  {
+   "sort": 2,
+   "sets": "2",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": null,
+   "exerciseId": null,
+   "name": "Dumbbell Single Arm Row",
+   "slug": "dumbbell-single-arm-row",
+   "category": "Dumbbells",
+   "categoryId": null,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Lats"
+   ],
+   "musclesSecondary": [],
+   "steps": [],
+   "maleVideos": [],
+   "femaleVideos": []
+  },
+  {
+   "sort": 3,
+   "sets": "2",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": null,
+   "exerciseId": null,
+   "name": "Dumbbell Romanian Deadlift",
+   "slug": "dumbbell-romanian-deadlift",
+   "category": "Dumbbells",
+   "categoryId": null,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Glutes"
+   ],
+   "musclesSecondary": [],
+   "steps": [],
+   "maleVideos": [],
+   "femaleVideos": []
+  },
+  {
+   "sort": 4,
+   "sets": "2",
+   "measure": "reps",
+   "count": "12",
+   "notes": "",
+   "block": null,
+   "exerciseId": null,
+   "name": "Push Up",
+   "slug": "push-up",
+   "category": "Bodyweight",
+   "categoryId": null,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Chest"
+   ],
+   "musclesSecondary": [],
+   "steps": [],
+   "maleVideos": [],
+   "femaleVideos": []
+  }
+ ]
+}

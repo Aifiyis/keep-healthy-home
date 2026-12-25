@@ -1,0 +1,49 @@
+{
+ "id": 52,
+ "slug": "Advanced-Science-Based-Chest-Workout-2",
+ "name": "Advanced Science-Based Chest Workout - 2",
+ "description": "",
+ "goal": "Gain Muscle",
+ "difficultyId": 3,
+ "equipmentIds": [
+  9
+ ],
+ "musclesTargeted": [
+  "Chest"
+ ],
+ "srcImage": "/api-next/images/Advanced-Science-Based-Chest-Workout-2.png",
+ "snapshot": "https://web.archive.org/web/20261225182625/https://musclewiki.com/routine/advanced-science-based-chest-routine",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "3",
+   "measure": "reps",
+   "count": "12",
+   "notes": "",
+   "block": "straight",
+   "exerciseId": 216,
+   "name": "Cable Pec Fly",
+   "slug": "cable-pec-fly",
+   "category": "Cables",
+   "categoryId": 9,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Chest"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Set the cable pin at shoulder height or just above.",
+    "Bring both of the handles to your chest and make sure you are in the center of the cable crossover.",
+    "Walk a few steps forward. Then press the weight forward. From there, your shoulders should horizontally abduct and adduct while your elbows stay in a fixed position."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-cable-pec-fly-front.mp4",
+    "/api-next/videos/male-cable-pec-fly-side.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-cable-pec-fly-front.mp4",
+    "/api-next/videos/female-cable-pec-fly-side.mp4"
+   ]
+  }
+ ]
+}

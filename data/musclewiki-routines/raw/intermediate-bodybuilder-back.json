@@ -1,0 +1,150 @@
+{
+ "id": 75,
+ "slug": "intermediate-bodybuilder-back",
+ "name": "Intermediate Bodybuilder - Back",
+ "description": null,
+ "goal": "Gain Muscle",
+ "difficultyId": 2,
+ "equipmentIds": [
+  3,
+  9
+ ],
+ "musclesTargeted": [
+  "Biceps",
+  "Traps (mid-back)",
+  "Lats",
+  "Traps"
+ ],
+ "srcImage": "https://media.musclewiki.com/media/uploads/intermedaite-bb-back.jpg",
+ "snapshot": "https://web.archive.org/web/20260308173036id_/https://musclewiki.com/workout/intermediate-bodybuilder-back",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "4",
+   "measure": "reps",
+   "count": "8",
+   "notes": "",
+   "block": null,
+   "exerciseId": 184,
+   "name": "Chin Ups",
+   "slug": "bodyweight/male/biceps/chin-ups",
+   "category": "Bodyweight",
+   "categoryId": 3,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Lats"
+   ],
+   "musclesSecondary": [
+    "Biceps"
+   ],
+   "steps": [
+    "Grab the bar shoulder width apart with a supinated grip (palms facing you)",
+    "With your body hanging and arms fully extended, pull yourself up until your chin is past the bar.",
+    "Slowly return to starting position. Repeat."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-bodyweight-chinup-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-bodyweight-chinup-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-bodyweight-chinup-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-bodyweight-chinup-side.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "4",
+   "measure": "reps",
+   "count": "15",
+   "notes": "",
+   "block": null,
+   "exerciseId": 22,
+   "name": "Cable Rope Face Pulls",
+   "slug": "cables/male/shoulders/machine-face-pulls",
+   "category": "Cables",
+   "categoryId": 9,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Shoulders",
+    "Posterior Deltoid",
+    "Rear Shoulders"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Facing the pulley, pull the weight towards you while keeping your arms parallel to the ground.",
+    "Pull your hands back to both sides of your head and hold the position.",
+    "Slowly return weight to starting position. Repeat."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Machine-machine-face-pulls-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Machine-machine-face-pulls-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Machine-machine-face-pulls-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Machine-machine-face-pulls-front.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": null,
+   "exerciseId": 235,
+   "name": "Cable 30 Degree Shrug",
+   "slug": "cables/male/traps/cable-30-degree-shrug",
+   "category": "Cables",
+   "categoryId": 9,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Traps"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Use a handle attachment on both sides of crossover. With cable attachment set all the way to the bottom.",
+    "Grab both handles and make sure you are centered in the machine. Let your arms hang freely.",
+    "Pull your shoulder blades up and in towards your ears. Let your shoulder blades depress back to the starting position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-30-degree-shrug-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-30-degree-shrug-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Cables-cable-30-degree-shrug-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Cables-cable-30-degree-shrug-front.mp4"
+   ]
+  },
+  {
+   "sort": 4,
+   "sets": "2",
+   "measure": "reps",
+   "count": "8",
+   "notes": "",
+   "block": null,
+   "exerciseId": 1049,
+   "name": "Cable Bayesian Curl",
+   "slug": "cables/male/biceps/cable-bilateral-bayesian-curl",
+   "category": "Cables",
+   "categoryId": 9,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Biceps"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Use a handle attachment. The cable should be set all the way to the bottom of the machine.",
+    "Face away from the cable machine.",
+    "Stagger your stance so you have a better base of support. Face your palm forward. Flex at the elbow and extend."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-bilateral-bayesian-curl-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-bilateral-bayesian-curl-front.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Cables-cable-bilateral-bayesian-curl-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Cables-cable-bilateral-bayesian-curl-front.mp4"
+   ]
+  }
+ ]
+}

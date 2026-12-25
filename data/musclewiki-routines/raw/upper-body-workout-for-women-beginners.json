@@ -1,0 +1,161 @@
+{
+ "id": 38,
+ "slug": "upper-body-workout-for-women-beginners",
+ "name": "Upper Body for Women (Beginners)",
+ "description": null,
+ "goal": "Gain Muscle",
+ "difficultyId": 1,
+ "equipmentIds": [
+  2,
+  9,
+  10
+ ],
+ "musclesTargeted": [
+  "Lats",
+  "Shoulders",
+  "Chest"
+ ],
+ "srcImage": "/api-next/images/womanupperworkout.jpg",
+ "snapshot": "https://web.archive.org/web/20261216214357id_/https://musclewiki.com/workout/upper-body-workout-for-women-beginners",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "4",
+   "measure": "reps",
+   "count": "12",
+   "notes": "",
+   "block": "superset",
+   "exerciseId": 232,
+   "name": "Cable Lat Prayer",
+   "slug": "cable-lat-prayer",
+   "category": "Cables",
+   "categoryId": 9,
+   "difficulty": "Advanced",
+   "musclesPrimary": [
+    "Lats"
+   ],
+   "musclesSecondary": [
+    "Triceps",
+    "Long Head Tricep"
+   ],
+   "steps": [
+    "You can use any attachment. Cable should be set all the way to the top of the machine.",
+    "Grab your attachment and walk a few steps back. Push your butt back to where you are leaning forward. Your ears should be between your arms.",
+    "Initiate the movement with your shoulders and not your elbows. As you flex at the shoulder joint push your hips forward until your hips meet the attachment."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Cables-cable-lat-prayer-front.mp4",
+    "/api-next/videos/male-Cables-cable-lat-prayer-side.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Cables-cable-lat-prayer-front.mp4",
+    "/api-next/videos/female-Cables-cable-lat-prayer-side.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "3",
+   "measure": "reps",
+   "count": "12",
+   "notes": "",
+   "block": "superset",
+   "exerciseId": 377,
+   "name": "Dumbbell Bench Press",
+   "slug": "dumbbell-bench-press",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Chest"
+   ],
+   "musclesSecondary": [
+    "Anterior Deltoid",
+    "Triceps",
+    "Front Shoulders"
+   ],
+   "steps": [
+    "Start by lying flat on a bench with a dumbbell in each hand.",
+    "Hold the dumbbells at chest level with your palms facing forward.",
+    "Engage your core and press the dumbbells upward until your arms are fully extended."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-dumbbell-bench-press-front_y8zKZJl.mp4",
+    "/api-next/videos/male-dumbbell-bench-press-side_rqe1iTe.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-dumbbell-bench-press-front_9Asgczg.mp4",
+    "/api-next/videos/female-dumbbell-bench-press-side_5wGWrBA.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "4",
+   "measure": "reps",
+   "count": "20",
+   "notes": "",
+   "block": "superset",
+   "exerciseId": 269,
+   "name": "Band Pull Apart",
+   "slug": "band-pull-apart",
+   "category": "Band",
+   "categoryId": 10,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Shoulders",
+    "Posterior Deltoid",
+    "Rear Shoulders"
+   ],
+   "musclesSecondary": [
+    "Traps (mid-back)"
+   ],
+   "steps": [
+    "Grab the band with a shoulder width grip. Point your arms straight in front of you.",
+    "Retract your shoulder blades and shoulder joint until the band taps your chest."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Band-band-pull-apart-front.mp4",
+    "/api-next/videos/male-Band-band-pull-apart-side.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Band-band-pull-apart-front.mp4",
+    "/api-next/videos/female-Band-band-pull-apart-side.mp4"
+   ]
+  },
+  {
+   "sort": 4,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": "superset",
+   "exerciseId": 423,
+   "name": "Dumbbell Arnold Press",
+   "slug": "dumbbell-arnold-press",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Shoulders",
+    "Anterior Deltoid",
+    "Front Shoulders"
+   ],
+   "musclesSecondary": [
+    "Lateral Deltoid",
+    "Triceps"
+   ],
+   "steps": [
+    "Stand with both palms facing you.",
+    "Begin to press the dumbbells to the ceiling while rotating your palms.",
+    "When you reach elbow extension, your palms should be facing forward."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Dumbbells-dumbbell-arnold-press-front.mp4",
+    "/api-next/videos/male-Dumbbells-dumbbell-arnold-press-side.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Dumbbells-dumbbell-arnold-press-front.mp4",
+    "/api-next/videos/female-Dumbbells-dumbbell-arnold-press-side.mp4"
+   ]
+  }
+ ]
+}

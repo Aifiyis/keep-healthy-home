@@ -1,0 +1,184 @@
+{
+ "id": 106,
+ "slug": "ty-full-body-bodybuilding-beginner-day-2",
+ "name": "Coach Ty's Beginner Full Body Bodybuilding - Day 2",
+ "description": null,
+ "goal": "Gain Muscle",
+ "difficultyId": 1,
+ "equipmentIds": [
+  2
+ ],
+ "musclesTargeted": [
+  "Biceps",
+  "Hamstrings",
+  "Triceps",
+  "Quads"
+ ],
+ "srcImage": "/api-next/images/Coach_Tys_Beginner_Full_Body_Bodybuilding_-_Day_2.jpg",
+ "snapshot": "https://web.archive.org/web/20261225180607id_/https://musclewiki.com/workout/ty-full-body-bodybuilding-beginner-day-2",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": "superset",
+   "exerciseId": 11,
+   "name": "Dumbbell Goblet Squat",
+   "slug": "dumbbell-goblet-squat",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Glutes",
+    "Quads"
+   ],
+   "musclesSecondary": [
+    "Lower back"
+   ],
+   "steps": [
+    "Hold the weight tucked into your upper chest area, keeping your elbows in. Your feet should be slightly wider than shoulder width.",
+    "Sink down into the squat, keeping your elbows inside the track of your knees.",
+    "Push through your heels while keeping your chest up and return to starting position."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-dumbbell-goblet-squat-front.mp4",
+    "/api-next/videos/male-dumbbell-goblet-squat-side.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-dumbbell-goblet-squat-front.mp4",
+    "/api-next/videos/female-dumbbell-goblet-squat-side.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": "superset",
+   "exerciseId": 291,
+   "name": "Dumbbell Romanian Deadlift",
+   "slug": "dumbbell-romanian-deadlift",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Glutes",
+    "Gluteus Maximus",
+    "Hamstrings",
+    "Lateral Hamstrings"
+   ],
+   "musclesSecondary": [
+    "Lower back"
+   ],
+   "steps": [
+    "Stand with a shoulder width stance. Push your butt back while leaving your knees MOSTLY extended.",
+    "You should feel a stretch in your hamstrings. When you feel the stretch, push your hips forward to complete the rep.",
+    "Do not push your hips all the way forward. This will hyperextend your spine. Just go to a normal standing position."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Dumbbells-dumbbell-romanian-deadlift-front.mp4",
+    "/api-next/videos/male-Dumbbells-dumbbell-romanian-deadlift-side.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Dumbbells-dumbbell-romanian-deadlift-front.mp4",
+    "/api-next/videos/female-Dumbbells-dumbbell-romanian-deadlift-side.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": "superset",
+   "exerciseId": 1530,
+   "name": "Dumbbell Incline Curl",
+   "slug": "dumbbell-incline-curl",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Biceps",
+    "Long Head Bicep"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Hold the dumbbells with an underhand grip. Seated on an incline bench.",
+    "Slowly lift the dumbbell up to chest height",
+    "Return to starting position and repeat."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Dumbbells-dumbbell-incline-curl-front.mp4",
+    "/api-next/videos/male-Dumbbells-dumbbell-incline-curl-side.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Dumbbells-dumbbell-incline-curl-front.mp4",
+    "/api-next/videos/female-Dumbbells-dumbbell-incline-curl-side.mp4"
+   ]
+  },
+  {
+   "sort": 4,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": "superset",
+   "exerciseId": 285,
+   "name": "Dumbbell Skullcrusher",
+   "slug": "dumbbell-skullcrusher",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Beginner",
+   "musclesPrimary": [
+    "Triceps",
+    "Long Head Tricep"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Lay flat on the floor or a bench with your fists extended to the ceiling and a neutral grip.",
+    "Break at the elbows until your fists are by your temples. Then extend your elbows and flex your triceps at the top."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Dumbbells-dumbbell-skullcrusher-side.mp4",
+    "/api-next/videos/male-Dumbbells-dumbbell-skullcrusher-front.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Dumbbells-dumbbell-skullcrusher-side.mp4",
+    "/api-next/videos/female-Dumbbells-dumbbell-skullcrusher-front.mp4"
+   ]
+  },
+  {
+   "sort": 5,
+   "sets": "2",
+   "measure": "reps",
+   "count": "15",
+   "notes": "",
+   "block": "straight",
+   "exerciseId": 10,
+   "name": "Machine Leg Extension",
+   "slug": "machine-leg-extension",
+   "category": "Machine",
+   "categoryId": 4,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Quads"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Sit on the machine with your back against the cushion and adjust the machine you are using so that your knees are at a 90 degree angle at the starting position.",
+    "Raise the weight by extending your knees outward, then lower your leg to the starting position. Both movements should be done in a slow, controlled motion."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-machine-leg-extension-front.mp4",
+    "/api-next/videos/male-machine-leg-extension-side.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-machine-leg-extension-front.mp4",
+    "/api-next/videos/female-machine-leg-extension-side.mp4"
+   ]
+  }
+ ]
+}

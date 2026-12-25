@@ -17,6 +17,7 @@ import {
   Timer,
   TrendingUp,
   X,
+  Zap,
 } from 'lucide-react';
 import { today, initialState, type State, type Session } from './lib/training';
 import {
@@ -56,6 +57,7 @@ import { downloadBackup, exportCsv, initials, uid } from './lib/export';
 import TodayTab from './components/tabs/TodayTab';
 import type { BuilderItem } from './lib/builder';
 import PlanTab from './components/tabs/PlanTab';
+import QuickTab from './components/tabs/QuickTab';
 import MovesTab from './components/tabs/MovesTab';
 import ProgressTab from './components/tabs/ProgressTab';
 import CoursesPage from './components/tabs/CoursesPage';
@@ -67,6 +69,7 @@ import ConfirmModal from './components/modals/ConfirmModal';
 const tabs = [
   { id: 'today', label: 'Today', short: 'Today', icon: House },
   { id: 'plan', label: 'Programme', short: 'Plan', icon: Dumbbell },
+  { id: 'quick', label: 'Quick workouts', short: 'Quick', icon: Zap },
   { id: 'moves', label: 'Movement lab', short: 'Guides', icon: Activity },
   { id: 'progress', label: 'Your progress', short: 'Progress', icon: TrendingUp },
   { id: 'courses', label: 'Courses', short: 'Courses', icon: BookOpen },
@@ -870,6 +873,13 @@ function WorkoutApp() {
               onUpdateSet={updateSet}
               onCreatePlan={() => setSetupOpen(true)}
               onSavePlan={(next) => save({ ...d, plan: next })}
+            />
+          )}
+          {tab === 'quick' && (
+            <QuickTab
+              profileEquipment={d.profile?.equipment ?? []}
+              onStart={quickStart}
+              onOpenExercise={setModal}
             />
           )}
           {tab === 'moves' && (

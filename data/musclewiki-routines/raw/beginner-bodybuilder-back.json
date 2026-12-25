@@ -1,0 +1,126 @@
+{
+ "id": 13,
+ "slug": "beginner-bodybuilder-back",
+ "name": "Beginner Bodybuilder - Back",
+ "description": "Beginner bodybuilding routine for those new to the gym.",
+ "goal": "Gain Muscle",
+ "difficultyId": 1,
+ "equipmentIds": [
+  1,
+  2,
+  4,
+  9
+ ],
+ "musclesTargeted": [
+  "Biceps",
+  "Traps (mid-back)",
+  "Lower back",
+  "Lats"
+ ],
+ "srcImage": "https://media.musclewiki.com/media/uploads/BodybuildingBack.png",
+ "snapshot": "https://web.archive.org/web/20260313082705id_/https://musclewiki.com/workout/beginner-bodybuilder-back",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "4",
+   "measure": "reps",
+   "count": "8-10",
+   "notes": "Start with a warmup set at light weight to get your back warmed up.",
+   "block": null,
+   "exerciseId": 23,
+   "name": "Machine Pulldown",
+   "slug": "machine/male/lats/machine-pulldown",
+   "category": "Machine",
+   "categoryId": 4,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Lats"
+   ],
+   "musclesSecondary": [
+    "Biceps"
+   ],
+   "steps": [
+    "Grip the bar with the palms facing forward, your hands need to be spaced out at a distance wider than shoulder width.",
+    "As you have both arms extended in front of you holding the bar, bring your torso back around 30 degrees while sticking your chest out.",
+    "Pull the bar down to about chin level or a little lower in a smooth movement whilst squeezing the shoulder blades together.",
+    "After a second of squeezing, slowly raise the bar back to the starting position when your arms are fully extended."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-machine-pulldown-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-machine-pulldown-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-machine-pulldown-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-machine-pulldown-side.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8-10",
+   "notes": "",
+   "block": null,
+   "exerciseId": 24,
+   "name": "Machine Seated Cable Row",
+   "slug": "machine/male/biceps/machine-seated-cable-row",
+   "category": "Machine",
+   "categoryId": 4,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Lats"
+   ],
+   "musclesSecondary": [
+    "Biceps"
+   ],
+   "steps": [
+    "Sit with your back straight on the machine and grip the handles.",
+    "Pull the handles back using your arms. Your legs and torso should be at a 90° angle. Push out your chest.",
+    "Pull the handles towards your body until your hands are beside your abdomen."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-machine-seated-cable-row-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-machine-seated-cable-row-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-machine-seated-cable-row-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-machine-seated-cable-row-side.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "3",
+   "measure": "reps",
+   "count": "5-10",
+   "notes": "",
+   "block": null,
+   "exerciseId": 39,
+   "name": "Barbell Deadlift",
+   "slug": "barbell/male/traps-middle/barbell-deadlift",
+   "category": "Barbell",
+   "categoryId": 1,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Traps (mid-back)",
+    "Lower back"
+   ],
+   "musclesSecondary": [
+    "Glutes"
+   ],
+   "steps": [
+    "Stand with your mid-foot under the bar and grip the bar with your hands, about a shoulder width apart.",
+    "Bend your knees, then lift the bar by straightening your back. It is important to keep your back straight.",
+    "Stand to your full height and hold.",
+    "Lower the bar to the floor by bending your knees and keeping your back straight."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-deadlift-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-deadlift-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-deadlift-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Barbell-barbell-deadlift-side.mp4"
+   ]
+  }
+ ]
+}

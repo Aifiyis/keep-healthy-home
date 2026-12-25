@@ -1,0 +1,154 @@
+{
+ "id": 118,
+ "slug": "70-plus-bodybuilding-day-2",
+ "name": "70 Plus Bodybuilding - Day 2",
+ "description": null,
+ "goal": "Gain Muscle",
+ "difficultyId": 4,
+ "equipmentIds": [
+  3,
+  4
+ ],
+ "musclesTargeted": [
+  "Glutes",
+  "Hamstrings",
+  "Lats",
+  "Quads",
+  "Chest"
+ ],
+ "srcImage": "/api-next/images/70_plus_bodybuilding_day_4.jpg",
+ "snapshot": "https://web.archive.org/web/20261225180941id_/https://musclewiki.com/workout/70-plus-bodybuilding-day-2",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "3",
+   "measure": "reps",
+   "count": "10",
+   "notes": "",
+   "block": null,
+   "exerciseId": 1143,
+   "name": "Bodyweight Knee Push Ups",
+   "slug": "bodyweight-knee-push-ups",
+   "category": "Bodyweight",
+   "categoryId": 3,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Chest"
+   ],
+   "musclesSecondary": [
+    "Triceps"
+   ],
+   "steps": [
+    "Begin in a push-up position on your knees. Break at the elbow and shoulder joint.",
+    "Lower your body, keeping elbows close.",
+    "Push back up to the starting position."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Bodyweight-bodyweight-knee-push-ups-front.mp4",
+    "/api-next/videos/male-Bodyweight-bodyweight-knee-push-ups-side.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Bodyweight-bodyweight-knee-push-ups-front.mp4",
+    "/api-next/videos/female-Bodyweight-bodyweight-knee-push-ups-side.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "3",
+   "measure": "reps",
+   "count": "12",
+   "notes": "",
+   "block": null,
+   "exerciseId": 24,
+   "name": "Machine Seated Cable Row",
+   "slug": "machine-seated-cable-row",
+   "category": "Machine",
+   "categoryId": 4,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Lats"
+   ],
+   "musclesSecondary": [
+    "Biceps"
+   ],
+   "steps": [
+    "Sit with your back straight on the machine and grip the handles.",
+    "Pull the handles back using your arms. Your legs and torso should be at a 90° angle. Push out your chest.",
+    "Pull the handles towards your body until your hands are beside your abdomen."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-machine-seated-cable-row-front.mp4",
+    "/api-next/videos/male-machine-seated-cable-row-side.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-machine-seated-cable-row-front.mp4",
+    "/api-next/videos/female-machine-seated-cable-row-side.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "3",
+   "measure": "reps",
+   "count": "12",
+   "notes": "",
+   "block": null,
+   "exerciseId": 28,
+   "name": "Machine Hamstring Curl",
+   "slug": "machine-hamstring-curl",
+   "category": "Machine",
+   "categoryId": 4,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Hamstrings",
+    "Medial Hamstrings"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Lay down on the machine, placing your legs beneath the padded lever. Position your legs so that the padded lever is below your calve muscles.",
+    "Support yourself by grabbing the side handles of the machine, and slowly raise the weight with your legs, toes pointed straight.",
+    "Pause at the apex of the motion, then slowly return to starting position."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-machine-hamstring-curl-front.mp4",
+    "/api-next/videos/male-machine-hamstring-curl-side.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-machine-hamstring-curl-front.mp4",
+    "/api-next/videos/female-machine-hamstring-curl-side.mp4"
+   ]
+  },
+  {
+   "sort": 4,
+   "sets": "3",
+   "measure": "reps",
+   "count": "12",
+   "notes": "",
+   "block": null,
+   "exerciseId": 1503,
+   "name": "Machine Horizontal Leg Press",
+   "slug": "machine-horizontal-leg-press",
+   "category": "Machine",
+   "categoryId": 4,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Glutes",
+    "Quads"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Place your legs on the platform with your feet at shoulder width.",
+    "Release the weight and extend your legs fully, without locking your knees.",
+    "Lower the weight until your legs are at a 90° angle (but DO NOT allow your butt and lower back to rise off of the pad. This will put your lower back in a rounded position, which is very dangerous.)",
+    "Raise the weight back to starting position."
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-Machine-machine-horizontal-leg-press-side.mp4",
+    "/api-next/videos/male-Machine-machine-horizontal-leg-press-front.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-Machine-machine-horizontal-leg-press-side.mp4",
+    "/api-next/videos/female-Machine-machine-horizontal-leg-press-front.mp4"
+   ]
+  }
+ ]
+}

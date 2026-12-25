@@ -1,0 +1,51 @@
+{
+ "id": 49,
+ "slug": "beginner-science-based-chest-workout-1",
+ "name": "Beginner Science-Based Chest Workout - 1",
+ "description": null,
+ "goal": "Gain Muscle",
+ "difficultyId": 1,
+ "equipmentIds": [
+  2
+ ],
+ "musclesTargeted": [
+  "Chest"
+ ],
+ "srcImage": "/api-next/images/chest_workout_a.jpg",
+ "snapshot": "https://web.archive.org/web/20261225182718/https://musclewiki.com/routine/beginner-science-based-chest-routine",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8",
+   "notes": "",
+   "block": "straight",
+   "exerciseId": 384,
+   "name": "Dumbbell Decline Guillotine Bench Press",
+   "slug": "dumbbell-decline-guillotine-bench-press",
+   "category": "Dumbbells",
+   "categoryId": 2,
+   "difficulty": "Advanced",
+   "musclesPrimary": [
+    "Chest"
+   ],
+   "musclesSecondary": [
+    "Triceps"
+   ],
+   "steps": [
+    "Lie on the decline bench, grasp a pair of dumbbells and hold them at shoulder level with your palms facing forward.",
+    "Slowly lower the dumbbells to your chest, keeping your elbows flared out. As you lower the dumbbells, exhale deeply.",
+    "Once your elbows reach your chest, pause for a moment and then press them back up to the starting position"
+   ],
+   "maleVideos": [
+    "/api-next/videos/male-dumbbell-decline-guillotine-bench-press-front.mp4",
+    "/api-next/videos/male-dumbbell-decline-guillotine-bench-press-side.mp4"
+   ],
+   "femaleVideos": [
+    "/api-next/videos/female-dumbbell-decline-guillotine-bench-press-front.mp4",
+    "/api-next/videos/female-dumbbell-decline-guillotine-bench-press-side.mp4"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,215 @@
+{
+ "id": 16,
+ "slug": "intermediate-band-workout",
+ "name": "Intermediate Band Workout",
+ "description": "All band workout for intermediate trainees. Great for at home.",
+ "goal": "Gain Muscle",
+ "difficultyId": 2,
+ "equipmentIds": [
+  10
+ ],
+ "musclesTargeted": [
+  "Abdominals",
+  "Glutes",
+  "Hamstrings",
+  "Lats",
+  "Shoulders",
+  "Quads",
+  "Obliques"
+ ],
+ "srcImage": "https://media.musclewiki.com/media/uploads/int_band.jpg",
+ "snapshot": "https://web.archive.org/web/20251214095033id_/https://musclewiki.com/workout/intermediate-band-workout",
+ "exercises": [
+  {
+   "sort": 1,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8-12",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 256,
+   "name": "Band Spanish Squat",
+   "slug": "band/male/glutes/band-spanish-squat",
+   "category": "Band",
+   "categoryId": 10,
+   "difficulty": "Advanced",
+   "musclesPrimary": [
+    "Glutes",
+    "Quads"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Anchor a band to a stable point.",
+    "Place the loops of the band behind your knees.",
+    "Perform a normal squat and extend your knees against the band at the top."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Band-band-spanish-squat-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Band-band-spanish-squat-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Band-band-spanish-squat-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Band-band-spanish-squat-front.mp4"
+   ]
+  },
+  {
+   "sort": 2,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8-12",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 270,
+   "name": "Band Pullover",
+   "slug": "band/male/lats/band-pullover",
+   "category": "Band",
+   "categoryId": 10,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Lats"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Place the band just above our level. Take a few steps away until the band is taut.",
+    "Push your hips back slightly. Extend and flex at the shoulder joint."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Band-band-pullover-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Band-band-pullover-front.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Band-band-pullover-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Band-band-pullover-side.mp4"
+   ]
+  },
+  {
+   "sort": 3,
+   "sets": "3",
+   "measure": "reps",
+   "count": "12-15",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 257,
+   "name": "Band Crunch",
+   "slug": "band/male/abdominals/band-crunch",
+   "category": "Band",
+   "categoryId": 10,
+   "difficulty": "Intermediate",
+   "musclesPrimary": [
+    "Abdominals",
+    "Upper Abdominals"
+   ],
+   "musclesSecondary": [],
+   "steps": [
+    "Place the band at the highest anchor point you have available. Grab both ends of the band and fall into a kneeling position.",
+    "Push your hips back flexing at the spine.",
+    "Squeeze your abs and then extend at the hips and spine back to the starting position."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Band-band-crunch-side.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Band-band-crunch-front.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Band-band-crunch-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Band-band-crunch-side.mp4"
+   ]
+  },
+  {
+   "sort": 4,
+   "sets": "3",
+   "measure": "reps",
+   "count": "12-15",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 260,
+   "name": "Band Good Morning",
+   "slug": "band/male/lowerback/band-good-morning",
+   "category": "Band",
+   "categoryId": 10,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Glutes",
+    "Hamstrings"
+   ],
+   "musclesSecondary": [
+    "Lower back"
+   ],
+   "steps": [
+    "Anchor the band at hip level. Take a few steps away until the band is taut.",
+    "Push your hips back while keeping your back flat until you feel a stretch in your hamstrings."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-band-good-morning-front_8qJRfbm.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-band-good-morning-side_pGmFQtq.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-band-good-morning-front_DgIhZMg.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-band-good-morning-side_n0NSPRf.mp4"
+   ]
+  },
+  {
+   "sort": 5,
+   "sets": "3",
+   "measure": "reps",
+   "count": "6-10",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 254,
+   "name": "Band Wood Chopper",
+   "slug": "band/male/obliques/band-wood-chopper",
+   "category": "Band",
+   "categoryId": 10,
+   "difficulty": "Advanced",
+   "musclesPrimary": [
+    "Obliques"
+   ],
+   "musclesSecondary": [],
+   "steps": [],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Band-band-wood-chopper-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-Band-band-wood-chopper-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Band-band-wood-chopper-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-Band-band-wood-chopper-side.mp4"
+   ]
+  },
+  {
+   "sort": 6,
+   "sets": "3",
+   "measure": "reps",
+   "count": "8-12",
+   "notes": "1",
+   "block": null,
+   "exerciseId": 277,
+   "name": "Band Single Arm Overhead Press",
+   "slug": "band/male/shoulders/band-single-arm-overhead-press",
+   "category": "Band",
+   "categoryId": 10,
+   "difficulty": "Novice",
+   "musclesPrimary": [
+    "Shoulders",
+    "Lateral Deltoid",
+    "Anterior Deltoid",
+    "Triceps",
+    "Traps",
+    "Front Shoulders"
+   ],
+   "musclesSecondary": [
+    "Triceps"
+   ],
+   "steps": [
+    "Loop the band under one of your feet. The other end of the bed should be in your hand between your thumb and pointer finger.",
+    "Press the band straight up towards the ceiling. Until your elbow is fully extended."
+   ],
+   "maleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-band-single-arm-overhead-press-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/male-band-single-arm-overhead-press-side.mp4"
+   ],
+   "femaleVideos": [
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-band-single-arm-overhead-press-front.mp4",
+    "https://media.musclewiki.com/media/uploads/videos/branded/female-band-single-arm-overhead-press-side.mp4"
+   ]
+  }
+ ]
+}
