@@ -46,6 +46,8 @@ lists two titles twice as distinct records (Legs for Intermediates,
 Legs for Advanced Lifters); both Intermediates variants ship, but the
 second Advanced Lifters record (slug legs-for-advanced-lifters) is an
 empty workout on the site itself, so the catalogue ships 115 sessions.
+13 sessions had no Chinese title on the site (titleZh equalled the
+English); those were translated locally in list.json.
 
 To refresh: re-read the list pages, re-fetch detail snapshots for new or
 changed slugs, then run `node scripts/build-quick-workouts.mjs`, which

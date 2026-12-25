@@ -1904,7 +1904,7 @@ export const QUICK_WORKOUTS: QuickWorkout[] = [
  {
   "slug": "beginners-dumbbell-routine-day-1",
   "title": "Beginner's Dumbbell Routine - Day 1",
-  "titleZh": "Beginner's Dumbbell Routine - Day 1",
+  "titleZh": "新手哑铃训练 - 第1天",
   "level": "Beginner",
   "goal": "Gain Muscle",
   "description": "Full body workout for beginners using only dumbbells.",
@@ -2041,7 +2041,7 @@ export const QUICK_WORKOUTS: QuickWorkout[] = [
  {
   "slug": "intermediate-dumbbell-routine-day-1",
   "title": "Intermediate Dumbbell Routine - Day 1",
-  "titleZh": "Intermediate Dumbbell Routine - Day 1",
+  "titleZh": "中级哑铃训练 - 第1天",
   "level": "Intermediate",
   "goal": "Gain Muscle",
   "description": "All dumbbell workout for intermediate trainees.",
@@ -6594,7 +6594,7 @@ export const QUICK_WORKOUTS: QuickWorkout[] = [
  {
   "slug": "foundational-strength-training-plan-a",
   "title": "Foundational Strength Training Plan - A",
-  "titleZh": "Foundational Strength Training Plan - A",
+  "titleZh": "基础力量训练计划 - A",
   "level": "Beginner",
   "goal": "Gain Muscle",
   "description": "",
@@ -6704,7 +6704,7 @@ export const QUICK_WORKOUTS: QuickWorkout[] = [
  {
   "slug": "foundational-strength-training-plan-b",
   "title": "Foundational Strength Training Plan - B",
-  "titleZh": "Foundational Strength Training Plan - B",
+  "titleZh": "基础力量训练计划 - B",
   "level": "Beginner",
   "goal": "Get Stronger",
   "description": "",
@@ -6815,7 +6815,7 @@ export const QUICK_WORKOUTS: QuickWorkout[] = [
  {
   "slug": "beginner-strength-training-protocol-a",
   "title": "Beginner Strength Training Protocol - A",
-  "titleZh": "Beginner Strength Training Protocol - A",
+  "titleZh": "新手力量训练方案 - A",
   "level": "Beginner",
   "goal": "Get Stronger",
   "description": "",
@@ -6925,7 +6925,7 @@ export const QUICK_WORKOUTS: QuickWorkout[] = [
  {
   "slug": "beginner-barbell-strength-protocol-b",
   "title": "Beginner Barbell Strength Protocol B",
-  "titleZh": "Beginner Barbell Strength Protocol B",
+  "titleZh": "新手杠铃力量方案 B",
   "level": "Beginner",
   "goal": "Get Stronger",
   "description": "",
@@ -7036,7 +7036,7 @@ export const QUICK_WORKOUTS: QuickWorkout[] = [
  {
   "slug": "weekly-periodized-strength-program-week-1-a",
   "title": "Weekly Periodized Strength Program - Week 1 - A",
-  "titleZh": "Weekly Periodized Strength Program - Week 1 - A",
+  "titleZh": "每周周期化力量计划 - 第1周 - A",
   "level": "Intermediate",
   "goal": "Get Stronger",
   "description": "",
@@ -7146,7 +7146,7 @@ export const QUICK_WORKOUTS: QuickWorkout[] = [
  {
   "slug": "weekly-periodized-strength-program-week-1-b",
   "title": "Weekly Periodized Strength Program - Week 1 - B",
-  "titleZh": "Weekly Periodized Strength Program - Week 1 - B",
+  "titleZh": "每周周期化力量计划 - 第1周 - B",
   "level": "Intermediate",
   "goal": "Get Stronger",
   "description": "",
@@ -7287,7 +7287,7 @@ export const QUICK_WORKOUTS: QuickWorkout[] = [
  {
   "slug": "weekly-periodized-strength-program-week-1-c",
   "title": "Weekly Periodized Strength Program - Week 1 - C",
-  "titleZh": "Weekly Periodized Strength Program - Week 1 - C",
+  "titleZh": "每周周期化力量计划 - 第1周 - C",
   "level": "Intermediate",
   "goal": "Get Stronger",
   "description": "",
@@ -7397,7 +7397,7 @@ export const QUICK_WORKOUTS: QuickWorkout[] = [
  {
   "slug": "weekly-periodized-strength-program-week-2-a",
   "title": "Weekly Periodized Strength Program - Week 2 - A",
-  "titleZh": "Weekly Periodized Strength Program - Week 2 - A",
+  "titleZh": "每周周期化力量计划 - 第2周 - A",
   "level": "Intermediate",
   "goal": "Get Stronger",
   "description": "",
@@ -7508,7 +7508,7 @@ export const QUICK_WORKOUTS: QuickWorkout[] = [
  {
   "slug": "weekly-periodized-strength-program-week-2-b",
   "title": "Weekly Periodized Strength Program - Week 2 - B",
-  "titleZh": "Weekly Periodized Strength Program - Week 2 - B",
+  "titleZh": "每周周期化力量计划 - 第2周 - B",
   "level": "Intermediate",
   "goal": "Get Stronger",
   "description": "",
@@ -7648,7 +7648,7 @@ export const QUICK_WORKOUTS: QuickWorkout[] = [
  {
   "slug": "weekly-periodized-strength-program-week-2-c",
   "title": "Weekly Periodized Strength Program - Week 2 - C",
-  "titleZh": "Weekly Periodized Strength Program - Week 2 - C",
+  "titleZh": "每周周期化力量计划 - 第2周 - C",
   "level": "Intermediate",
   "goal": "Get Stronger",
   "description": "",
@@ -14346,7 +14346,7 @@ export const QUICK_WORKOUTS: QuickWorkout[] = [
  {
   "slug": "coach-ty-full-body-advanced-bodybuilding-day-1",
   "title": "Coach Ty's Advanced Full Body Bodybuilding - Day 1",
-  "titleZh": "Coach Ty's Advanced Full Body Bodybuilding - Day 1",
+  "titleZh": "Ty教练的高级全身健美—第1天",
   "level": "Advanced",
   "goal": "Gain Muscle",
   "description": "",
