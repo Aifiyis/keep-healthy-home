@@ -35,6 +35,7 @@ const session = z.object({
     )
     .max(20)
     .optional(),
+  points: num.min(0).max(100000).optional(),
 });
 export const stateSchema = z.object({
   startDate: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),

@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { exerciseCatalog, matchingExercises } from '../src/lib/exercise-catalog';
 import { EQUIPMENT, type Profile } from '../src/lib/plan';
 import zhCN from '../src/locales/zh-CN';
+import { CATEGORIES } from '../src/lib/imported-exercises';
 
 const profile = (equipment: string[], experience: Profile['experience'] = 'returning') => ({
   equipment,
@@ -34,10 +35,21 @@ describe('exercise catalogue', () => {
   });
 
   it('uses every selectable equipment item in at least two exercises', () => {
+    // Core-catalogue kit must drive the planner; categories that only exist
+    // in the imported video library (bosu ball, TRX, yoga…) are covered by
+    // that library instead and filter it / feed the manual builder.
+    const importedOnly = new Set(CATEGORIES.map((c) => c.equipmentId));
     for (const { id } of EQUIPMENT) {
       const uses = exerciseCatalog.filter((e) => e.requires?.some((group) => group.includes(id)));
-      expect(uses.length, id).toBeGreaterThanOrEqual(2);
+      if (uses.length >= 2) continue;
+      expect(importedOnly.has(id), id).toBe(true);
     }
+    // Every imported category maps to a selectable equipment option.
+    for (const category of CATEGORIES)
+      expect(
+        EQUIPMENT.some((e) => e.id === category.equipmentId),
+        category.slug,
+      ).toBe(true);
   });
 
   it('matches band, kettlebell, pull-up and cardio exercises to selected kit', () => {

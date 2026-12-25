@@ -54,6 +54,7 @@ import {
 } from './lib/sync-core';
 import { downloadBackup, exportCsv, initials, uid } from './lib/export';
 import TodayTab from './components/tabs/TodayTab';
+import type { BuilderItem } from './lib/builder';
 import PlanTab from './components/tabs/PlanTab';
 import MovesTab from './components/tabs/MovesTab';
 import ProgressTab from './components/tabs/ProgressTab';
@@ -453,6 +454,41 @@ function WorkoutApp() {
       plan.source === 'classic' ? 'Keeping your current programme' : 'Your new plan is ready',
     );
   }
+  /** Start a one-off session (generated today / hand-built) as extra exercises. */
+  function quickStart(items: BuilderItem[]) {
+    const current = snapshot.current ?? initialState();
+    if (current.draft) {
+      setError('Finish or discard the current session first.');
+      setSetupOpen(false);
+      setTab('today');
+      return;
+    }
+    save({
+      ...current,
+      draft: {
+        id: uid(),
+        date: today(),
+        type: 'TODAY',
+        week: weekOfPlan(current.plan ?? classicPlan(), current.startDate, today()),
+        startedAt: Date.now(),
+        sleep: 8,
+        backBefore: 0,
+        sets: {},
+        extra: items.slice(0, 20).map((item) => ({
+          id: uid(),
+          name: item.exercise.name.slice(0, 80),
+          sets: Array.from({ length: item.sets }, () => ({
+            kg: item.exercise.startKg ?? 0,
+            reps: item.exercise.reps[0],
+            done: false,
+          })),
+        })),
+      },
+    });
+    setSetupOpen(false);
+    setTab('today');
+    setToast('Today’s workout is ready');
+  }
   const d = data;
   const day = today();
   const plan = d?.plan ?? classicPlan();
@@ -659,7 +695,7 @@ function WorkoutApp() {
         {authModal}
       </div>
     );
-  if (!d.plan || setupOpen)
+  if ((!d.plan && !d.draft) || setupOpen)
     return (
       <Suspense
         fallback={
@@ -672,8 +708,9 @@ function WorkoutApp() {
           initialProfile={d.profile}
           hasExistingLog={!d.plan && d.sessions.length > 0}
           onComplete={(profile, next) => adoptPlan(profile, next)}
+          onQuickStart={quickStart}
           onKeepClassic={() => adoptPlan(undefined, classicPlan())}
-          onCancel={d.plan ? () => setSetupOpen(false) : undefined}
+          onCancel={d.plan || d.draft ? () => setSetupOpen(false) : undefined}
         />
       </Suspense>
     );
@@ -831,14 +868,19 @@ function WorkoutApp() {
               onStartWorkout={startWorkout}
               onOpenExercise={setModal}
               onUpdateSet={updateSet}
+              onCreatePlan={() => setSetupOpen(true)}
+              onSavePlan={(next) => save({ ...d, plan: next })}
             />
           )}
           {tab === 'moves' && (
             <MovesTab
               plan={plan}
+              data={d}
+              save={save}
               filter={filter}
               onFilterChange={setFilter}
               onOpenExercise={setModal}
+              onToast={setToast}
             />
           )}
           {tab === 'progress' && (

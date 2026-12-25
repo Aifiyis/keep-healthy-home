@@ -1,0 +1,107 @@
+{
+  "total": 1576,
+  "categories": [
+    {
+      "slug": "bodyweight",
+      "name": "Bodyweight",
+      "count": 195,
+      "file": "bodyweight.json"
+    },
+    {
+      "slug": "dumbbells",
+      "name": "Dumbbells",
+      "count": 240,
+      "file": "dumbbells.json"
+    },
+    {
+      "slug": "barbell",
+      "name": "Barbell",
+      "count": 157,
+      "file": "barbell.json"
+    },
+    {
+      "slug": "band",
+      "name": "Band",
+      "count": 61,
+      "file": "band.json"
+    },
+    {
+      "slug": "kettlebells",
+      "name": "Kettlebells",
+      "count": 139,
+      "file": "kettlebells.json"
+    },
+    {
+      "slug": "cables",
+      "name": "Cables",
+      "count": 118,
+      "file": "cables.json"
+    },
+    {
+      "slug": "machine",
+      "name": "Machine",
+      "count": 89,
+      "file": "machine.json"
+    },
+    {
+      "slug": "smith-machine",
+      "name": "Smith-Machine",
+      "count": 34,
+      "file": "smith-machine.json"
+    },
+    {
+      "slug": "cardio",
+      "name": "Cardio",
+      "count": 50,
+      "file": "cardio.json"
+    },
+    {
+      "slug": "medicine-ball",
+      "name": "Medicine-Ball",
+      "count": 33,
+      "file": "medicine-ball.json"
+    },
+    {
+      "slug": "plate",
+      "name": "Plate",
+      "count": 71,
+      "file": "plate.json"
+    },
+    {
+      "slug": "bosu-ball",
+      "name": "Bosu-Ball",
+      "count": 31,
+      "file": "bosu-ball.json"
+    },
+    {
+      "slug": "trx",
+      "name": "TRX",
+      "count": 31,
+      "file": "trx.json"
+    },
+    {
+      "slug": "stretches",
+      "name": "Stretches",
+      "count": 52,
+      "file": "stretches.json"
+    },
+    {
+      "slug": "yoga",
+      "name": "Yoga",
+      "count": 74,
+      "file": "yoga.json"
+    },
+    {
+      "slug": "recovery",
+      "name": "Recovery",
+      "count": 175,
+      "file": "recovery.json"
+    },
+    {
+      "slug": "vitruvian",
+      "name": "Vitruvian",
+      "count": 26,
+      "file": "vitruvian.json"
+    }
+  ]
+}

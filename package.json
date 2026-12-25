@@ -16,7 +16,8 @@
     "lint": "eslint .",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
-    "test": "vitest run"
+    "test": "vitest run",
+    "build:index": "node scripts/build-exercise-index.mjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.8.0",

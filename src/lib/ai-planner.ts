@@ -617,3 +617,101 @@ export async function generatePlan(opts: GenerateOptions): Promise<Plan> {
       : await requestChat(opts, prompt);
   return validateGeneratedPlan(raw, opts.profile, opts.provider);
 }
+
+export type PlanCopy = {
+  title: string;
+  summary: string;
+  progression: string;
+  warmup: string[];
+  safety: string[];
+};
+
+const PlanCopySchema = z.object({
+  title: z.string(),
+  summary: z.string(),
+  progression: z.string(),
+  warmup: z.array(z.string()),
+  safety: z.array(z.string()),
+});
+
+/**
+ * Translate only a saved plan's free-text copy into Simplified Chinese with
+ * the user's own configured provider. Exercises, sets and reps never change;
+ * the caller previews the result before writing it back.
+ */
+export async function translatePlanCopy(opts: {
+  apiKey: string;
+  apiUrl?: string;
+  provider: Provider;
+  model: string;
+  copy: PlanCopy;
+  signal?: AbortSignal;
+}): Promise<PlanCopy> {
+  const system =
+    'Translate the JSON values into natural Simplified Chinese for a home strength-training app. Keep the exact same JSON keys and array lengths. Keep numbers, units and exercise names that are already Chinese unchanged. Return only one JSON object.';
+  const user = JSON.stringify(opts.copy);
+  if (opts.provider === 'anthropic') {
+    const client = new Anthropic({ apiKey: opts.apiKey, dangerouslyAllowBrowser: true });
+    try {
+      const message = await client.beta.messages.parse(
+        {
+          model: opts.model,
+          max_tokens: 8000,
+          output_config: { format: zodOutputFormat(PlanCopySchema) },
+          system,
+          messages: [{ role: 'user', content: user }],
+        },
+        { signal: opts.signal },
+      );
+      if (!message.parsed_output) throw new Error('Translation came back empty. Try again.');
+      return clampPlanCopy(message.parsed_output, opts.copy);
+    } catch (error) {
+      if (opts.signal?.aborted) throw error;
+      throw friendly(error);
+    }
+  }
+  const response = await fetch(
+    new URL('api/plan', new URL(import.meta.env.BASE_URL, location.href)),
+    {
+      method: 'POST',
+      headers: { 'content-type': 'application/json', authorization: `Bearer ${opts.apiKey}` },
+      body: JSON.stringify({
+        provider: opts.provider,
+        apiUrl:
+          opts.provider === 'openai-local' || opts.provider === 'relay' ? opts.apiUrl : undefined,
+        model: opts.model,
+        messages: [
+          {
+            role: 'system',
+            content: `${system}\nSchema: ${JSON.stringify(z.toJSONSchema(PlanCopySchema))}`,
+          },
+          { role: 'user', content: user },
+        ],
+      }),
+      signal: opts.signal,
+    },
+  );
+  if (!response.ok)
+    throw new Error(
+      `The provider request failed (${response.status}). Check the selected model and your connection.`,
+    );
+  const result = (await response.json()) as { content?: string };
+  const text = result.content ?? '';
+  try {
+    return clampPlanCopy(PlanCopySchema.parse(JSON.parse(text)), opts.copy);
+  } catch {
+    throw new Error('The provider returned an incomplete translation. Try again.');
+  }
+}
+
+function clampPlanCopy(translated: PlanCopy, original: PlanCopy): PlanCopy {
+  const fit = (value: string, max: number, fallback: string) =>
+    (value.trim() || fallback).slice(0, max);
+  return {
+    title: fit(translated.title, 80, original.title),
+    summary: fit(translated.summary, 800, original.summary),
+    progression: fit(translated.progression, 800, original.progression),
+    warmup: original.warmup.map((item, i) => fit(translated.warmup[i] ?? '', 200, item)),
+    safety: original.safety.map((item, i) => fit(translated.safety[i] ?? '', 300, item)),
+  };
+}

@@ -5,6 +5,8 @@ import { catalogExercise } from '../../lib/exercise-catalog';
 import { muscleNames } from '../../lib/muscles';
 import type { PlanExercise } from '../../lib/plan';
 import LazyMovementDemo from '../LazyMovementDemo';
+import VideoPlayer from '../VideoPlayer';
+import { CORE_VIDEOS } from '../../lib/core-videos.generated';
 
 type Props = { exercise: PlanExercise; onClose: () => void };
 
@@ -12,6 +14,8 @@ export default function ExerciseModal({ exercise, onClose }: Props) {
   const { t } = useI18n();
   const catalog = catalogExercise(exercise.catalogId ?? exercise.demo ?? '');
   const [playVideo, setPlayVideo] = useState(false);
+  const coreVideo = CORE_VIDEOS[exercise.catalogId ?? exercise.id];
+  const [media, setMedia] = useState<'video' | '3d'>(coreVideo ? 'video' : '3d');
   return (
     <div className="modal-overlay" onClick={onClose}>
       <section
@@ -37,7 +41,31 @@ export default function ExerciseModal({ exercise, onClose }: Props) {
             <X />
           </button>
         </div>
-        {exercise.demo ? (
+        {coreVideo && exercise.demo && (
+          <div className="segmented media-switch" role="group" aria-label={t('Demonstration')}>
+            <button
+              type="button"
+              className={media === 'video' ? 'selected' : ''}
+              onClick={() => setMedia('video')}
+            >
+              {t('Video')}
+            </button>
+            <button
+              type="button"
+              className={media === '3d' ? 'selected' : ''}
+              onClick={() => setMedia('3d')}
+            >
+              3D
+            </button>
+          </div>
+        )}
+        {coreVideo && media === 'video' ? (
+          <VideoPlayer
+            front={coreVideo.front ?? undefined}
+            side={coreVideo.side ?? undefined}
+            title={t(exercise.name)}
+          />
+        ) : exercise.demo ? (
           <LazyMovementDemo key={exercise.id} exercise={exercise.demo} />
         ) : catalog?.videoId ? (
           <div className="no-demo">

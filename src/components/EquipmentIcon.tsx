@@ -1,0 +1,57 @@
+import {
+  Anchor,
+  Armchair,
+  BrickWall,
+  Cable,
+  CircleDot,
+  Cog,
+  Disc3,
+  Dumbbell,
+  Flower2,
+  Grab,
+  HeartHandshake,
+  HeartPulse,
+  Layers,
+  LifeBuoy,
+  PersonStanding,
+  RectangleHorizontal,
+  Rows3,
+  StretchHorizontal,
+  Volleyball,
+  Waves,
+  Weight,
+  type LucideIcon,
+} from 'lucide-react';
+
+const ICONS: Record<string, LucideIcon> = {
+  bodyweight: PersonStanding,
+  dumbbells: Dumbbell,
+  bench: RectangleHorizontal,
+  'incline-bench': Rows3,
+  chair: Armchair,
+  wall: BrickWall,
+  support: Grab,
+  mat: Layers,
+  bands: Waves,
+  kettlebell: Weight,
+  barbell: Dumbbell,
+  plate: Disc3,
+  'pullup-bar': Anchor,
+  cable: Cable,
+  rope: Cable,
+  cardio: HeartPulse,
+  machine: Cog,
+  'smith-machine': Rows3,
+  trx: Anchor,
+  'bosu-ball': LifeBuoy,
+  'medicine-ball': Volleyball,
+  stretches: StretchHorizontal,
+  yoga: Flower2,
+  recovery: HeartHandshake,
+  vitruvian: CircleDot,
+};
+
+export default function EquipmentIcon({ id, size = 18 }: { id: string; size?: number }) {
+  const Icon = ICONS[id] ?? Dumbbell;
+  return <Icon size={size} aria-hidden="true" />;
+}

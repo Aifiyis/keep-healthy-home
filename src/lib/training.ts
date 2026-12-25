@@ -187,6 +187,11 @@ export type Session = {
   sets: Record<string, SetLog[]>;
   /** Optional for backwards compatibility with older logs and sync payloads. */
   extra?: ExtraExercise[];
+  /**
+   * Camera-coach points (phase 2): clean reps earn points, failed reps earn
+   * none — a binary pass/fail judgement, no completion percentage.
+   */
+  points?: number;
 };
 export type State = {
   startDate: string;

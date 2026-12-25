@@ -1,5 +1,11 @@
+import { useState } from 'react';
 import { useI18n } from '../../lib/i18n';
-import { ArrowRight, ShieldCheck, Sparkles, TrendingUp } from 'lucide-react';
+import { getApiKey, getLocalOpenAiUrl, getProviderModel, getRelayUrl } from '../../lib/api-key';
+import { PROVIDER_IDS } from '../../lib/providers';
+import { localOpenAiEndpoint } from '../../lib/local-openai';
+import { relayEndpoint } from '../../lib/relay-url';
+import type { PlanCopy } from '../../lib/ai-planner';
+import { ArrowRight, Languages, Plus, ShieldCheck, Sparkles, TrendingUp } from 'lucide-react';
 import { addDays, labelDate, weekday, type Session, type State } from '../../lib/training';
 import { workoutOn, type Plan, type PlanExercise } from '../../lib/plan';
 import { PROVIDERS } from '../../lib/providers';
@@ -17,6 +23,8 @@ type Props = {
   onStartWorkout: (type: string) => void;
   onOpenExercise: (exercise: PlanExercise) => void;
   onUpdateSet: UpdateSet;
+  onCreatePlan: () => void;
+  onSavePlan: (plan: Plan) => void;
 };
 
 const DAY_NAMES = ['SUN', 'MON', 'TUE', 'WED', 'THU', 'FRI', 'SAT'];
@@ -35,7 +43,12 @@ export default function PlanTab({
   onStartWorkout,
   onOpenExercise,
   onUpdateSet,
+  onCreatePlan,
+  onSavePlan,
 }: Props) {
+  const [translating, setTranslating] = useState(false);
+  const [translated, setTranslated] = useState<PlanCopy | null>(null);
+  const [translateError, setTranslateError] = useState('');
   const { locale, t } = useI18n();
   const weekStart = addDays(d.startDate, (planWeek - 1) * 7);
   const weekDays = Array.from({ length: 7 }, (_, i) => addDays(weekStart, i))
@@ -44,6 +57,50 @@ export default function PlanTab({
   const half = Math.ceil(plan.weeks / 2);
   const coverage = planMuscles(plan);
   const targets = d.profile?.targetMuscles?.filter((muscle) => coverage.has(muscle)) ?? [];
+  const copyTexts = [plan.summary, plan.progression, ...plan.warmup, ...plan.safety];
+  const needsTranslation =
+    locale === 'zh-CN' && copyTexts.some((text) => /[A-Za-z]{4,}/.test(text) && t(text) === text);
+  const runTranslate = async () => {
+    const provider =
+      (plan.provider && getApiKey(plan.provider) ? plan.provider : undefined) ??
+      PROVIDER_IDS.find((id) => getApiKey(id));
+    if (!provider) {
+      setTranslateError(
+        'No AI provider is configured on this device. Configure one in the weekly plan flow, or regenerate with the built-in planner.',
+      );
+      return;
+    }
+    setTranslating(true);
+    setTranslateError('');
+    try {
+      const { translatePlanCopy } = await import('../../lib/ai-planner');
+      const apiUrl =
+        provider === 'relay'
+          ? (relayEndpoint(getRelayUrl()) ?? undefined)
+          : provider === 'openai-local'
+            ? (localOpenAiEndpoint(getLocalOpenAiUrl()) ?? undefined)
+            : undefined;
+      setTranslated(
+        await translatePlanCopy({
+          apiKey: getApiKey(provider)!,
+          apiUrl,
+          provider,
+          model: getProviderModel(provider) ?? PROVIDERS[provider].model,
+          copy: {
+            title: plan.title,
+            summary: plan.summary,
+            progression: plan.progression,
+            warmup: plan.warmup,
+            safety: plan.safety,
+          },
+        }),
+      );
+    } catch (e) {
+      setTranslateError(e instanceof Error ? e.message : 'Translation failed. Try again.');
+    } finally {
+      setTranslating(false);
+    }
+  };
   return (
     <>
       <div className="page-heading">
@@ -67,7 +124,64 @@ export default function PlanTab({
             </p>
           )}
         </div>
+        <div className="plan-heading-actions">
+          <button type="button" className="primary" onClick={onCreatePlan}>
+            <Plus size={16} /> {t('Create a new plan')}
+          </button>
+          {needsTranslation && (
+            <button
+              type="button"
+              className="secondary"
+              disabled={translating}
+              onClick={() => void runTranslate()}
+            >
+              <Languages size={16} />{' '}
+              {t(translating ? 'Translating…' : 'Translate plan copy to Chinese')}
+            </button>
+          )}
+        </div>
       </div>
+      {translateError && (
+        <p className="setup-error" role="alert">
+          {t(translateError)}
+        </p>
+      )}
+      {translated && (
+        <section className="card translate-preview">
+          <h3>{t('Translated plan copy preview')}</h3>
+          <p>
+            <strong>{translated.title}</strong>
+          </p>
+          <p>{translated.summary}</p>
+          <p>{translated.progression}</p>
+          <ul className="guidelines">
+            {translated.warmup.map((item) => (
+              <li key={item}>{item}</li>
+            ))}
+            {translated.safety.map((item) => (
+              <li key={item}>{item}</li>
+            ))}
+          </ul>
+          <p className="small muted">
+            {t('Only the wording changes. Exercises, sets and reps stay exactly as they are.')}
+          </p>
+          <div className="modal-actions">
+            <button
+              type="button"
+              className="primary"
+              onClick={() => {
+                onSavePlan({ ...plan, ...translated });
+                setTranslated(null);
+              }}
+            >
+              {t('Apply translation')}
+            </button>
+            <button type="button" className="secondary" onClick={() => setTranslated(null)}>
+              {t('Cancel')}
+            </button>
+          </div>
+        </section>
+      )}
       <div className="week-picker">
         {Array.from({ length: plan.weeks }, (_, i) => (
           <button

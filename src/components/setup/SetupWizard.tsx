@@ -23,7 +23,19 @@ import {
   setRelayUrl,
 } from '../../lib/api-key';
 import { buildPlan, describeBuiltinPlan } from '../../lib/builtin-planner';
-import { catalogExercise, planMuscles } from '../../lib/exercise-catalog';
+import {
+  catalogExercise,
+  exerciseCatalog,
+  matchingExercises,
+  planMuscles,
+} from '../../lib/exercise-catalog';
+import { builderItem, coreToPlanExercise } from '../../lib/builder';
+import {
+  filterImported,
+  importedToPlanExercise,
+  loadAllImported,
+  type ImportedExercise,
+} from '../../lib/imported-exercises';
 import { LOCAL_OPENAI_URL_ERROR, localOpenAiEndpoint } from '../../lib/local-openai';
 import { RELAY_URL_ERROR, relayEndpoint } from '../../lib/relay-url';
 import { muscleNames, type Muscle } from '../../lib/muscles';
@@ -49,6 +61,9 @@ import {
   type Profile,
 } from '../../lib/plan';
 import MusclePicker from './MusclePicker';
+import CreateHome from './CreateHome';
+import EquipmentIcon from '../EquipmentIcon';
+import type { BuilderItem } from '../../lib/builder';
 import LanguageSelect from '../LanguageSelect';
 import './setup.css';
 
@@ -56,6 +71,7 @@ type Props = {
   initialProfile?: Profile;
   hasExistingLog: boolean;
   onComplete: (profile: Profile, plan: Plan) => void;
+  onQuickStart?: (items: BuilderItem[]) => void;
   onKeepClassic?: () => void;
   onCancel?: () => void;
 };
@@ -195,9 +211,11 @@ export default function SetupWizard({
   initialProfile,
   hasExistingLog,
   onComplete,
+  onQuickStart,
   onKeepClassic,
   onCancel,
 }: Props) {
+  const [entry, setEntry] = useState<'home' | 'weekly'>('home');
   const { locale, t } = useI18n();
   const init = initialProfile;
   const [step, setStep] = useState(0);
@@ -244,6 +262,8 @@ export default function SetupWizard({
   const [generating, setGenerating] = useState(false);
   const [progress, setProgress] = useState(0);
   const [plan, setPlan] = useState<Plan | null>(null);
+  const [replacingId, setReplacingId] = useState<string | null>(null);
+  const [replaceLibrary, setReplaceLibrary] = useState<ImportedExercise[]>([]);
   const abort = useRef<AbortController | null>(null);
   const heading = useRef<HTMLHeadingElement>(null);
 
@@ -423,6 +443,29 @@ export default function SetupWizard({
     setError('');
   };
 
+  const replaceExercise = (oldId: string, next: Plan['exercises'][number]) => {
+    setPlan((cur) => {
+      if (!cur) return cur;
+      const workouts = cur.workouts.map((w) => ({
+        ...w,
+        exerciseIds: w.exerciseIds.map((id) => (id === oldId ? next.id : id)),
+      }));
+      const used = new Set(workouts.flatMap((w) => w.exerciseIds));
+      const exercises = [
+        ...cur.exercises.filter((e) => e.id !== oldId && used.has(e.id)),
+        ...(used.has(next.id) && !cur.exercises.some((e) => e.id === next.id) ? [next] : []),
+      ];
+      return { ...cur, workouts, exercises };
+    });
+    setReplacingId(null);
+  };
+  const openReplace = (id: string) => {
+    setReplacingId(replacingId === id ? null : id);
+    if (!replaceLibrary.length)
+      loadAllImported()
+        .then(setReplaceLibrary)
+        .catch(() => setReplaceLibrary([]));
+  };
   const reviewProfile = step === 6 ? buildProfile().profile : undefined;
   const covered = step === 6 && plan ? planMuscles(plan) : undefined;
 
@@ -449,6 +492,7 @@ export default function SetupWizard({
             </button>
           )}
         </div>
+        {entry === 'weekly' && (
         <ol className="setup-progress" aria-label={t('Progress')}>
           {STEPS.map((label, i) => (
             <li
@@ -461,9 +505,21 @@ export default function SetupWizard({
             </li>
           ))}
         </ol>
+        )}
       </header>
 
-      <main className="setup-main">
+      <main className="setup-main setup-main-wide">
+        {entry === 'home' ? (
+          <CreateHome
+            initialProfile={initialProfile}
+            hasExistingLog={hasExistingLog}
+            onWeekly={() => setEntry('weekly')}
+            onComplete={onComplete}
+            onQuickStart={(items) => onQuickStart?.(items)}
+            onKeepClassic={onKeepClassic}
+          />
+        ) : (
+          <>
         {step === 0 && (
           <section className="setup-section">
             <h1 id="setup-title" ref={heading} tabIndex={-1}>
@@ -656,7 +712,7 @@ export default function SetupWizard({
                     on={equipment.includes(e.id)}
                     onClick={() => setEquipment(toggle(equipment, e.id))}
                   >
-                    {t(e.label)}
+                    <EquipmentIcon id={e.id} size={16} /> {t(e.label)}
                   </Chip>
                 ))}
               </div>
@@ -1021,6 +1077,13 @@ export default function SetupWizard({
                 )}
               </p>
             )}
+            <p className="small">
+              {t('Muscles covered:')} {covered ? muscleNames([...covered], t) : ''}
+            </p>
+            <p className="small">
+              {t('Equipment used:')}{' '}
+              {[...new Set(plan.exercises.map((e) => t(e.equipment)))].join(t(', '))}
+            </p>
             {plan.workouts.map((w) => (
               <article key={w.id} className="card setup-workout">
                 <h3>{t(w.name)}</h3>
@@ -1037,6 +1100,68 @@ export default function SetupWizard({
                       {e.demo && <span className="setup-badge">{t('3D demo')}</span>}
                       {e.catalogId && catalogExercise(e.catalogId)?.videoId && (
                         <span className="setup-badge">{t('Video')}</span>
+                      )}
+                      <button
+                        type="button"
+                        className="secondary setup-replace-btn"
+                        onClick={() => openReplace(e.id)}
+                      >
+                        {t('Replace')}
+                      </button>
+                      {replacingId === e.id && (
+                        <span className="replace-panel">
+                          {exerciseCatalog
+                            .filter((c) => {
+                              const muscles = catalogExercise(e.catalogId ?? e.id)?.muscles ?? [];
+                              const eligible = reviewProfile
+                                ? matchingExercises(reviewProfile).some((m) => m.id === c.id)
+                                : true;
+                              return (
+                                c.id !== e.id &&
+                                eligible &&
+                                c.muscles.some((m) => muscles.includes(m)) &&
+                                !plan.exercises.some((x) => x.id === c.id)
+                              );
+                            })
+                            .slice(0, 6)
+                            .map((c) => (
+                              <button
+                                key={c.id}
+                                type="button"
+                                className="setup-chip"
+                                onClick={() =>
+                                  replaceExercise(e.id, coreToPlanExercise(c, e.sets.start))
+                                }
+                              >
+                                {t(c.name)} · {t(c.equipment)}
+                              </button>
+                            ))}
+                          {filterImported(replaceLibrary, {
+                            equipmentIds: reviewProfile?.equipment,
+                            muscle: (catalogExercise(e.catalogId ?? e.id)?.muscles ?? [])[0],
+                          })
+                            .filter((x) => !plan.exercises.some((p) => p.id === x.id))
+                            .slice(0, 6)
+                            .map((x) => (
+                              <button
+                                key={x.id}
+                                type="button"
+                                className="setup-chip"
+                                onClick={() =>
+                                  replaceExercise(
+                                    e.id,
+                                    builderItem(importedToPlanExercise(x), x.muscles, e.sets.start)
+                                      .exercise,
+                                  )
+                                }
+                              >
+                                {x.name} · {t(x.category)}
+                              </button>
+                            ))}
+                          <span className="small muted">
+                            {t('Same muscle and your equipment first.')}
+                          </span>
+                        </span>
                       )}
                     </li>
                   ))}
@@ -1059,8 +1184,11 @@ export default function SetupWizard({
         <p className="setup-error" role="alert" aria-live="assertive">
           {t(error)}
         </p>
+          </>
+        )}
       </main>
 
+      {entry === 'weekly' && (
       <footer className="setup-foot">
         <div className="setup-foot-inner">
           {step === 6 ? (
@@ -1102,6 +1230,7 @@ export default function SetupWizard({
           )}
         </div>
       </footer>
+      )}
     </div>
   );
 }

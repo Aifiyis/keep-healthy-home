@@ -25,6 +25,7 @@ export const MAX_KG = 200;
 export const MAX_WORKOUTS = 7;
 
 export const EQUIPMENT = [
+  { id: 'bodyweight', label: 'Bodyweight only' },
   { id: 'dumbbells', label: 'Dumbbells' },
   { id: 'bench', label: 'Flat bench' },
   { id: 'incline-bench', label: 'Adjustable / incline bench' },
@@ -35,11 +36,22 @@ export const EQUIPMENT = [
   { id: 'bands', label: 'Resistance bands' },
   { id: 'kettlebell', label: 'Kettlebell' },
   { id: 'barbell', label: 'Barbell and plates' },
+  { id: 'plate', label: 'Weight plate' },
   { id: 'pullup-bar', label: 'Pull-up bar' },
   { id: 'cable', label: 'Cable machine' },
   { id: 'rope', label: 'Cable rope attachment' },
   { id: 'cardio', label: 'Bike, rower or treadmill' },
+  { id: 'machine', label: 'Gym machine' },
+  { id: 'smith-machine', label: 'Smith machine' },
+  { id: 'trx', label: 'TRX / suspension trainer' },
+  { id: 'bosu-ball', label: 'Bosu ball' },
+  { id: 'medicine-ball', label: 'Medicine ball' },
+  { id: 'stretches', label: 'Stretching' },
+  { id: 'yoga', label: 'Yoga' },
+  { id: 'recovery', label: 'Recovery / mobility' },
+  { id: 'vitruvian', label: 'Vitruvian trainer' },
 ] as const;
+export type EquipmentId = (typeof EQUIPMENT)[number]['id'];
 
 export const INJURY_AREAS = [
   'Lower back',

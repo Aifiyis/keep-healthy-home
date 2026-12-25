@@ -2706,3 +2706,98 @@ main {
   align-items: center;
   gap: 6px;
 }
+
+/* Video demonstrations + full exercise library */
+.video-player video {
+  width: 100%;
+  max-height: 420px;
+  border-radius: 14px;
+  background: #111;
+}
+.video-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+.video-fallback {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 24px;
+  border: 1px dashed var(--line);
+  border-radius: 14px;
+  text-align: center;
+  color: var(--muted);
+}
+.media-switch {
+  margin-bottom: 10px;
+}
+.library-heading {
+  margin: 28px 0 12px;
+}
+.library-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 10px;
+}
+.library-tools .picker-search {
+  flex: 1 1 220px;
+}
+.library-tools select {
+  padding: 8px 10px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--paper);
+  color: var(--ink);
+}
+.library-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 10px;
+  margin-bottom: 14px;
+}
+.library-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  text-align: left;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 14px;
+  cursor: pointer;
+  color: var(--ink);
+}
+.library-card:hover {
+  border-color: #2456c8;
+}
+.library-play {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #e8eefc;
+  color: #2456c8;
+  display: grid;
+  place-items: center;
+}
+.modal-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 16px;
+}
+.plan-heading-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: start;
+}
+.translate-preview {
+  padding: 18px;
+  margin-bottom: 16px;
+}

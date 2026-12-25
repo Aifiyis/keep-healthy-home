@@ -79,7 +79,7 @@ export default function ExerciseList({
                   <span>{t('SET')}</span>
                   <span>{t(ex.weighted ? 'KG' : 'BODY WEIGHT')}</span>
                   <span>
-                    {t('REPS')} {ex.perSide ? '/ SIDE' : ''}
+                    {t('REPS')} {ex.perSide ? t('/ SIDE') : ''}
                   </span>
                   <span>{t('LOG')}</span>
                 </div>
