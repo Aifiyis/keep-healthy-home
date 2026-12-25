@@ -48,15 +48,83 @@ const sets = {
   regular: { start: 2, max: 3 },
 } as const;
 
-const fullBody: [string[], string[]] = [
-  ['squat', 'press', 'row', 'bridge', 'heel', 'calf'],
-  ['split', 'pushup', 'row', 'bridge', 'bird', 'curl'],
+// Four deliberately different templates. The scorer below also rewards
+// equipment the person actually selected and penalises repeating an
+// exercise in another rotation, so A-D do not collapse into A/B twice.
+const templates: string[][] = [
+  [
+    'goblet-squat',
+    'squat',
+    'kettlebell-goblet-squat',
+    'press',
+    'dumbbell-floor-press',
+    'row',
+    'one-arm-dumbbell-row',
+    'band-row',
+    'bridge',
+    'heel',
+    'dead-bug',
+    'calf',
+  ],
+  [
+    'split',
+    'reverse-lunge',
+    'dumbbell-step-up',
+    'pushup',
+    'incline-push-up',
+    'band-chest-press',
+    'band-face-pull',
+    'cable-row',
+    'heel-dig-bridge',
+    'marching-glute-bridge',
+    'bird',
+    'curl',
+    'hammer-curl',
+  ],
+  [
+    'dumbbell-romanian-deadlift',
+    'kettlebell-deadlift',
+    'barbell-romanian-deadlift',
+    'dumbbell-overhead-press',
+    'band-overhead-press',
+    'assisted-pull-up',
+    'dead-hang',
+    'wall-sit',
+    'bodyweight-squat',
+    'forearm-plank',
+    'side-plank',
+    'dumbbell-lateral-raise',
+    'overhead-triceps-extension',
+    'cable-triceps-pushdown',
+  ],
+  [
+    'kettlebell-swing',
+    'wc-barbell-reverse-lunge',
+    'bodyweight-squat',
+    'barbell-floor-press',
+    'band-pull-apart',
+    'wc-cable-face-pull',
+    'prone-w',
+    'band-glute-bridge-abduction',
+    'superman',
+    'dead-bug',
+    'suitcase-carry',
+    'cardio-machine-intervals',
+    'steady-cardio-machine',
+    'single-leg-calf-raise',
+    'dumbbell-wrist-extension',
+  ],
 ];
-const upperLower: [string[], string[]] = [
-  ['press', 'row', 'pushup', 'curl', 'bridge', 'bird'],
-  ['squat', 'split', 'bridge', 'calf', 'heel', 'bird'],
-];
-const filler = ['bridge', 'heel', 'bird', 'march', 'squat', 'calf', 'row'];
+const specialEquipment = new Set([
+  'bands',
+  'kettlebell',
+  'pullup-bar',
+  'cardio',
+  'barbell',
+  'cable',
+  'rope',
+  'mat',
+]);
 
 function repsFor(e: Exercise, profile: Profile): [number, number] {
   const [lo, hi] = e.range;
@@ -96,10 +164,12 @@ export function describeBuiltinPlan(profile: Profile, days: number[], t: Transla
 }
 
 export function describeBuiltinProgression(sets: PlanExercise['sets'], t: Translate = english) {
-  return t(
+  return `${t(
     'Sets build from {start} to {max} over the plan. Once you reach the top of the rep range on every set for two sessions, with controlled movement and spare repetitions, use the smallest weight increase. Never increase weight and sets in the same session.',
     sets,
-  );
+  )} ${t(
+    'Every two weeks, rotate one or two accessory exercises for a similar movement from another workout (for example a different row, press or core exercise) while keeping the main lifts steady, so the plan changes without losing track of progress.',
+  )}`;
 }
 
 function checkInLabel(areas: string[]) {
@@ -122,29 +192,81 @@ export function buildPlan(profile: Profile): Plan {
   const count = targets.length
     ? focusExerciseCount(profile.minutes)
     : Math.min(6, Math.max(4, Math.floor((profile.minutes - 5) / 5)));
-  const [listA, listB] = days.length >= 4 ? upperLower : fullBody;
   const required = coverageExercises(targets, candidates);
-  const rotations = Math.max(2, Math.ceil(required.length / count));
+  const requiredRotations = Math.max(1, Math.ceil(required.length / count));
+  // Four rotations when the eligible catalogue can support them; degrade
+  // gracefully for tiny catalogues instead of repeating identical lists.
+  const desiredRotations =
+    candidates.length <= count
+      ? 1
+      : candidates.length < count + 3
+        ? 2
+        : candidates.length < count * 2
+          ? 3
+          : 4;
+  const rotations = Math.max(desiredRotations, requiredRotations);
   if (rotations > MAX_WORKOUTS) {
     throw new Error(
       'Your schedule has too few exercise slots for these muscle targets. Allow more minutes per session or select fewer muscles.',
     );
   }
 
+  const owned = new Set(profile.equipment);
+  const previous: string[][] = [];
   const pick = (priority: string[], scheduled: string[]) => {
-    const chosen = [...scheduled];
-    for (const id of [...priority, ...filler]) {
-      if (chosen.length >= count) break;
-      if (allowed(id) && !chosen.includes(id)) chosen.push(id);
+    const chosen = [...new Set(scheduled.filter(allowed))].slice(0, count);
+    while (chosen.length < count) {
+      const coveredHere = new Set(chosen.flatMap((id) => catalogExercise(id)?.muscles ?? []));
+      const groupsHere = new Set(chosen.map((id) => catalogExercise(id)?.group));
+      let best: string | undefined;
+      let bestScore = -Infinity;
+      candidates.forEach((exercise, catalogIndex) => {
+        if (chosen.includes(exercise.id)) return;
+        let score = -catalogIndex / 100;
+        const priorityIndex = priority.indexOf(exercise.id);
+        if (priorityIndex >= 0) score += Math.max(0, 34 - priorityIndex * 2);
+        for (const muscle of exercise.muscles) {
+          if (targets.includes(muscle)) score += coveredHere.has(muscle) ? 2 : 9;
+        }
+        const requiredEquipment = exercise.requires?.flat() ?? [];
+        const usedSpecial = new Set(
+          [...previous.flat(), ...chosen].flatMap(
+            (id) => catalogExercise(id)?.requires?.flat() ?? [],
+          ),
+        );
+        if (
+          requiredEquipment.some(
+            (id) => owned.has(id) && specialEquipment.has(id) && !usedSpecial.has(id),
+          )
+        )
+          score += 24;
+        else if (requiredEquipment.some((id) => owned.has(id) && specialEquipment.has(id)))
+          score += 12;
+        else if (requiredEquipment.some((id) => owned.has(id))) score += 4;
+        const repeats = previous.filter((list) => list.includes(exercise.id)).length;
+        score -= repeats * 20;
+        if (groupsHere.has(exercise.group)) score -= 5;
+        if (exercise.id === 'march') score -= 8;
+        if (score > bestScore) {
+          bestScore = score;
+          best = exercise.id;
+        }
+      });
+      if (!best) break;
+      chosen.push(best);
     }
+    previous.push(chosen);
     return chosen;
   };
   const lists = Array.from({ length: rotations }, (_, i) =>
     pick(
-      i % 2 === 0 ? listA : listB,
+      templates[i % templates.length],
       required.filter((_, priority) => priority % rotations === i).map((exercise) => exercise.id),
     ),
-  ).filter((list, i, all) => all.findIndex((other) => other.join(',') === list.join(',')) === i);
+  ).filter(
+    (list, i, all) =>
+      list.length > 0 && all.findIndex((other) => other.join(',') === list.join(',')) === i,
+  );
 
   const base = sets[profile.experience];
   const cap = areas.includes('Lower back') ? 2 : 3;
@@ -173,7 +295,12 @@ export function buildPlan(profile: Profile): Plan {
       reps: repsFor(e, profile),
       perSide: e.side,
       weighted: e.weighted,
-      startKg: e.requires?.some((group) => group.includes('dumbbells')) ? kg : undefined,
+      startKg:
+        e.weighted &&
+        profile.equipment.includes('dumbbells') &&
+        e.requires?.some((group) => group.includes('dumbbells'))
+          ? kg
+          : undefined,
       restSec: e.weighted ? 90 : 60,
       cue: e.cue,
       steps: e.steps,
@@ -222,8 +349,13 @@ export function buildPlan(profile: Profile): Plan {
         : lists.length === 1
           ? 'Full body'
           : days.length >= 4
-            ? ['Upper body and core', 'Lower body and core'][i]
-            : ['Full body, session A', 'Full body, session B'][i],
+            ? [
+                'Upper body and core',
+                'Lower body and core',
+                'Hinge, shoulders and core',
+                'Full body variety',
+              ][i % 4]
+            : `Full body, session ${String.fromCharCode(65 + i)}`,
       exerciseIds: ids,
     })),
     warmup,

@@ -191,9 +191,10 @@ export default function ProgressTab({
                   <span>
                     {labelDate(s.date, locale)} {t('· Week')} {s.week} ·{' '}
                     {
-                      Object.values(s.sets)
-                        .flat()
-                        .filter((x) => x.done).length
+                      [
+                        ...Object.values(s.sets).flat(),
+                        ...(s.extra ?? []).flatMap((e) => e.sets),
+                      ].filter((x) => x.done).length
                     }{' '}
                     {t('sets')}
                   </span>
@@ -222,6 +223,22 @@ export default function ProgressTab({
                               `${x.kg ? x.kg + ' ' + t('kg') + ' × ' : ''}${x.reps} ${t('reps')}`,
                           )
                           .join(' · ') || 'Not completed'}
+                      </span>
+                    </p>
+                  ))}
+                  {(s.extra ?? []).map((extra) => (
+                    <p key={extra.id}>
+                      <strong>
+                        {extra.name} <span className="muted">({t('Extra exercise')})</span>
+                      </strong>
+                      <span>
+                        {extra.sets
+                          .filter((x) => x.done)
+                          .map(
+                            (x) =>
+                              `${x.kg ? x.kg + ' ' + t('kg') + ' × ' : ''}${x.reps} ${t('reps')}`,
+                          )
+                          .join(' · ') || t('Not completed')}
                       </span>
                     </p>
                   ))}

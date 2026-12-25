@@ -46,18 +46,18 @@ export const exercises: Exercise[] = [
   },
   {
     id: 'row',
-    name: 'Chest-supported row',
+    name: 'Supported dumbbell row',
     group: 'Back & arms',
     range: [10, 12],
     weighted: true,
-    equipment: 'Incline bench + two dumbbells',
-    cue: 'Chest stays supported. Elbows to hips.',
+    equipment: 'Two dumbbells + bench, chair or support',
+    cue: 'Support yourself well. Elbows to hips.',
     steps: [
-      'Set and lock the bench around 30–45°. Support your chest and plant your feet.',
-      'With light dumbbells hanging below your shoulders, pull elbows towards your hips.',
-      'Lower slowly. Keep your chest in contact with the pad throughout.',
+      'Use an incline bench, flat bench, sturdy chair or stable support and plant your feet.',
+      'Hinge with a flat back or support your chest, with light dumbbells below your shoulders.',
+      'Pull your elbows towards your hips, then lower slowly without twisting.',
     ],
-    avoid: 'Avoid lifting your chest or shrugging to move the weight.',
+    avoid: 'Avoid twisting, rounding your back or shrugging to move the weight.',
   },
   {
     id: 'bridge',
@@ -168,6 +168,8 @@ export const workouts = {
   B: ['split', 'pushup', 'row', 'bridge', 'bird', 'curl'],
 };
 export type SetLog = { kg: number; reps: number; done: boolean };
+/** A movement logged outside the plan, with a free-text name. */
+export type ExtraExercise = { id: string; name: string; sets: SetLog[] };
 export type Session = {
   id: string;
   date: string;
@@ -183,6 +185,8 @@ export type Session = {
   energy?: number;
   notes?: string;
   sets: Record<string, SetLog[]>;
+  /** Optional for backwards compatibility with older logs and sync payloads. */
+  extra?: ExtraExercise[];
 };
 export type State = {
   startDate: string;

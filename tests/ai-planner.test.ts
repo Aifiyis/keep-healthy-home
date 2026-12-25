@@ -162,6 +162,17 @@ describe('muscle-aware AI planning', () => {
   };
   const facePull = exercise({ id: 'face-pull', libraryId: 'wc-cable-face-pull' });
   const workout = { id: 'A', name: 'Workout A', focus: 'Shoulders', exerciseIds: ['face-pull'] };
+  const varied = (groups: string[][]) => ({
+    exercises: [...new Set(groups.flat())].map((id) =>
+      id === 'face-pull' ? facePull : exercise({ id, libraryId: id }),
+    ),
+    workouts: groups.map((exerciseIds, i) => ({
+      id: String.fromCharCode(65 + i),
+      name: `Workout ${String.fromCharCode(65 + i)}`,
+      focus: 'Varied',
+      exerciseIds,
+    })),
+  });
 
   it('includes target muscles and only eligible catalogue movements in the prompt', () => {
     const prompt = plannerPrompt(targeted);
@@ -175,13 +186,21 @@ describe('muscle-aware AI planning', () => {
 
   it('keeps the selected schedule and uses the matched movement and equipment', () => {
     const plan = validateGeneratedPlan(
-      raw({ days: [5], exercises: [facePull], workouts: [workout] }),
+      raw({
+        days: [5],
+        ...varied([
+          ['face-pull', 'bridge'],
+          ['heel', 'bird'],
+          ['bodyweight-squat', 'prone-w'],
+          ['dead-bug', 'reverse-lunge'],
+        ]),
+      }),
       targeted,
       'deepseek',
     );
     expect(plan.days).toEqual([1, 3]);
     expect(plan.provider).toBe('deepseek');
-    expect(plan.workouts[0].exerciseIds).toEqual(['wc-cable-face-pull']);
+    expect(plan.workouts[0].exerciseIds).toEqual(['wc-cable-face-pull', 'bridge']);
     expect(plan.exercises[0]).toMatchObject({
       name: 'Cable face pull',
       equipment: 'Cable machine + rope attachment',
@@ -203,12 +222,86 @@ describe('muscle-aware AI planning', () => {
     expect(() =>
       validateGeneratedPlan(
         raw({
-          exercises: [facePull, exercise({ id: 'bridge', libraryId: 'bridge' })],
-          workouts: [{ ...workout, exerciseIds: ['bridge'] }],
+          ...varied([
+            ['bridge', 'heel'],
+            ['bird', 'bodyweight-squat'],
+            ['heel-dig-bridge', 'dead-bug'],
+            ['reverse-lunge', 'marching-glute-bridge'],
+          ]),
+          exercises: [
+            facePull,
+            ...varied([
+              ['bridge', 'heel'],
+              ['bird', 'bodyweight-squat'],
+              ['heel-dig-bridge', 'dead-bug'],
+              ['reverse-lunge', 'marching-glute-bridge'],
+            ]).exercises,
+          ],
         }),
         targeted,
         'google',
       ),
     ).toThrow('left out Shoulders');
+  });
+
+  it('prompt requires varied rotations, equipment use and two-week phases', () => {
+    const prompt = plannerPrompt({ ...targeted, equipment: ['bands', 'kettlebell', 'cardio'] });
+    expect(prompt).toContain('at least 4 rotating workouts');
+    expect(prompt).toContain('share at most half');
+    expect(prompt).toContain('Prioritise exercises that use the equipment');
+    expect(prompt).toContain('weeks 1-2, 3-4, 5-6 and 7-8');
+    expect(prompt).toContain('kit: bands');
+  });
+
+  it('rejects too few workouts and excessive overlap', () => {
+    expect(() =>
+      validateGeneratedPlan(
+        raw({ exercises: [facePull], workouts: [workout] }),
+        targeted,
+        'openai',
+      ),
+    ).toThrow('at least 4 varied workouts');
+    expect(() =>
+      validateGeneratedPlan(
+        raw(
+          varied([
+            ['face-pull', 'bridge'],
+            ['face-pull', 'bridge'],
+            ['heel', 'bird'],
+            ['dead-bug', 'reverse-lunge'],
+          ]),
+        ),
+        targeted,
+        'openai',
+      ),
+    ).toThrow('overlap too much');
+  });
+
+  it('relaxes diversity for a tiny eligible catalogue', () => {
+    const tiny: Profile = {
+      ...profile,
+      equipment: [],
+      injuries: [
+        { area: 'Lower back' },
+        { area: 'Upper back / neck' },
+        { area: 'Shoulder' },
+        { area: 'Elbow' },
+        { area: 'Wrist / hand' },
+        { area: 'Hip' },
+        { area: 'Knee' },
+        { area: 'Ankle / foot' },
+      ],
+    };
+    const plan = validateGeneratedPlan(
+      raw(
+        varied([
+          ['bridge', 'heel'],
+          ['bridge', 'heel'],
+        ]),
+      ),
+      tiny,
+      'openai',
+    );
+    expect(plan.workouts).toHaveLength(2);
   });
 });

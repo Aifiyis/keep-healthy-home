@@ -69,6 +69,25 @@ describe('storage', () => {
     expect(saveState(sample, full)).toBe(false);
   });
 
+  it('accepts old logs without extra and new logs with extra exercises', () => {
+    expect(parseState(sample).sessions[0].extra).toBeUndefined();
+    const withExtra: State = {
+      ...sample,
+      draft: {
+        ...sample.sessions[0],
+        id: 'draft1',
+        extra: [{ id: 'x1', name: 'Cable fly', sets: [{ kg: 5, reps: 12, done: true }] }],
+      },
+    };
+    expect(parseState(withExtra).draft?.extra?.[0].name).toBe('Cable fly');
+    expect(() =>
+      parseState({
+        ...withExtra,
+        draft: { ...withExtra.draft, extra: [{ id: 'x1', name: '', sets: [] }] },
+      }),
+    ).toThrow(/extra/);
+  });
+
   it('rejects invalid backups with a readable message', () => {
     expect(() => parseState({ ...sample, startDate: 'tomorrow' })).toThrow(/startDate/);
     expect(() => parseState(null)).toThrow(/not a valid Keep Healthy backup/);

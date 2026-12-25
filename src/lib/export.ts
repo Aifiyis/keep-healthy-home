@@ -29,7 +29,7 @@ export function downloadBackup(state: State) {
   download('keep-healthy-backup.json', JSON.stringify(state, null, 2));
 }
 
-export function exportCsv(sessions: Session[], plan?: Plan) {
+export function buildCsv(sessions: Session[], plan?: Plan): string {
   const rows = [
     [
       'Date',
@@ -47,14 +47,22 @@ export function exportCsv(sessions: Session[], plan?: Plan) {
       'Energy',
     ],
   ];
-  sessions.forEach((s) =>
-    Object.entries(s.sets).forEach(([id, sets]) =>
+  sessions.forEach((s) => {
+    const logged: [string, Session['sets'][string]][] = [
+      ...Object.entries(s.sets).map(
+        ([id, sets]) => [exerciseName(plan, id), sets] as [string, Session['sets'][string]],
+      ),
+      ...(s.extra ?? []).map(
+        (extra) => [extra.name, extra.sets] as [string, Session['sets'][string]],
+      ),
+    ];
+    logged.forEach(([name, sets]) =>
       sets.forEach((x, i) =>
         rows.push([
           s.date,
           s.type,
           String(s.week),
-          exerciseName(plan, id),
+          name,
           String(i + 1),
           String(x.kg),
           String(x.reps),
@@ -66,11 +74,11 @@ export function exportCsv(sessions: Session[], plan?: Plan) {
           String(s.energy ?? ''),
         ]),
       ),
-    ),
-  );
-  download(
-    'keep-healthy-log.csv',
-    rows.map((r) => r.map((c) => '"' + c.replaceAll('"', '""') + '"').join(',')).join('\n'),
-    'text/csv',
-  );
+    );
+  });
+  return rows.map((r) => r.map((c) => '"' + c.replaceAll('"', '""') + '"').join(',')).join('\n');
+}
+
+export function exportCsv(sessions: Session[], plan?: Plan) {
+  download('keep-healthy-log.csv', buildCsv(sessions, plan), 'text/csv');
 }

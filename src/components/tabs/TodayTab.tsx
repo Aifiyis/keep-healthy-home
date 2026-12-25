@@ -20,6 +20,7 @@ import {
 } from '../../lib/plan';
 import { uid } from '../../lib/export';
 import ExerciseList, { type UpdateSet } from '../ExerciseList';
+import ExtraExerciseList from '../ExtraExerciseList';
 import LazyMovementDemo from '../LazyMovementDemo';
 
 type Props = {
@@ -157,6 +158,10 @@ export default function TodayTab({
             planWeek={planWeek}
             onOpenExercise={onOpenExercise}
             onUpdateSet={onUpdateSet}
+          />
+          <ExtraExerciseList
+            extra={draft.extra ?? []}
+            onChange={(extra) => save({ ...d, draft: { ...draft, extra } })}
           />
           <div className="workout-footer">
             <button className="text-button" onClick={onDiscard}>

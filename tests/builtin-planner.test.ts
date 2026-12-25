@@ -43,10 +43,18 @@ describe('buildPlan', () => {
     }
   });
 
-  it('sorts training days and alternates two workouts', () => {
+  it('sorts training days and rotates four varied workouts', () => {
     const plan = buildPlan(profile());
     expect(plan.days).toEqual([1, 3, 5]);
-    expect(plan.workouts.map((w) => w.id)).toEqual(['A', 'B']);
+    expect(plan.workouts.map((w) => w.id)).toEqual(['A', 'B', 'C', 'D']);
+    for (let i = 0; i < plan.workouts.length; i++)
+      for (let j = i + 1; j < plan.workouts.length; j++) {
+        const overlap = plan.workouts[i].exerciseIds.filter((id) =>
+          plan.workouts[j].exerciseIds.includes(id),
+        ).length;
+        expect(overlap).toBeLessThanOrEqual(Math.floor(plan.workouts[i].exerciseIds.length / 2));
+      }
+    expect(plan.progression).toContain('Every two weeks');
   });
 
   it('scales exercise count with session length', () => {
@@ -98,9 +106,9 @@ describe('buildPlan', () => {
       profile({ equipment: [], injuries: [{ area: 'Wrist / hand' }, { area: 'Hip' }] }),
     );
     expect(plan.exercises.length).toBeGreaterThanOrEqual(3);
-    expect(plan.exercises.every((e) => e.equipment === 'Floor' || e.equipment === 'None')).toBe(
-      true,
-    );
+    expect(
+      plan.exercises.every((e) => ['Floor', 'None', 'Floor or exercise mat'].includes(e.equipment)),
+    ).toBe(true);
   });
 
   it('suggests a starting weight only when the dumbbell limit is known', () => {
@@ -134,12 +142,38 @@ describe('buildPlan', () => {
     expect(plan.workouts.flatMap((workout) => workout.exerciseIds)).toContain('wc-cable-face-pull');
   });
 
-  it('explains a target without an eligible exercise and a schedule with too few slots', () => {
+  it('explains a target without an eligible exercise', () => {
     expect(() => buildPlan(profile({ equipment: [], targetMuscles: ['forearms'] }))).toThrow(
       'Forearms',
     );
-    expect(() => buildPlan(profile({ targetMuscles: MUSCLES, days: [1], minutes: 10 }))).toThrow(
-      'too few exercise slots',
+    // The expanded catalogue can now cover every muscle even in short sessions.
+    const compact = buildPlan(profile({ targetMuscles: MUSCLES, days: [1], minutes: 10 }));
+    expect([...planMuscles(compact)]).toEqual(expect.arrayContaining(MUSCLES));
+    expect(compact.workouts.length).toBeLessThanOrEqual(7);
+  });
+
+  it('actually uses selected bands, kettlebell, pull-up bar and cardio kit', () => {
+    const plan = buildPlan(
+      profile({
+        experience: 'regular',
+        equipment: [
+          ...full,
+          'bands',
+          'kettlebell',
+          'pullup-bar',
+          'cardio',
+          'barbell',
+          'cable',
+          'rope',
+        ],
+        days: [1, 2, 4, 5],
+        minutes: 60,
+      }),
     );
+    const used = new Set(plan.workouts.flatMap((w) => w.exerciseIds));
+    expect([...used].some((id) => id.startsWith('band-'))).toBe(true);
+    expect([...used].some((id) => id.startsWith('kettlebell-'))).toBe(true);
+    expect(used.has('dead-hang') || used.has('assisted-pull-up')).toBe(true);
+    expect(used.has('cardio-machine-intervals') || used.has('steady-cardio-machine')).toBe(true);
   });
 });

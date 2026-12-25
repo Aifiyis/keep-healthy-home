@@ -1,4 +1,4 @@
-import type { Session, State } from './training';
+import type { ExtraExercise, Session, State } from './training';
 
 /**
  * Pure helpers shared by the browser sync client and the server relay.
@@ -115,9 +115,58 @@ function sessionRank(session: Session): number {
 }
 
 function doneSets(session: Session): number {
-  return Object.values(session.sets)
-    .flat()
-    .filter((set) => set.done).length;
+  return [
+    ...Object.values(session.sets).flat(),
+    ...(session.extra ?? []).flatMap((e) => e.sets),
+  ].filter((set) => set.done).length;
+}
+
+function extraRank(extra: ExtraExercise): [number, number, number] {
+  return [
+    extra.sets.filter((set) => set.done).length,
+    extra.sets.length,
+    extra.sets.filter((set) => set.done).reduce((sum, set) => sum + set.reps, 0),
+  ];
+}
+
+/**
+ * Union extra exercises by id. For the same id, keep the copy with more
+ * completed sets, then more sets, then more completed reps; ties keep the
+ * later (local) copy. Whole-entry choice avoids resurrecting a deleted set
+ * by merging set-by-set.
+ */
+export function mergeExtra(
+  a: ExtraExercise[] | undefined,
+  b: ExtraExercise[] | undefined,
+): ExtraExercise[] | undefined {
+  if (!a?.length && !b?.length) return undefined;
+  const byId = new Map<string, ExtraExercise>();
+  for (const extra of [...(a ?? []), ...(b ?? [])]) {
+    const existing = byId.get(extra.id);
+    if (!existing) {
+      byId.set(extra.id, extra);
+      continue;
+    }
+    const rank = extraRank(extra);
+    const existingRank = extraRank(existing);
+    const incomingWins =
+      rank[0] > existingRank[0] ||
+      (rank[0] === existingRank[0] &&
+        (rank[1] > existingRank[1] || (rank[1] === existingRank[1] && rank[2] >= existingRank[2])));
+    const chosen = incomingWins ? extra : existing;
+    byId.set(extra.id, { ...chosen, name: chosen.name || existing.name || extra.name });
+  }
+  return [...byId.values()];
+}
+
+function mergeSession(a: Session, b: Session): Session {
+  const base =
+    sessionRank(b) > sessionRank(a) ||
+    (sessionRank(b) === sessionRank(a) && doneSets(b) >= doneSets(a))
+      ? b
+      : a;
+  const extra = mergeExtra(a.extra, b.extra);
+  return extra ? { ...base, extra } : { ...base, extra: undefined };
 }
 
 /**
@@ -133,8 +182,7 @@ export function mergeStates(local: State, server: State): State {
   const sessionsById = new Map<string, Session>();
   for (const session of [...server.sessions, ...local.sessions]) {
     const existing = sessionsById.get(session.id);
-    if (!existing || sessionRank(session) >= sessionRank(existing))
-      sessionsById.set(session.id, session);
+    sessionsById.set(session.id, existing ? mergeSession(existing, session) : session);
   }
   const sessions = [...sessionsById.values()].sort(
     (a, b) => a.date.localeCompare(b.date) || a.startedAt - b.startedAt || a.id.localeCompare(b.id),
@@ -156,12 +204,11 @@ export function mergeStates(local: State, server: State): State {
   );
   let draft: Session | null = null;
   for (const candidate of drafts) {
-    if (
-      !draft ||
-      candidate.startedAt > draft.startedAt ||
-      (candidate.id === draft.id && doneSets(candidate) >= doneSets(draft))
-    )
-      draft = candidate;
+    if (!draft || candidate.id !== draft.id) {
+      if (!draft || candidate.startedAt > draft.startedAt) draft = candidate;
+    } else {
+      draft = mergeSession(draft, candidate);
+    }
   }
 
   return {

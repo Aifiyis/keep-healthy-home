@@ -88,6 +88,48 @@ describe('mergeStates', () => {
     expect(mergeStates(local, server).sessions[0].notes).toBe('done');
   });
 
+  it('unions extra exercises by id and keeps the copy with more completed sets', () => {
+    const local = stateWith({
+      sessions: [
+        session('s1', {
+          finishedAt: 2000,
+          extra: [
+            { id: 'x1', name: 'Cable fly', sets: [{ kg: 5, reps: 12, done: true }] },
+            { id: 'x2', name: 'Walk', sets: [{ kg: 0, reps: 10, done: true }] },
+          ],
+        }),
+      ],
+      draft: session('s9', {
+        extra: [{ id: 'x3', name: 'Plank', sets: [{ kg: 0, reps: 30, done: false }] }],
+      }),
+    });
+    const server = stateWith({
+      sessions: [
+        session('s1', {
+          finishedAt: 3000,
+          extra: [
+            {
+              id: 'x1',
+              name: 'Cable fly',
+              sets: [
+                { kg: 5, reps: 12, done: true },
+                { kg: 5, reps: 10, done: true },
+              ],
+            },
+          ],
+        }),
+      ],
+      draft: session('s9', {
+        extra: [{ id: 'x4', name: 'Stretch', sets: [{ kg: 0, reps: 5, done: true }] }],
+      }),
+    });
+    const merged = mergeStates(local, server);
+    expect(merged.sessions[0].extra?.map((e) => e.id).sort()).toEqual(['x1', 'x2']);
+    expect(merged.sessions[0].extra?.find((e) => e.id === 'x1')?.sets).toHaveLength(2);
+    expect(merged.draft?.extra?.map((e) => e.id).sort()).toEqual(['x3', 'x4']);
+    expect(JSON.stringify(stripSensitive(merged))).toContain('Cable fly');
+  });
+
   it('drops a draft that was finished on the other device', () => {
     const local = stateWith({ draft: session('s9') });
     const server = stateWith({ sessions: [session('s9', { finishedAt: 2000 })] });

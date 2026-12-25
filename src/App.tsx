@@ -677,12 +677,11 @@ function WorkoutApp() {
         />
       </Suspense>
     );
-  const doneSets = draft
-      ? Object.values(draft.sets)
-          .flat()
-          .filter((s) => s.done).length
-      : 0,
-    totalSets = draft ? Object.values(draft.sets).flat().length : 0;
+  const draftSetLogs = draft
+      ? [...Object.values(draft.sets).flat(), ...(draft.extra ?? []).flatMap((e) => e.sets)]
+      : [],
+    doneSets = draftSetLogs.filter((s) => s.done).length,
+    totalSets = draftSetLogs.length;
   const syncLabel =
     syncStatus.kind === 'local'
       ? t('Local mode')

@@ -25,6 +25,16 @@ const session = z.object({
   energy: num.min(1).max(5).optional(),
   notes: z.string().max(2000).optional(),
   sets: z.record(z.string(), z.array(setLog).max(6)),
+  extra: z
+    .array(
+      z.object({
+        id: z.string().min(1).max(100),
+        name: z.string().min(1).max(80),
+        sets: z.array(setLog).max(12),
+      }),
+    )
+    .max(20)
+    .optional(),
 });
 export const stateSchema = z.object({
   startDate: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
