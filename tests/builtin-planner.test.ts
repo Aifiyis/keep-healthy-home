@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { buildPlan } from '../src/lib/builtin-planner';
 import { planSchema, type Profile } from '../src/lib/plan';
-import { planMuscles } from '../src/lib/exercise-catalog';
+import { exerciseCatalog, planMuscles } from '../src/lib/exercise-catalog';
 import { MUSCLES } from '../src/lib/muscles';
 
 const full = ['dumbbells', 'bench', 'incline-bench', 'chair', 'wall', 'support', 'mat'];
@@ -95,10 +95,38 @@ describe('buildPlan', () => {
   it('only uses equipment the person owns', () => {
     const wall = ids(profile({ equipment: ['wall'] }));
     for (const id of ['press', 'row', 'curl', 'squat']) expect(wall).not.toContain(id);
-    expect(wall).toContain('pushup');
+    // The selected wall actually shows up in the plan.
+    expect(
+      wall.some((id) =>
+        exerciseCatalog
+          .find((e) => e.id === id)
+          ?.requires?.flat()
+          .includes('wall'),
+      ),
+    ).toBe(true);
     const dumbbellsOnly = ids(profile({ equipment: ['dumbbells'] }));
     for (const id of ['press', 'row', 'curl']) expect(dumbbellsOnly).not.toContain(id);
-    expect(ids(profile({ equipment: ['dumbbells', 'chair'] }))).toContain('curl');
+    const withChair = ids(profile({ equipment: ['dumbbells', 'chair'] }));
+    expect(
+      withChair.some((id) =>
+        exerciseCatalog
+          .find((e) => e.id === id)
+          ?.requires?.flat()
+          .includes('dumbbells'),
+      ),
+    ).toBe(true);
+    // Every scheduled exercise's requirements are satisfied by owned kit.
+    for (const equipment of [['wall'], ['dumbbells'], ['dumbbells', 'chair'], []]) {
+      const owned = new Set(equipment);
+      for (const id of ids(profile({ equipment }))) {
+        const exercise = exerciseCatalog.find((e) => e.id === id)!;
+        for (const group of exercise.requires ?? [])
+          expect(
+            group.some((item) => owned.has(item)),
+            `${id} needs ${group}`,
+          ).toBe(true);
+      }
+    }
   });
 
   it('still builds a plan with no equipment', () => {
@@ -121,11 +149,18 @@ describe('buildPlan', () => {
   });
 
   it('shifts weighted rep ranges with goals', () => {
-    const rep = (goals: string[]) =>
-      buildPlan(profile({ goals })).exercises.find((e) => e.id === 'press')!.reps;
-    expect(rep(['Build muscle'])).toEqual([10, 12]);
-    expect(rep(['Get stronger'])).toEqual([8, 10]);
-    expect(rep([])).toEqual([8, 12]);
+    // Same selection across goals; compare one weighted [8,12] exercise.
+    const plans = [['Build muscle'], ['Get stronger'], []].map((goals) =>
+      buildPlan(profile({ goals })),
+    );
+    const target = plans[2].exercises.find(
+      (e) => e.weighted && e.reps[0] === 8 && e.reps[1] === 12,
+    )!;
+    expect(target).toBeTruthy();
+    const rep = (index: number) => plans[index].exercises.find((e) => e.id === target.id)!.reps;
+    expect(rep(0)).toEqual([10, 12]);
+    expect(rep(1)).toEqual([8, 10]);
+    expect(rep(2)).toEqual([8, 12]);
   });
 
   it('covers all requested muscles across the scheduled workouts', () => {
@@ -171,9 +206,16 @@ describe('buildPlan', () => {
       }),
     );
     const used = new Set(plan.workouts.flatMap((w) => w.exerciseIds));
-    expect([...used].some((id) => id.startsWith('band-'))).toBe(true);
-    expect([...used].some((id) => id.startsWith('kettlebell-'))).toBe(true);
-    expect(used.has('dead-hang') || used.has('assisted-pull-up')).toBe(true);
-    expect(used.has('cardio-machine-intervals') || used.has('steady-cardio-machine')).toBe(true);
+    const usesKit = (kit: string) =>
+      [...used].some((id) =>
+        exerciseCatalog
+          .find((e) => e.id === id)
+          ?.requires?.flat()
+          .includes(kit),
+      );
+    expect(usesKit('bands')).toBe(true);
+    expect(usesKit('kettlebell')).toBe(true);
+    expect(usesKit('pullup-bar')).toBe(true);
+    expect(usesKit('cardio')).toBe(true);
   });
 });

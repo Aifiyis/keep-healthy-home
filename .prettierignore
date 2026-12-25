@@ -4,3 +4,7 @@ pnpm-lock.yaml
 public/models
 data/musclewiki-workout/*.json
 public/exercise-index
+src/lib/core-catalog.generated.ts
+src/lib/quick-workouts.generated.ts
+data/musclewiki-routines/raw/*.json
+data/musclewiki-routines/list.json

@@ -1,6 +1,7 @@
 import { muscleNames, type Muscle } from './muscles';
 import { exercises, type Exercise } from './training';
 import type { Plan, Profile } from './plan';
+import { PROMOTED_EXERCISES } from './core-catalog.generated';
 
 type Tags = {
   muscles: readonly Muscle[];
@@ -9,6 +10,14 @@ type Tags = {
   avoidFor?: readonly string[];
   videoId?: string;
   regularOnly?: boolean;
+  /** Promoted-from-imported-library metadata (core-catalog.generated.ts). */
+  nameZh?: string;
+  difficulty?: string;
+  pattern?: string;
+  sourceCategory?: string;
+  videos?: { front: string | null; side: string | null };
+  instructionsEn?: string[];
+  promoted?: boolean;
 };
 
 export type CatalogExercise = Exercise & Tags;
@@ -840,10 +849,16 @@ const expanded: CatalogExercise[] = [
   },
 ];
 
+/** Hand-written core: 54 exercises with full Chinese copy and 3D/video demos. */
+export const HANDWRITTEN_COUNT = exercises.length + supplemental.length + expanded.length;
+
 export const exerciseCatalog: CatalogExercise[] = [
   ...exercises.map((exercise) => ({ ...exercise, ...tags[exercise.id] })),
   ...supplemental,
   ...expanded,
+  // Promoted slice of the imported library (see scripts/build-exercise-index.mjs):
+  // same planner parameters as the hand-written core, inferred deterministically.
+  ...PROMOTED_EXERCISES.map((exercise) => ({ ...exercise, promoted: true })),
 ];
 
 const catalogById = new Map(exerciseCatalog.map((exercise) => [exercise.id, exercise]));

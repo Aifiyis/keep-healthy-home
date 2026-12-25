@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { exerciseCatalog, matchingExercises } from '../src/lib/exercise-catalog';
 import { EQUIPMENT, type Profile } from '../src/lib/plan';
 import zhCN from '../src/locales/zh-CN';
+import { PROMOTED_NAME_ZH } from '../src/lib/core-catalog.generated';
 import { CATEGORIES } from '../src/lib/imported-exercises';
 
 const profile = (equipment: string[], experience: Profile['experience'] = 'returning') => ({
@@ -30,7 +31,11 @@ describe('exercise catalogue', () => {
         ...exercise.steps,
         ...(exercise.swap ? [exercise.swap] : []),
       ])
-        expect(zhCN, `${exercise.id}: ${text}`).toHaveProperty(text);
+        // Promoted exercise names translate via PROMOTED_NAME_ZH (merged in t()).
+        expect(
+          Object.hasOwn(zhCN, text) || Object.hasOwn(PROMOTED_NAME_ZH, text),
+          `${exercise.id}: ${text}`,
+        ).toBe(true);
     }
   });
 

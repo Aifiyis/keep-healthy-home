@@ -14,7 +14,7 @@ export default function ExerciseModal({ exercise, onClose }: Props) {
   const { t } = useI18n();
   const catalog = catalogExercise(exercise.catalogId ?? exercise.demo ?? '');
   const [playVideo, setPlayVideo] = useState(false);
-  const coreVideo = CORE_VIDEOS[exercise.catalogId ?? exercise.id];
+  const coreVideo = exercise.video ?? CORE_VIDEOS[exercise.catalogId ?? exercise.id];
   const [media, setMedia] = useState<'video' | '3d'>(coreVideo ? 'video' : '3d');
   return (
     <div className="modal-overlay" onClick={onClose}>
@@ -123,6 +123,7 @@ export default function ExerciseModal({ exercise, onClose }: Props) {
           </span>
           <span>{t(exercise.equipment)}</span>
           {!!catalog?.muscles.length && <span>{muscleNames(catalog.muscles, t)}</span>}
+          {catalog?.difficulty && <span>{t(catalog.difficulty)}</span>}
         </div>
         <div className="demo-instructions">
           <p className="movement-cue">{t(exercise.cue)}</p>
@@ -137,6 +138,16 @@ export default function ExerciseModal({ exercise, onClose }: Props) {
               {t(exercise.avoid)} {exercise.swap && t(exercise.swap)}
             </span>
           </div>
+          {!!catalog?.instructionsEn?.length && (
+            <details className="original-instructions">
+              <summary>{t('Original English instructions')}</summary>
+              <ol>
+                {catalog.instructionsEn.map((step) => (
+                  <li key={step}>{step}</li>
+                ))}
+              </ol>
+            </details>
+          )}
           <p className="small muted">
             {t(
               'Schematic guide, not a personalised technique assessment. Stop if pain appears or increases.',

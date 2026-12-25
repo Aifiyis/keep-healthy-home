@@ -1,6 +1,7 @@
 import { createContext, useContext } from 'react';
 import zhCN from '../locales/zh-CN';
 import { MUSCLE_LABELS } from './muscles';
+import { PROMOTED_NAME_ZH } from './core-catalog.generated';
 
 export type Locale = 'zh-CN' | 'en';
 type Values = Record<string, string | number>;
@@ -17,6 +18,7 @@ export const english: Translate = (message, values) =>
 export function translate(locale: Locale, message: string, values?: Values): string {
   if (locale === 'en') return english(message, values);
   if (Object.hasOwn(zhCN, message)) return english(zhCN[message], values);
+  if (Object.hasOwn(PROMOTED_NAME_ZH, message)) return english(PROMOTED_NAME_ZH[message], values);
   const targets = message.split(', ');
   if (targets.length > 1 && targets.every((name) => muscleNames.has(name)))
     return targets.map((name) => zhCN[name]).join('、');

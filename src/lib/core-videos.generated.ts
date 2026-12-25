@@ -325,4 +325,1046 @@ export const CORE_VIDEOS: Record<string, CoreVideo> = {
       'https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-push-down-front.mp4',
     side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-push-down-side.mp4',
   },
+  'mw-bodyweight-forward-lunge': {
+    name: 'Forward Lunge',
+    category: 'Bodyweight',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-bodyweight-forward-lunge-front_zb4K50d.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-bodyweight-forward-lunge-side_4k0dfH0.mp4',
+  },
+  'mw-bodyweight-bodyweight-pulse-squat': {
+    name: 'Bodyweight Pulse Squat',
+    category: 'Bodyweight',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-bodyweight-pulse-squat-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-bodyweight-pulse-squat-side.mp4',
+  },
+  'mw-bodyweight-bodyweight-standing-inverted-row': {
+    name: 'Bodyweight Standing Inverted Row',
+    category: 'Bodyweight',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-bodyweight-standing-inverted-row-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-bodyweight-standing-inverted-row-side.mp4',
+  },
+  'mw-bodyweight-single-legged-romanian-deadlifts': {
+    name: 'Single Legged Romanian Deadlifts',
+    category: 'Bodyweight',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-single-legged-romanian-deadlifts-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-single-legged-romanian-deadlifts-side.mp4',
+  },
+  'mw-bodyweight-bodyweight-plank-arm-lift': {
+    name: 'Bodyweight Plank Arm Lift',
+    category: 'Bodyweight',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-bodyweight-plank-arm-lift-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-bodyweight-plank-arm-lift-side.mp4',
+  },
+  'mw-bodyweight-bodyweight-incline-knee-push-up': {
+    name: 'Bodyweight Incline Knee Push Up',
+    category: 'Bodyweight',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-bodyweight-incline-knee-push-up-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-bodyweight-incline-knee-push-up-side.mp4',
+  },
+  'mw-bodyweight-bodyweight-knee-tricep-extension': {
+    name: 'Bodyweight Knee Tricep Extension',
+    category: 'Bodyweight',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-bodyweight-knee-tricep-extension-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-bodyweight-knee-tricep-extension-side.mp4',
+  },
+  'mw-bodyweight-walking-calf-raises': {
+    name: 'Walking Calf Raises',
+    category: 'Bodyweight',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-walking-calf-raises-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-walking-calf-raises-side.mp4',
+  },
+  'mw-bodyweight-bodyweight-underhand-inverted-row': {
+    name: 'Bodyweight Underhand Inverted Row',
+    category: 'Bodyweight',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-bodyweight-underhand-inverted-row-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-bodyweight-underhand-inverted-row-side.mp4',
+  },
+  'mw-bodyweight-assisted-bulgarian-split-squat': {
+    name: 'Assisted Bulgarian Split Squat',
+    category: 'Bodyweight',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-assisted-bulgarian-split-squat-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-assisted-bulgarian-split-squat-side.mp4',
+  },
+  'mw-bodyweight-bodyweight-heels-elevated-hip-thrust': {
+    name: 'Bodyweight Heels Elevated Hip Thrust',
+    category: 'Bodyweight',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-bodyweight-heels-elevated-hip-thrust-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-bodyweight-heels-elevated-hip-thrust-side.mp4',
+  },
+  'mw-bodyweight-push-up': {
+    name: 'Push Up',
+    category: 'Bodyweight',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-push-up-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-push-up-side.mp4',
+  },
+  'mw-bodyweight-bodyweight-inverted-curl': {
+    name: 'Bodyweight Inverted Curl',
+    category: 'Bodyweight',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-bodyweight-inverted-curl-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-bodyweight-inverted-curl-side.mp4',
+  },
+  'mw-bodyweight-bodyweight-russian-twist': {
+    name: 'Bodyweight Russian Twist',
+    category: 'Bodyweight',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-bodyweight-russian-twist-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-bodyweight-side-russian-twist-side.mp4',
+  },
+  'mw-bodyweight-bodyweight-standing-hamstring-curl': {
+    name: 'Bodyweight Standing Hamstring Curl',
+    category: 'Bodyweight',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Recovery-hamstring-curl-standing-bodyweight-single-leg-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Recovery-hamstring-curl-standing-bodyweight-single-leg-side.mp4',
+  },
+  'mw-bodyweight-bodyweight-box-squat': {
+    name: 'Bodyweight Box Squat',
+    category: 'Bodyweight',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-bodyweight-box-squat-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-bodyweight-box-squat-side.mp4',
+  },
+  'mw-bodyweight-glute-bridge-isometric-hold-single-alternate': {
+    name: 'Glute Bridge Isometric Hold Single Alternate',
+    category: 'Bodyweight',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Recovery-glute-bridge-isometric-hold-single-alternate-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Recovery-glute-bridge-isometric-hold-single-alternate-side.mp4',
+  },
+  'mw-bodyweight-oblique-crunch': {
+    name: 'Oblique Crunch',
+    category: 'Bodyweight',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-oblique-crunch-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-oblique-crunch-side.mp4',
+  },
+  'mw-bodyweight-leg-raised-push-up': {
+    name: 'Leg Raised Push Up',
+    category: 'Bodyweight',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-leg-raised-push-up-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-leg-raised-push-up-side.mp4',
+  },
+  'mw-bodyweight-inverted-row': {
+    name: 'Inverted Row',
+    category: 'Bodyweight',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-bodyweight-reverse-row-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-bodyweight-reverse-row-side.mp4',
+  },
+  'mw-bodyweight-bodyweight-close-grip-inverted-curl': {
+    name: 'Bodyweight Close Grip Inverted Curl',
+    category: 'Bodyweight',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-bodyweight-close-grip-inverted-curl-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-bodyweight-close-grip-inverted-curl-side.mp4',
+  },
+  'mw-bodyweight-bulgarian-split-squat': {
+    name: 'Bulgarian Split Squat',
+    category: 'Bodyweight',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-bulgarian-split-squat-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-bulgarian-split-squat-side.mp4',
+  },
+  'mw-bodyweight-bodyweight-feet-elevated-glute-bridge': {
+    name: 'Bodyweight Feet Elevated Glute Bridge',
+    category: 'Bodyweight',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-bodyweight-feet-elevated-glute-bridge-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-bodyweight-feet-elevated-glute-bridge-side.mp4',
+  },
+  'mw-bodyweight-situp': {
+    name: 'Situp',
+    category: 'Bodyweight',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-situp-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-situp-side.mp4',
+  },
+  'mw-bodyweight-heels-up-squat': {
+    name: 'Heels Up Squat',
+    category: 'Bodyweight',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-bodyweight-heels-up-squat-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-bodyweight-heels-up-squat-side.mp4',
+  },
+  'mw-bodyweight-bodyweight-standing-hamstring-curl-isometric': {
+    name: 'Bodyweight Standing Hamstring Curl Isometric',
+    category: 'Bodyweight',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Recovery-hamstring-curl-standing-isometric-bodyweight-single-leg-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Recovery-hamstring-curl-standing-isometric-bodyweight-single-leg-side.mp4',
+  },
+  'mw-dumbbells-dumbbell-neutral-overhead-press': {
+    name: 'Dumbbell Neutral Overhead Press',
+    category: 'Dumbbells',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-neutral-overhead-press-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-neutral-overhead-press-side.mp4',
+  },
+  'mw-dumbbells-dumbbell-split-squat': {
+    name: 'Dumbbell Split Squat',
+    category: 'Dumbbells',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-split-squat-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-split-squat-side.mp4',
+  },
+  'mw-dumbbells-dumbbell-squeeze-press': {
+    name: 'Dumbbell Squeeze Press',
+    category: 'Dumbbells',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-squeeze-press-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-squeeze-press-side.mp4',
+  },
+  'mw-dumbbells-dumbbell-laying-incline-row': {
+    name: 'Dumbbell Laying Incline Row',
+    category: 'Dumbbells',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-laying-incline-row-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-laying-incline-row-side.mp4',
+  },
+  'mw-dumbbells-dumbbell-swing': {
+    name: 'Dumbbell Swing',
+    category: 'Dumbbells',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-swing-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-swing-side.mp4',
+  },
+  'mw-dumbbells-seated-lateral-raise': {
+    name: 'Seated Lateral Raise',
+    category: 'Dumbbells',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-seated-lateral-raise-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-seated-lateral-raise-side.mp4',
+  },
+  'mw-dumbbells-dumbbell-sumo-squat': {
+    name: 'Dumbbell Sumo Squat',
+    category: 'Dumbbells',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-sumo-squat-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-sumo-squat-side.mp4',
+  },
+  'mw-dumbbells-dumbbell-seated-overhead-press': {
+    name: 'Dumbbell Seated Overhead Press',
+    category: 'Dumbbells',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-seated-overhead-press-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-seated-overhead-press-side.mp4',
+  },
+  'mw-dumbbells-dumbbell-wrist-curl': {
+    name: 'Dumbbell Wrist Curl',
+    category: 'Dumbbells',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-wrist-curl-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-wrist-curl-side.mp4',
+  },
+  'mw-dumbbells-dumbbell-superman': {
+    name: 'Dumbbell Superman',
+    category: 'Dumbbells',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-superman-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-superman-side.mp4',
+  },
+  'mw-dumbbells-dumbbell-incline-reverse-curl': {
+    name: 'Dumbbell Incline Reverse Curl',
+    category: 'Dumbbells',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-incline-reverse-curl-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-incline-reverse-curl-side.mp4',
+  },
+  'mw-dumbbells-dumbbell-seated-calf-raise': {
+    name: 'Dumbbell Seated Calf Raise',
+    category: 'Dumbbells',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-seated-calf-raise-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-seated-calf-raise-side.mp4',
+  },
+  'mw-dumbbells-dumbbell-tricep-kickback': {
+    name: 'Dumbbell Tricep Kickback',
+    category: 'Dumbbells',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-tricep-kickback-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-tricep-kickback-side.mp4',
+  },
+  'mw-dumbbells-dumbbell-neutral-bench-press': {
+    name: 'Dumbbell Neutral Bench Press',
+    category: 'Dumbbells',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-neutral-bench-press-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-neutral-bench-press-side.mp4',
+  },
+  'mw-dumbbells-dumbbell-goblet-step-up': {
+    name: 'Dumbbell Goblet Step Up',
+    category: 'Dumbbells',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-goblet-step-up-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-goblet-step-up-side.mp4',
+  },
+  'mw-dumbbells-dumbbell-single-arm-row-knee': {
+    name: 'Dumbbell Single Arm Row Knee',
+    category: 'Dumbbells',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-single-arm-row-knee-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-single-arm-row-knee-side.mp4',
+  },
+  'mw-dumbbells-dumbbell-seated-shrug': {
+    name: 'Dumbbell Seated Shrug',
+    category: 'Dumbbells',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-seated-shrug-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-seated-shrug-side.mp4',
+  },
+  'mw-dumbbells-dumbbell-superman-hold': {
+    name: 'Dumbbell Superman Hold',
+    category: 'Dumbbells',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-superman-hold-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-superman-hold-side.mp4',
+  },
+  'mw-dumbbells-dumbbell-single-leg-hip-thrust': {
+    name: 'Dumbbell Single Leg Hip Thrust',
+    category: 'Dumbbells',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-single-leg-hip-thrust-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-single-leg-hip-thrust-side.mp4',
+  },
+  'mw-dumbbells-dumbbell-box-squat': {
+    name: 'Dumbbell Box Squat',
+    category: 'Dumbbells',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-box-squat-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-box-squat-side.mp4',
+  },
+  'mw-dumbbells-dumbbell-farmer-walk': {
+    name: 'Dumbbell Farmer Walk',
+    category: 'Dumbbells',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-farmer-walk-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-farmer-walk-side.mp4',
+  },
+  'mw-dumbbells-dumbbell-leg-curl': {
+    name: 'Dumbbell Leg Curl',
+    category: 'Dumbbells',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-leg-curl-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-leg-curl-side.mp4',
+  },
+  'mw-dumbbells-dumbbell-chest-fly': {
+    name: 'Dumbbell Chest Fly',
+    category: 'Dumbbells',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-chest-fly-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-chest-fly-side.mp4',
+  },
+  'mw-dumbbells-dumbbell-neutral-seated-overhead-press': {
+    name: 'Dumbbell Neutral Seated Overhead Press',
+    category: 'Dumbbells',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-neutral-seated-overhead-press-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-neutral-seated-overhead-press-side.mp4',
+  },
+  'mw-dumbbells-dumbbell-twisting-curl': {
+    name: 'Dumbbell Twisting Curl',
+    category: 'Dumbbells',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-twisting-curl-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-twisting-curl-side.mp4',
+  },
+  'mw-dumbbells-dumbbell-bench-wrist-curl': {
+    name: 'Dumbbell Bench Wrist Curl',
+    category: 'Dumbbells',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-bench-wrist-curl-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-bench-wrist-curl-side.mp4',
+  },
+  'mw-dumbbells-dumbbell-calf-raise': {
+    name: 'Dumbbell Calf Raise',
+    category: 'Dumbbells',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-calf-raise-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-calf-raise-side.mp4',
+  },
+  'mw-dumbbells-dumbbell-single-arm-overhead-tricep-extension': {
+    name: 'Dumbbell Single Arm Overhead Tricep Extension',
+    category: 'Dumbbells',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-single-arm-overhead-tricep-extension-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-single-arm-overhead-tricep-extension-side.mp4',
+  },
+  'mw-dumbbells-dumbbell-supinated-row': {
+    name: 'Dumbbell Supinated Row',
+    category: 'Dumbbells',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-supinated-row-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-supinated-row-side.mp4',
+  },
+  'mw-dumbbells-dumbbell-side-plank-up-down': {
+    name: 'Dumbbell Side Plank Up Down',
+    category: 'Dumbbells',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-side-plank-up-down-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-side-plank-up-down-side.mp4',
+  },
+  'mw-band-band-single-arm-pulldown': {
+    name: 'Band Single Arm Pulldown',
+    category: 'Band',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Band-band-single-arm-pulldown-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Band-band-single-arm-pulldown-side.mp4',
+  },
+  'mw-band-band-romanian-deadlift': {
+    name: 'Band Romanian Deadlift',
+    category: 'Band',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Band-band-romanian-deadlift-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Band-band-romanian-deadlift-side.mp4',
+  },
+  'mw-band-band-squat': {
+    name: 'Band Squat',
+    category: 'Band',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Band-band-squat-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Band-band-squat-side.mp4',
+  },
+  'mw-band-band-single-arm-overhead-press': {
+    name: 'Band Single Arm Overhead Press',
+    category: 'Band',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-band-single-arm-overhead-press-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-band-single-arm-overhead-press-side.mp4',
+  },
+  'mw-band-band-single-arm-row': {
+    name: 'Band Single Arm Row',
+    category: 'Band',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Band-band-single-arm-row-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Band-band-single-arm-row-side.mp4',
+  },
+  'mw-band-band-reverse-curl': {
+    name: 'Band Reverse Curl',
+    category: 'Band',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-band-reverse-curl-front_iQSuy66.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-band-reverse-curl-side_Cez320W.mp4',
+  },
+  'mw-band-band-standing-chest-press': {
+    name: 'Band Standing Chest Press',
+    category: 'Band',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Band-band-standing-chest-press-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Band-band-standing-chest-press-side.mp4',
+  },
+  'mw-band-band-lateral-raise': {
+    name: 'Band Lateral Raise',
+    category: 'Band',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-band-lateral-raise-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-band-lateral-raise-side.mp4',
+  },
+  'mw-band-band-goblet-squat': {
+    name: 'Band Goblet Squat',
+    category: 'Band',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Band-band-goblet-squat-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Band-band-goblet-squat-side.mp4',
+  },
+  'mw-band-band-pushdown': {
+    name: 'Band Pushdown',
+    category: 'Band',
+    front: 'https://media.musclewiki.com/media/uploads/videos/branded/male-band-pushdown-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-band-pushdown-side.mp4',
+  },
+  'mw-band-band-kneeling-single-arm-pulldown': {
+    name: 'Band Kneeling Single Arm Pulldown',
+    category: 'Band',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-band-kneeling-single-arm-pulldown-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-band-kneeling-single-arm-pulldown-side.mp4',
+  },
+  'mw-band-band-glute-kickback': {
+    name: 'Band Glute Kickback',
+    category: 'Band',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Band-band-glute-kickback-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Band-band-glute-kickback-side.mp4',
+  },
+  'mw-band-band-leg-curl': {
+    name: 'Band Leg Curl',
+    category: 'Band',
+    front: 'https://media.musclewiki.com/media/uploads/videos/branded/male-band-leg-curl-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-band-leg-curl-side.mp4',
+  },
+  'mw-band-band-calf-raise': {
+    name: 'Band Calf Raise',
+    category: 'Band',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Band-band-calf-raise-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Band-band-calf-raise-side.mp4',
+  },
+  'mw-kettlebells-kettlebell-single-arm-farmers-walk': {
+    name: 'Kettlebell Single Arm Farmers Walk',
+    category: 'Kettlebells',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Recovery-farmers-walk-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Recovery-farmers-walk-side.mp4',
+  },
+  'mw-kettlebells-kettlebell-rear-delt-row': {
+    name: 'Kettlebell Rear Delt Row',
+    category: 'Kettlebells',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Kettlebells-kettlebell-rear-delt-row-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Kettlebells-kettlebell-rear-delt-row-side.mp4',
+  },
+  'mw-kettlebells-kettlebell-bench-press': {
+    name: 'Kettlebell Bench Press',
+    category: 'Kettlebells',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Kettlebells-bench-press-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Kettlebells-bench-press-side.mp4',
+  },
+  'mw-kettlebells-kettlebell-seated-overhead-press': {
+    name: 'Kettlebell Seated Overhead Press',
+    category: 'Kettlebells',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Kettlebells-kettlebell-seated-overhead-press-front_gleS9AJ.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Kettlebells-kettlebell-seated-overhead-press-side.mp4',
+  },
+  'mw-kettlebells-kettlebell-step-up': {
+    name: 'Kettlebell Step Up',
+    category: 'Kettlebells',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Kettlebells-kettlebell-step-up-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Kettlebells-kettlebell-step-up-side.mp4',
+  },
+  'mw-kettlebells-kettlebell-conventional-deadlift-double': {
+    name: 'Kettlebell Conventional Deadlift (Double)',
+    category: 'Kettlebells',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Kettlebells-conventional-deadlift-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Kettlebells-conventional-deadlift-side.mp4',
+  },
+  'mw-kettlebells-kettlebell-russian-twist': {
+    name: 'Kettlebell Russian Twist',
+    category: 'Kettlebells',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Kettlebells-kettlebell-russian-twist-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Kettlebells-kettlebell-russian-twist-side.mp4',
+  },
+  'mw-kettlebells-kettlebell-heels-up-goblet-squat': {
+    name: 'Kettlebell Heels Up Goblet Squat',
+    category: 'Kettlebells',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Kettlebells-kettlebell-heels-up-goblet-squat-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Kettlebells-kettlebell-heels-up-goblet-squat-side.mp4',
+  },
+  'mw-kettlebells-kettlebell-shrug-single': {
+    name: 'Kettlebell Shrug (Single)',
+    category: 'Kettlebells',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Kettlebells-kettlebell-shrug-single-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Kettlebells-kettlebell-shrug-single-side.mp4',
+  },
+  'mw-kettlebells-kettlebell-walking-farmers-march': {
+    name: 'Kettlebell Walking Farmers March',
+    category: 'Kettlebells',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Kettlebells-kettlebell-walking-farmers-march-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Kettlebells-kettlebell-walking-farmers-march-side.mp4',
+  },
+  'mw-kettlebells-kettlebell-standing-tricep-extension': {
+    name: 'Kettlebell Standing Tricep Extension',
+    category: 'Kettlebells',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Kettlebells-kettlebell-standing-tricep-extension-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Kettlebells-kettlebell-standing-tricep-extension-side.mp4',
+  },
+  'mw-kettlebells-kettlebell-single-arm-row': {
+    name: 'Kettlebell Single Arm Row',
+    category: 'Kettlebells',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Kettlebells-kettlebell-single-arm-row-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Kettlebells-kettlebell-single-arm-row-side.mp4',
+  },
+  'mw-kettlebells-kettlebell-goblet-curl': {
+    name: 'Kettlebell Goblet Curl',
+    category: 'Kettlebells',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Kettlebells-kettlebell-goblet-curl-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Kettlebells-kettlebell-goblet-curl-side.mp4',
+  },
+  'mw-kettlebells-kettlebell-romanian-deadlift': {
+    name: 'Kettlebell Romanian Deadlift',
+    category: 'Kettlebells',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Kettlebells-romanian-deadlift-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Kettlebells-romanian-deadlift-side.mp4',
+  },
+  'mw-barbell-barbell-step-up': {
+    name: 'Barbell Step Up',
+    category: 'Barbell',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-barbell-step-up-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-barbell-step-up-side.mp4',
+  },
+  'mw-barbell-barbell-hip-thrust': {
+    name: 'Barbell Hip Thrust',
+    category: 'Barbell',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-hip-thrust-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-hip-thrust-side.mp4',
+  },
+  'mw-barbell-barbell-wrist-curl': {
+    name: 'Barbell Wrist Curl',
+    category: 'Barbell',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-wrist-curl-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-wrist-curl-side.mp4',
+  },
+  'mw-barbell-barbell-shrug': {
+    name: 'Barbell Shrug',
+    category: 'Barbell',
+    front: 'https://media.musclewiki.com/media/uploads/videos/branded/male-barbell-shrug-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-barbell-shrug-side.mp4',
+  },
+  'mw-barbell-barbell-overhead-press': {
+    name: 'Barbell Overhead Press',
+    category: 'Barbell',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-overhead-press-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-overhead-press-side.mp4',
+  },
+  'mw-barbell-barbell-glute-bridge': {
+    name: 'Barbell Glute Bridge',
+    category: 'Barbell',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-barbell-glute-bridge-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-barbell-glute-bridge-side.mp4',
+  },
+  'mw-barbell-barbell-bench-press': {
+    name: 'Barbell Bench Press',
+    category: 'Barbell',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-barbell-bench-press-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-barbell-bench-press-side_KciuhbB.mp4',
+  },
+  'mw-barbell-barbell-bent-over-row': {
+    name: 'Barbell Bent Over Row',
+    category: 'Barbell',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-barbell-bent-over-row-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-barbell-bent-over-row-side.mp4',
+  },
+  'mw-barbell-barbell-seated-calf-raise': {
+    name: 'Barbell Seated Calf Raise',
+    category: 'Barbell',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-barbell-seated-calf-raise-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-barbell-seated-calf-raise-side.mp4',
+  },
+  'mw-barbell-barbell-side-step-up': {
+    name: 'Barbell Side Step Up',
+    category: 'Barbell',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-barbell-side-step-up-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-barbell-side-step-up-side.mp4',
+  },
+  'mw-barbell-barbell-laying-triceps-extensions': {
+    name: 'Barbell Laying Triceps Extensions',
+    category: 'Barbell',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-barbell-laying-tricep-extensions-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-barbell-laying-tricep-extensions-side.mp4',
+  },
+  'mw-barbell-barbell-curl': {
+    name: 'Barbell Curl',
+    category: 'Barbell',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-curl-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-curl-side.mp4',
+  },
+  'mw-barbell-barbell-wrist-extension': {
+    name: 'Barbell Wrist Extension',
+    category: 'Barbell',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-wrist-extension-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-wrist-extension-side.mp4',
+  },
+  'mw-barbell-barbell-situp': {
+    name: 'Barbell Situp',
+    category: 'Barbell',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-situp-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-situp-side.mp4',
+  },
+  'mw-plate-plate-overhead-carry': {
+    name: 'Plate Overhead Carry',
+    category: 'Plate',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-plate-overhead-carry-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-plate-overhead-carry-side.mp4',
+  },
+  'mw-plate-plate-lateral-lunge': {
+    name: 'Plate Lateral Lunge',
+    category: 'Plate',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-plate-lateral-lunge-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-plate-lateral-lunge-side.mp4',
+  },
+  'mw-plate-plate-squat': {
+    name: 'Plate Squat',
+    category: 'Plate',
+    front: 'https://media.musclewiki.com/media/uploads/videos/branded/male-plate-squat-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-plate-squat-side.mp4',
+  },
+  'mw-plate-plate-lateral-raise': {
+    name: 'Plate Lateral Raise',
+    category: 'Plate',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-plate-lateral-raise-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-plate-lateral-raise-side.mp4',
+  },
+  'mw-plate-plate-overhead-tricep-extension': {
+    name: 'Plate Overhead Tricep Extension',
+    category: 'Plate',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-plate-overhead-tricep-extension-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-plate-overhead-tricep-extension-side.mp4',
+  },
+  'mw-plate-plate-squat-hold': {
+    name: 'Plate Squat Hold',
+    category: 'Plate',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-plate-squat-hold-front_LrtgCLV.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-plate-squat-hold-side_mxmbCnO.mp4',
+  },
+  'mw-plate-plate-standing-twist': {
+    name: 'Plate Standing Twist',
+    category: 'Plate',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-plate-standing-twist-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-plate-standing-twist-side.mp4',
+  },
+  'mw-plate-plate-curl-to-overhead-press': {
+    name: 'Plate Curl To Overhead Press',
+    category: 'Plate',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-plate-curl-to-overhead-press-front_kQDPle2.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-plate-curl-to-overhead-press-side.mp4',
+  },
+  'mw-cables-cable-goblet-squat': {
+    name: 'Cable Goblet Squat',
+    category: 'Cables',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-goblet-squat-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-goblet-squat-side.mp4',
+  },
+  'mw-cables-cable-overhead-press': {
+    name: 'Cable Overhead Press',
+    category: 'Cables',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-cable-overhead-press-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-cable-overhead-press-side.mp4',
+  },
+  'mw-cables-cable-bench-press': {
+    name: 'Cable Bench Press',
+    category: 'Cables',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-bench-press-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-bench-press-side.mp4',
+  },
+  'mw-cables-cable-straight-arm-pull-in': {
+    name: 'Cable Straight Arm Pull In',
+    category: 'Cables',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-straight-arm-pull-in-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-straight-arm-pull-in-side.mp4',
+  },
+  'mw-cables-cable-single-arm-neutral-grip-row': {
+    name: 'Cable Single Arm Neutral Grip Row',
+    category: 'Cables',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-single-arm-neutral-grip-row-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-single-arm-neutral-grip-row-side.mp4',
+  },
+  'mw-cables-cable-bar-romanian-deadlift': {
+    name: 'Cable Bar Romanian Deadlift',
+    category: 'Cables',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-romanian-deadlift-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-romanian-deadlift-side.mp4',
+  },
+  'mw-cables-cable-oblique-pushdown': {
+    name: 'Cable Oblique Pushdown',
+    category: 'Cables',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-oblique-pushdown-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-oblique-pushdown-side.mp4',
+  },
+  'mw-cables-cable-bench-straight-leg-kickback': {
+    name: 'Cable Bench Straight Leg Kickback',
+    category: 'Cables',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-bench-straight-leg-kickback-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-bench-straight-leg-kickback-side.mp4',
+  },
+  'mw-cables-cable-low-bilateral-lateral-raise': {
+    name: 'Cable Low Bilateral Lateral Raise',
+    category: 'Cables',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-low-bilateral-lateral-raise-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-low-bilateral-lateral-raise-side.mp4',
+  },
+  'mw-cables-cable-bar-reverse-grip-curl': {
+    name: 'Cable Bar Reverse Grip Curl',
+    category: 'Cables',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-bar-reverse-grip-curl-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-bar-reverse-grip-curl-side.mp4',
+  },
+  'mw-cables-cable-chest-press': {
+    name: 'Cable Chest Press',
+    category: 'Cables',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-cable-chestpress-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-cable-chestpress-side.mp4',
+  },
+  'mw-cables-cable-single-arm-underhand-grip-row': {
+    name: 'Cable Single Arm Underhand Grip Row',
+    category: 'Cables',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-single-arm-underhand-grip-row-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-single-arm-underhand-grip-row-side.mp4',
+  },
+  'mw-cables-cable-bar-calve-raise': {
+    name: 'Cable Bar Calve Raise',
+    category: 'Cables',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-calf-raise-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-calf-raise-side.mp4',
+  },
+  'mw-cables-cable-30-degree-shrug': {
+    name: 'Cable 30 Degree Shrug',
+    category: 'Cables',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-30-degree-shrug-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-30-degree-shrug-side.mp4',
+  },
+  'mw-trx-trx-lateral-lunge': {
+    name: 'TRX Lateral Lunge',
+    category: 'TRX',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-trx-lateral-lunge-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-trx-lateral-lunge-side.mp4',
+  },
+  'mw-trx-trx-squat': {
+    name: 'TRX Squat',
+    category: 'TRX',
+    front: 'https://media.musclewiki.com/media/uploads/videos/branded/male-trx-squat-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-trx-squat-side.mp4',
+  },
+  'mw-trx-trx-forearm-plank': {
+    name: 'TRX Forearm Plank',
+    category: 'TRX',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-trx-forearm-plank-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-trx-forearm-plank-side.mp4',
+  },
+  'mw-trx-trx-pushup': {
+    name: 'TRX Pushup',
+    category: 'TRX',
+    front: 'https://media.musclewiki.com/media/uploads/videos/branded/male-trx-pushup-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-trx-pushup-side.mp4',
+  },
+  'mw-trx-trx-rotating-row': {
+    name: 'TRX Rotating Row',
+    category: 'TRX',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-trx-rotating-row-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-trx-rotating-row-side.mp4',
+  },
+  'mw-trx-trx-hamstring-curl': {
+    name: 'TRX Hamstring Curl',
+    category: 'TRX',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-trx-hamstring-curl-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-trx-hamstring-curl-side.mp4',
+  },
+  'mw-trx-trx-glute-bridge': {
+    name: 'TRX Glute Bridge',
+    category: 'TRX',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-trx-glute-bridge-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-trx-glute-bridge-side.mp4',
+  },
+  'mw-trx-trx-split-squat': {
+    name: 'TRX Split Squat',
+    category: 'TRX',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-trx-split-squat-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-trx-split-squat-side.mp4',
+  },
+  'mw-trx-trx-y-raise': {
+    name: 'TRX Y Raise',
+    category: 'TRX',
+    front: 'https://media.musclewiki.com/media/uploads/videos/branded/male-trx-y-raise-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-trx-y-raise-side.mp4',
+  },
+  'mw-trx-trx-oblique-crunch': {
+    name: 'TRX Oblique Crunch',
+    category: 'TRX',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-trx-oblique-crunch-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-trx-oblique-crunch-side.mp4',
+  },
+  'mw-medicine-ball-medicine-ball-squat-reach': {
+    name: 'Medicine Ball Squat Reach',
+    category: 'Medicine-Ball',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Medicine-Ball-squat-reach-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Medicine-Ball-squat-reach-side.mp4',
+  },
+  'mw-medicine-ball-medicine-ball-reverse-lunge': {
+    name: 'Medicine Ball Reverse Lunge',
+    category: 'Medicine-Ball',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Medicine-Ball-reverse-lunge-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Medicine-Ball-reverse-lunge-side.mp4',
+  },
+  'mw-medicine-ball-medicine-ball-plank': {
+    name: 'Medicine Ball Plank',
+    category: 'Medicine-Ball',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Medicine-Ball-plank-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Medicine-Ball-plank-side.mp4',
+  },
+  'mw-medicine-ball-medicine-ball-hip-abduction': {
+    name: 'Medicine Ball Hip Abduction',
+    category: 'Medicine-Ball',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Medicine-Ball-hip-abduction-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Medicine-Ball-hip-abduction-side.mp4',
+  },
+  'mw-medicine-ball-medicine-ball-pushup': {
+    name: 'Medicine Ball Pushup',
+    category: 'Medicine-Ball',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Medicine-Ball-pushup-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Medicine-Ball-pushup-side.mp4',
+  },
+  'mw-medicine-ball-medicine-ball-dead-bug': {
+    name: 'Medicine Ball Dead Bug',
+    category: 'Medicine-Ball',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Medicine-ball-medicine-ball-dead-bug-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Medicine-ball-medicine-ball-dead-bug-side.mp4',
+  },
+  'mw-medicine-ball-medicine-ball-overhead-reverse-lunge': {
+    name: 'Medicine Ball Overhead Reverse Lunge',
+    category: 'Medicine-Ball',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Medicine-Ball-overhead-reverse-lunge-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Medicine-Ball-overhead-reverse-lunge-side.mp4',
+  },
+  'mw-medicine-ball-medicine-ball-russian-twist': {
+    name: 'Medicine Ball Russian Twist',
+    category: 'Medicine-Ball',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Medicine-Ball-russian-twist-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Medicine-Ball-russian-twist-side.mp4',
+  },
+  'mw-bosu-ball-bosu-ball-squat': {
+    name: 'Bosu Ball Squat',
+    category: 'Bosu-Ball',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Bosu-Ball-squat-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Bosu-Ball-squat-side.mp4',
+  },
+  'mw-bosu-ball-bosu-ball-forearm-plank': {
+    name: 'Bosu Ball Forearm Plank',
+    category: 'Bosu-Ball',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Bosu-Ball-forearm-plank-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Bosu-Ball-forearm-plank-side.mp4',
+  },
+  'mw-bosu-ball-bosu-ball-hip-thrust': {
+    name: 'Bosu Ball Hip Thrust',
+    category: 'Bosu-Ball',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Bosu-Ball-hip-thrust-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Bosu-Ball-hip-thrust-side.mp4',
+  },
+  'mw-bosu-ball-bosu-ball-row': {
+    name: 'Bosu Ball Row',
+    category: 'Bosu-Ball',
+    front: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Bosu-Ball-row-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Bosu-Ball-row-side.mp4',
+  },
+  'mw-bosu-ball-split-squat': {
+    name: 'Split Squat',
+    category: 'Bosu-Ball',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-bodyweight-split-squat-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-bodyweight-split-squat-side.mp4',
+  },
+  'mw-bosu-ball-bosu-ball-superman': {
+    name: 'Bosu Ball Superman',
+    category: 'Bosu-Ball',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Bosu-Ball-superman-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Bosu-Ball-superman-side.mp4',
+  },
+  'mw-cardio-cardio-assault-bike': {
+    name: 'Cardio Assault Bike',
+    category: 'Cardio',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Cardio-cardio-assault-bike-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Cardio-cardio-assault-bike-side.mp4',
+  },
+  'mw-cardio-elliptical': {
+    name: 'Elliptical',
+    category: 'Cardio',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Cardio-elliptical-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Cardio-elliptical-side.mp4',
+  },
+  'mw-cardio-cardio-ski-erg': {
+    name: 'Cardio Ski Erg',
+    category: 'Cardio',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Cardio-cardio-ski-erg-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Cardio-cardio-ski-erg-side.mp4',
+  },
+  'mw-cardio-cardio-row-erg-rower-arms-only': {
+    name: 'Cardio Row Erg Rower Arms Only',
+    category: 'Cardio',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Cardio-cardio-row-erg-rower-arms-only-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Cardio-cardio-row-erg-rower-arms-only-side.mp4',
+  },
+  'mw-cardio-treadmill-jog': {
+    name: 'Treadmill Jog',
+    category: 'Cardio',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Cardio-treadmill-jog-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Cardio-treadmill-jog-side.mp4',
+  },
+  'mw-cardio-treadmill-walk': {
+    name: 'Treadmill Walk',
+    category: 'Cardio',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Cardio-treadmill-walk-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Cardio-treadmill-walk-side.mp4',
+  },
 };

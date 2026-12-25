@@ -124,6 +124,15 @@ const specialEquipment = new Set([
   'cable',
   'rope',
   'mat',
+  'plate',
+  'trx',
+  'medicine-ball',
+  'bosu-ball',
+  'wall',
+  'support',
+  'chair',
+  'bench',
+  'incline-bench',
 ]);
 
 function repsFor(e: Exercise, profile: Profile): [number, number] {
@@ -218,13 +227,21 @@ export function buildPlan(profile: Profile): Plan {
     while (chosen.length < count) {
       const coveredHere = new Set(chosen.flatMap((id) => catalogExercise(id)?.muscles ?? []));
       const groupsHere = new Set(chosen.map((id) => catalogExercise(id)?.group));
+      const patternOf = (id: string) => {
+        const exercise = catalogExercise(id);
+        return exercise?.pattern ?? exercise?.group ?? id;
+      };
+      const patternsHere = new Set(chosen.map(patternOf));
+      const minorHere = chosen.filter((id) =>
+        ['forearm', 'calf', 'hold'].includes(patternOf(id)),
+      ).length;
       let best: string | undefined;
       let bestScore = -Infinity;
       candidates.forEach((exercise, catalogIndex) => {
         if (chosen.includes(exercise.id)) return;
         let score = -catalogIndex / 100;
         const priorityIndex = priority.indexOf(exercise.id);
-        if (priorityIndex >= 0) score += Math.max(0, 34 - priorityIndex * 2);
+        if (priorityIndex >= 0) score += Math.max(0, 26 - priorityIndex * 2);
         for (const muscle of exercise.muscles) {
           if (targets.includes(muscle)) score += coveredHere.has(muscle) ? 2 : 9;
         }
@@ -247,6 +264,24 @@ export function buildPlan(profile: Profile): Plan {
         score -= repeats * 20;
         if (groupsHere.has(exercise.group)) score -= 5;
         if (exercise.id === 'march') score -= 8;
+        // Use the expanded catalogue, not just the template anchors:
+        // reward a movement pattern this session does not have yet,
+        // balanced muscle coverage, and difficulty that fits experience.
+        const pattern = exercise.pattern ?? exercise.group;
+        score += patternsHere.has(pattern) ? -6 : 5;
+        if (['forearm', 'calf', 'hold'].includes(pattern) && minorHere >= 1) score -= 8;
+        if (!targets.length) {
+          const fresh = exercise.muscles.filter((muscle) => !coveredHere.has(muscle)).length;
+          score += Math.min(9, fresh * 3);
+        }
+        if (exercise.promoted) score += 10;
+        const difficultyFit: Record<string, Record<string, number>> = {
+          new: { Novice: 4, Beginner: 3, Intermediate: -6 },
+          returning: { Novice: 2, Beginner: 4, Intermediate: 0 },
+          regular: { Novice: 0, Beginner: 2, Intermediate: 4 },
+        };
+        if (exercise.difficulty)
+          score += difficultyFit[profile.experience]?.[exercise.difficulty] ?? 0;
         if (score > bestScore) {
           bestScore = score;
           best = exercise.id;

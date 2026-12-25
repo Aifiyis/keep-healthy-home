@@ -280,6 +280,77 @@ export function minimumRotations(profile: Profile, candidateCount: number, requi
   return Math.min(MAX_WORKOUTS, Math.max(bySchedule, Math.ceil(requiredCount / count) || 1));
 }
 
+/** Cap the prompt catalogue: the core library is 200+ exercises now, so
+ *  pre-screen by target-muscle coverage, selected special equipment,
+ *  difficulty fit and pattern variety. Coverage picks always survive. */
+export const AI_CATALOGUE_CAP = 90;
+
+export function shortlistCandidates(
+  profile: Profile,
+  candidates: ReturnType<typeof matchingExercises>,
+  recommended: ReturnType<typeof matchingExercises>,
+  cap = AI_CATALOGUE_CAP,
+) {
+  if (candidates.length <= cap) return candidates;
+  const targets = new Set(profile.targetMuscles ?? []);
+  const owned = new Set(profile.equipment);
+  const special = new Set([
+    'bands',
+    'kettlebell',
+    'pullup-bar',
+    'cardio',
+    'barbell',
+    'cable',
+    'plate',
+    'trx',
+    'medicine-ball',
+    'bosu-ball',
+  ]);
+  const difficultyFit: Record<string, Record<string, number>> = {
+    new: { Novice: 4, Beginner: 3, Intermediate: -6 },
+    returning: { Novice: 2, Beginner: 4, Intermediate: 0 },
+    regular: { Novice: 0, Beginner: 2, Intermediate: 4 },
+  };
+  const chosen = [...recommended];
+  const chosenIds = new Set(chosen.map((exercise) => exercise.id));
+  const patternCount = new Map<string, number>();
+  const muscleCount = new Map<string, number>();
+  const note = (exercise: (typeof candidates)[number]) => {
+    const pattern = exercise.pattern ?? exercise.group;
+    patternCount.set(pattern, (patternCount.get(pattern) ?? 0) + 1);
+    for (const muscle of exercise.muscles)
+      muscleCount.set(muscle, (muscleCount.get(muscle) ?? 0) + 1);
+  };
+  chosen.forEach(note);
+  while (chosen.length < cap) {
+    let best: (typeof candidates)[number] | undefined;
+    let bestScore = -Infinity;
+    candidates.forEach((exercise, index) => {
+      if (chosenIds.has(exercise.id)) return;
+      let score = -index / 200;
+      for (const muscle of exercise.muscles) {
+        if (targets.has(muscle)) score += 8;
+        if (!(muscleCount.get(muscle) ?? 0)) score += 3;
+      }
+      const kit = exercise.requires?.flat() ?? [];
+      if (kit.some((id) => owned.has(id) && special.has(id))) score += 10;
+      else if (kit.some((id) => owned.has(id))) score += 3;
+      if (exercise.difficulty)
+        score += difficultyFit[profile.experience]?.[exercise.difficulty] ?? 0;
+      score -= (patternCount.get(exercise.pattern ?? exercise.group) ?? 0) * 4;
+      if (score > bestScore) {
+        bestScore = score;
+        best = exercise;
+      }
+    });
+    if (!best) break;
+    chosen.push(best);
+    chosenIds.add(best.id);
+    note(best);
+  }
+  return chosen;
+}
+
 export function plannerPrompt(profile: Profile, locale: Locale = 'en') {
   const targets = profile.targetMuscles ?? [];
   const candidates = matchingExercises(profile);
@@ -299,7 +370,8 @@ export function plannerPrompt(profile: Profile, locale: Locale = 'en') {
       'Your schedule has too few exercise slots for these muscle targets. Allow more minutes per session or select fewer muscles.',
     );
   }
-  const catalogue = candidates
+  const shortlist = shortlistCandidates(profile, candidates, recommended);
+  const catalogue = shortlist
     .map(
       (exercise) =>
         `- ${exercise.id}: ${exercise.name} | ${exercise.equipment} | kit: ${exercise.requires?.map((group) => group.join('/')).join(' + ') || 'none'} | target muscles: ${exercise.muscles.join(', ') || 'none'}`,
@@ -316,7 +388,7 @@ ${
     : 'No specific muscles selected. Choose a balanced plan using the available catalogue.'
 }
 
-Eligible catalogue (libraryId: movement | equipment | target muscles):
+Eligible catalogue${shortlist.length < candidates.length ? ` (pre-screened ${shortlist.length} of ${candidates.length} eligible exercises by equipment, target muscles, difficulty and movement-pattern variety; prescribe only from this list)` : ''} (libraryId: movement | equipment | target muscles):
 ${catalogue}`;
 }
 
