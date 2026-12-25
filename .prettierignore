@@ -2,3 +2,5 @@ dist
 coverage
 pnpm-lock.yaml
 public/models
+data/musclewiki-workout/*.json
+public/exercise-index
