@@ -228,7 +228,7 @@ export default function TodayTab({
               </span>
             </div>
             <div className="hero-visual">
-              {!modalOpen && <LazyMovementDemo exercise={heroDemo?.demo ?? 'march'} compact />}
+              {!modalOpen && <LazyMovementDemo exercise={heroDemo?.demo ?? 'squat'} compact />}
               <button onClick={() => onOpenExercise(heroDemo ?? currentExercises[0])}>
                 {t('Explore the movement')} <ArrowRight size={14} />
               </button>

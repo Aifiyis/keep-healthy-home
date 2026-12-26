@@ -11,7 +11,7 @@ import { intensityFromSets } from '../src/components/MuscleMap';
 
 describe('manual builder', () => {
   it('builds a valid weekly plan dealt across rotating workouts', () => {
-    const items = ['press', 'row', 'bridge', 'curl', 'calf', 'bird']
+    const items = ['press', 'row', 'bridge', 'curl', 'heel', 'bird']
       .map((id) => coreBuilderItem(id)!)
       .filter(Boolean);
     const plan = manualPlan(items, {

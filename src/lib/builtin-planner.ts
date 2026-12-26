@@ -64,7 +64,7 @@ const templates: string[][] = [
     'bridge',
     'heel',
     'dead-bug',
-    'calf',
+    'single-leg-calf-raise',
   ],
   [
     'split',
@@ -263,7 +263,6 @@ export function buildPlan(profile: Profile): Plan {
         const repeats = previous.filter((list) => list.includes(exercise.id)).length;
         score -= repeats * 20;
         if (groupsHere.has(exercise.group)) score -= 5;
-        if (exercise.id === 'march') score -= 8;
         // Use the expanded catalogue, not just the template anchors:
         // reward a movement pattern this session does not have yet,
         // balanced muscle coverage, and difficulty that fits experience.
@@ -345,10 +344,9 @@ export function buildPlan(profile: Profile): Plan {
   });
 
   const warmup = [
-    'March or walk gently for 3 minutes',
+    'Walk gently for 3 minutes',
     ...(allowed('squat') ? ['6 slow sit-to-stands'] : []),
     ...(allowed('pushup') ? ['6 gentle wall push-ups'] : []),
-    ...(allowed('calf') ? ['10 supported calf raises'] : []),
     'Practise your first exercise with no weight',
   ];
 

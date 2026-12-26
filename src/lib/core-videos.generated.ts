@@ -2,6 +2,7 @@
 // Core-library exercises matched to MuscleWiki demonstration videos by name
 // and equipment. Source data: data/musclewiki-workout (2026-12-26 snapshot).
 // Videos are hotlinked; the female variant replaces "/male-" with "/female-".
+// Exception: prone-w is hotlinked from repandrange.com (single angle).
 
 export type CoreVideo = {
   name: string;
@@ -19,6 +20,13 @@ export const CORE_VIDEOS: Record<string, CoreVideo> = {
     side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-bench-press-side_rqe1iTe.mp4',
   },
   row: {
+    name: 'Dumbbell Laying Incline Row',
+    category: 'Dumbbells',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-laying-incline-row-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-laying-incline-row-side.mp4',
+  },
+  'dumbbell-bent-over-row': {
     name: 'Dumbbell Row Bilateral',
     category: 'Dumbbells',
     front:
@@ -31,13 +39,6 @@ export const CORE_VIDEOS: Record<string, CoreVideo> = {
     front:
       'https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-glute-bridge-front.mp4',
     side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-glute-bridge-side.mp4',
-  },
-  calf: {
-    name: 'Calf Raises',
-    category: 'Bodyweight',
-    front:
-      'https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-calf-raises-front.mp4',
-    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-calf-raises-side.mp4',
   },
   split: {
     name: 'Split Squat',
@@ -81,7 +82,7 @@ export const CORE_VIDEOS: Record<string, CoreVideo> = {
       'https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-bodyweight-squat-front.mp4',
     side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-bodyweight-squat-side.mp4',
   },
-  'prone-w': {
+  'prone-yw': {
     name: 'I Into W',
     category: 'Recovery',
     front:
@@ -325,6 +326,12 @@ export const CORE_VIDEOS: Record<string, CoreVideo> = {
       'https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-push-down-front.mp4',
     side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-push-down-side.mp4',
   },
+  'prone-w': {
+    name: 'Prone W (Rep & Range)',
+    category: 'External',
+    front: 'https://repandrange.com/video/movement/prone-w.mp4',
+    side: null,
+  },
   'mw-bodyweight-forward-lunge': {
     name: 'Forward Lunge',
     category: 'Bodyweight',
@@ -373,13 +380,6 @@ export const CORE_VIDEOS: Record<string, CoreVideo> = {
     front:
       'https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-bodyweight-knee-tricep-extension-front.mp4',
     side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-bodyweight-knee-tricep-extension-side.mp4',
-  },
-  'mw-bodyweight-walking-calf-raises': {
-    name: 'Walking Calf Raises',
-    category: 'Bodyweight',
-    front:
-      'https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-walking-calf-raises-front.mp4',
-    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Bodyweight-walking-calf-raises-side.mp4',
   },
   'mw-bodyweight-bodyweight-underhand-inverted-row': {
     name: 'Bodyweight Underhand Inverted Row',
@@ -507,6 +507,13 @@ export const CORE_VIDEOS: Record<string, CoreVideo> = {
       'https://media.musclewiki.com/media/uploads/videos/branded/male-Recovery-hamstring-curl-standing-isometric-bodyweight-single-leg-front.mp4',
     side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Recovery-hamstring-curl-standing-isometric-bodyweight-single-leg-side.mp4',
   },
+  'mw-bodyweight-hand-side-plank': {
+    name: 'Hand Side Plank',
+    category: 'Bodyweight',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-bodyweight-hand-side-plank-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-bodyweight-hand-side-plank-side.mp4',
+  },
   'mw-dumbbells-dumbbell-neutral-overhead-press': {
     name: 'Dumbbell Neutral Overhead Press',
     category: 'Dumbbells',
@@ -528,12 +535,12 @@ export const CORE_VIDEOS: Record<string, CoreVideo> = {
       'https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-squeeze-press-front.mp4',
     side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-squeeze-press-side.mp4',
   },
-  'mw-dumbbells-dumbbell-laying-incline-row': {
-    name: 'Dumbbell Laying Incline Row',
+  'mw-dumbbells-dumbbell-single-arm-row-knee': {
+    name: 'Dumbbell Single Arm Row Knee',
     category: 'Dumbbells',
     front:
-      'https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-laying-incline-row-front.mp4',
-    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-laying-incline-row-side.mp4',
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-single-arm-row-knee-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-single-arm-row-knee-side.mp4',
   },
   'mw-dumbbells-dumbbell-swing': {
     name: 'Dumbbell Swing',
@@ -570,6 +577,13 @@ export const CORE_VIDEOS: Record<string, CoreVideo> = {
       'https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-wrist-curl-front.mp4',
     side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-wrist-curl-side.mp4',
   },
+  'mw-dumbbells-dumbbell-seated-calf-raise': {
+    name: 'Dumbbell Seated Calf Raise',
+    category: 'Dumbbells',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-seated-calf-raise-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-seated-calf-raise-side.mp4',
+  },
   'mw-dumbbells-dumbbell-superman': {
     name: 'Dumbbell Superman',
     category: 'Dumbbells',
@@ -583,13 +597,6 @@ export const CORE_VIDEOS: Record<string, CoreVideo> = {
     front:
       'https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-incline-reverse-curl-front.mp4',
     side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-incline-reverse-curl-side.mp4',
-  },
-  'mw-dumbbells-dumbbell-seated-calf-raise': {
-    name: 'Dumbbell Seated Calf Raise',
-    category: 'Dumbbells',
-    front:
-      'https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-seated-calf-raise-front.mp4',
-    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-seated-calf-raise-side.mp4',
   },
   'mw-dumbbells-dumbbell-tricep-kickback': {
     name: 'Dumbbell Tricep Kickback',
@@ -612,12 +619,12 @@ export const CORE_VIDEOS: Record<string, CoreVideo> = {
       'https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-goblet-step-up-front.mp4',
     side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-goblet-step-up-side.mp4',
   },
-  'mw-dumbbells-dumbbell-single-arm-row-knee': {
-    name: 'Dumbbell Single Arm Row Knee',
+  'mw-dumbbells-dumbbell-supinated-row': {
+    name: 'Dumbbell Supinated Row',
     category: 'Dumbbells',
     front:
-      'https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-single-arm-row-knee-front.mp4',
-    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-single-arm-row-knee-side.mp4',
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-supinated-row-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-supinated-row-side.mp4',
   },
   'mw-dumbbells-dumbbell-seated-shrug': {
     name: 'Dumbbell Seated Shrug',
@@ -625,13 +632,6 @@ export const CORE_VIDEOS: Record<string, CoreVideo> = {
     front:
       'https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-seated-shrug-front.mp4',
     side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-seated-shrug-side.mp4',
-  },
-  'mw-dumbbells-dumbbell-superman-hold': {
-    name: 'Dumbbell Superman Hold',
-    category: 'Dumbbells',
-    front:
-      'https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-superman-hold-front.mp4',
-    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-superman-hold-side.mp4',
   },
   'mw-dumbbells-dumbbell-single-leg-hip-thrust': {
     name: 'Dumbbell Single Leg Hip Thrust',
@@ -661,12 +661,26 @@ export const CORE_VIDEOS: Record<string, CoreVideo> = {
       'https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-leg-curl-front.mp4',
     side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-leg-curl-side.mp4',
   },
+  'mw-dumbbells-dumbbell-superman-hold': {
+    name: 'Dumbbell Superman Hold',
+    category: 'Dumbbells',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-superman-hold-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-superman-hold-side.mp4',
+  },
   'mw-dumbbells-dumbbell-chest-fly': {
     name: 'Dumbbell Chest Fly',
     category: 'Dumbbells',
     front:
       'https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-chest-fly-front.mp4',
     side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-chest-fly-side.mp4',
+  },
+  'mw-dumbbells-dumbbell-calf-raise': {
+    name: 'Dumbbell Calf Raise',
+    category: 'Dumbbells',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-calf-raise-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-calf-raise-side.mp4',
   },
   'mw-dumbbells-dumbbell-neutral-seated-overhead-press': {
     name: 'Dumbbell Neutral Seated Overhead Press',
@@ -689,13 +703,6 @@ export const CORE_VIDEOS: Record<string, CoreVideo> = {
       'https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-bench-wrist-curl-front.mp4',
     side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-bench-wrist-curl-side.mp4',
   },
-  'mw-dumbbells-dumbbell-calf-raise': {
-    name: 'Dumbbell Calf Raise',
-    category: 'Dumbbells',
-    front:
-      'https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-calf-raise-front.mp4',
-    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-calf-raise-side.mp4',
-  },
   'mw-dumbbells-dumbbell-single-arm-overhead-tricep-extension': {
     name: 'Dumbbell Single Arm Overhead Tricep Extension',
     category: 'Dumbbells',
@@ -703,19 +710,19 @@ export const CORE_VIDEOS: Record<string, CoreVideo> = {
       'https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-single-arm-overhead-tricep-extension-front.mp4',
     side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-single-arm-overhead-tricep-extension-side.mp4',
   },
-  'mw-dumbbells-dumbbell-supinated-row': {
-    name: 'Dumbbell Supinated Row',
+  'mw-dumbbells-dumbbell-row-unilateral': {
+    name: 'Dumbbell Row Unilateral',
     category: 'Dumbbells',
     front:
-      'https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-supinated-row-front.mp4',
-    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-supinated-row-side.mp4',
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-row-unilateral-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-row-unilateral-side.mp4',
   },
-  'mw-dumbbells-dumbbell-side-plank-up-down': {
-    name: 'Dumbbell Side Plank Up Down',
+  'mw-dumbbells-dumbbell-goblet-reverse-lunge': {
+    name: 'Dumbbell Goblet Reverse Lunge',
     category: 'Dumbbells',
     front:
-      'https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-side-plank-up-down-front.mp4',
-    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-dumbbell-side-plank-up-down-side.mp4',
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-goblet-reverse-lunge-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Dumbbells-dumbbell-goblet-reverse-lunge-side.mp4',
   },
   'mw-band-band-single-arm-pulldown': {
     name: 'Band Single Arm Pulldown',
@@ -786,6 +793,13 @@ export const CORE_VIDEOS: Record<string, CoreVideo> = {
     front: 'https://media.musclewiki.com/media/uploads/videos/branded/male-band-pushdown-front.mp4',
     side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-band-pushdown-side.mp4',
   },
+  'mw-band-band-calf-raise': {
+    name: 'Band Calf Raise',
+    category: 'Band',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Band-band-calf-raise-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Band-band-calf-raise-side.mp4',
+  },
   'mw-band-band-kneeling-single-arm-pulldown': {
     name: 'Band Kneeling Single Arm Pulldown',
     category: 'Band',
@@ -805,13 +819,6 @@ export const CORE_VIDEOS: Record<string, CoreVideo> = {
     category: 'Band',
     front: 'https://media.musclewiki.com/media/uploads/videos/branded/male-band-leg-curl-front.mp4',
     side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-band-leg-curl-side.mp4',
-  },
-  'mw-band-band-calf-raise': {
-    name: 'Band Calf Raise',
-    category: 'Band',
-    front:
-      'https://media.musclewiki.com/media/uploads/videos/branded/male-Band-band-calf-raise-front.mp4',
-    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Band-band-calf-raise-side.mp4',
   },
   'mw-kettlebells-kettlebell-single-arm-farmers-walk': {
     name: 'Kettlebell Single Arm Farmers Walk',
@@ -841,19 +848,19 @@ export const CORE_VIDEOS: Record<string, CoreVideo> = {
       'https://media.musclewiki.com/media/uploads/videos/branded/male-Kettlebells-kettlebell-seated-overhead-press-front_gleS9AJ.mp4',
     side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Kettlebells-kettlebell-seated-overhead-press-side.mp4',
   },
-  'mw-kettlebells-kettlebell-step-up': {
-    name: 'Kettlebell Step Up',
-    category: 'Kettlebells',
-    front:
-      'https://media.musclewiki.com/media/uploads/videos/branded/male-Kettlebells-kettlebell-step-up-front.mp4',
-    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Kettlebells-kettlebell-step-up-side.mp4',
-  },
   'mw-kettlebells-kettlebell-conventional-deadlift-double': {
     name: 'Kettlebell Conventional Deadlift (Double)',
     category: 'Kettlebells',
     front:
       'https://media.musclewiki.com/media/uploads/videos/branded/male-Kettlebells-conventional-deadlift-front.mp4',
     side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Kettlebells-conventional-deadlift-side.mp4',
+  },
+  'mw-kettlebells-kettlebell-step-up': {
+    name: 'Kettlebell Step Up',
+    category: 'Kettlebells',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Kettlebells-kettlebell-step-up-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Kettlebells-kettlebell-step-up-side.mp4',
   },
   'mw-kettlebells-kettlebell-russian-twist': {
     name: 'Kettlebell Russian Twist',
@@ -945,6 +952,13 @@ export const CORE_VIDEOS: Record<string, CoreVideo> = {
       'https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-overhead-press-front.mp4',
     side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-overhead-press-side.mp4',
   },
+  'mw-barbell-barbell-seated-calf-raise': {
+    name: 'Barbell Seated Calf Raise',
+    category: 'Barbell',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-barbell-seated-calf-raise-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-barbell-seated-calf-raise-side.mp4',
+  },
   'mw-barbell-barbell-glute-bridge': {
     name: 'Barbell Glute Bridge',
     category: 'Barbell',
@@ -966,20 +980,6 @@ export const CORE_VIDEOS: Record<string, CoreVideo> = {
       'https://media.musclewiki.com/media/uploads/videos/branded/male-barbell-bent-over-row-front.mp4',
     side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-barbell-bent-over-row-side.mp4',
   },
-  'mw-barbell-barbell-seated-calf-raise': {
-    name: 'Barbell Seated Calf Raise',
-    category: 'Barbell',
-    front:
-      'https://media.musclewiki.com/media/uploads/videos/branded/male-barbell-seated-calf-raise-front.mp4',
-    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-barbell-seated-calf-raise-side.mp4',
-  },
-  'mw-barbell-barbell-side-step-up': {
-    name: 'Barbell Side Step Up',
-    category: 'Barbell',
-    front:
-      'https://media.musclewiki.com/media/uploads/videos/branded/male-barbell-side-step-up-front.mp4',
-    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-barbell-side-step-up-side.mp4',
-  },
   'mw-barbell-barbell-laying-triceps-extensions': {
     name: 'Barbell Laying Triceps Extensions',
     category: 'Barbell',
@@ -993,6 +993,13 @@ export const CORE_VIDEOS: Record<string, CoreVideo> = {
     front:
       'https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-curl-front.mp4',
     side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Barbell-barbell-curl-side.mp4',
+  },
+  'mw-barbell-barbell-side-step-up': {
+    name: 'Barbell Side Step Up',
+    category: 'Barbell',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-barbell-side-step-up-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-barbell-side-step-up-side.mp4',
   },
   'mw-barbell-barbell-wrist-extension': {
     name: 'Barbell Wrist Extension',
@@ -1015,13 +1022,6 @@ export const CORE_VIDEOS: Record<string, CoreVideo> = {
       'https://media.musclewiki.com/media/uploads/videos/branded/male-plate-overhead-carry-front.mp4',
     side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-plate-overhead-carry-side.mp4',
   },
-  'mw-plate-plate-lateral-lunge': {
-    name: 'Plate Lateral Lunge',
-    category: 'Plate',
-    front:
-      'https://media.musclewiki.com/media/uploads/videos/branded/male-plate-lateral-lunge-front.mp4',
-    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-plate-lateral-lunge-side.mp4',
-  },
   'mw-plate-plate-squat': {
     name: 'Plate Squat',
     category: 'Plate',
@@ -1034,6 +1034,13 @@ export const CORE_VIDEOS: Record<string, CoreVideo> = {
     front:
       'https://media.musclewiki.com/media/uploads/videos/branded/male-plate-lateral-raise-front.mp4',
     side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-plate-lateral-raise-side.mp4',
+  },
+  'mw-plate-plate-lateral-lunge': {
+    name: 'Plate Lateral Lunge',
+    category: 'Plate',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-plate-lateral-lunge-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-plate-lateral-lunge-side.mp4',
   },
   'mw-plate-plate-overhead-tricep-extension': {
     name: 'Plate Overhead Tricep Extension',
@@ -1140,19 +1147,19 @@ export const CORE_VIDEOS: Record<string, CoreVideo> = {
       'https://media.musclewiki.com/media/uploads/videos/branded/male-cable-chestpress-front.mp4',
     side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-cable-chestpress-side.mp4',
   },
-  'mw-cables-cable-single-arm-underhand-grip-row': {
-    name: 'Cable Single Arm Underhand Grip Row',
-    category: 'Cables',
-    front:
-      'https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-single-arm-underhand-grip-row-front.mp4',
-    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-single-arm-underhand-grip-row-side.mp4',
-  },
   'mw-cables-cable-bar-calve-raise': {
     name: 'Cable Bar Calve Raise',
     category: 'Cables',
     front:
       'https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-calf-raise-front.mp4',
     side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-calf-raise-side.mp4',
+  },
+  'mw-cables-cable-single-arm-underhand-grip-row': {
+    name: 'Cable Single Arm Underhand Grip Row',
+    category: 'Cables',
+    front:
+      'https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-single-arm-underhand-grip-row-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-Cables-cable-single-arm-underhand-grip-row-side.mp4',
   },
   'mw-cables-cable-30-degree-shrug': {
     name: 'Cable 30 Degree Shrug',
@@ -1208,18 +1215,18 @@ export const CORE_VIDEOS: Record<string, CoreVideo> = {
       'https://media.musclewiki.com/media/uploads/videos/branded/male-trx-glute-bridge-front.mp4',
     side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-trx-glute-bridge-side.mp4',
   },
+  'mw-trx-trx-y-raise': {
+    name: 'TRX Y Raise',
+    category: 'TRX',
+    front: 'https://media.musclewiki.com/media/uploads/videos/branded/male-trx-y-raise-front.mp4',
+    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-trx-y-raise-side.mp4',
+  },
   'mw-trx-trx-split-squat': {
     name: 'TRX Split Squat',
     category: 'TRX',
     front:
       'https://media.musclewiki.com/media/uploads/videos/branded/male-trx-split-squat-front.mp4',
     side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-trx-split-squat-side.mp4',
-  },
-  'mw-trx-trx-y-raise': {
-    name: 'TRX Y Raise',
-    category: 'TRX',
-    front: 'https://media.musclewiki.com/media/uploads/videos/branded/male-trx-y-raise-front.mp4',
-    side: 'https://media.musclewiki.com/media/uploads/videos/branded/male-trx-y-raise-side.mp4',
   },
   'mw-trx-trx-oblique-crunch': {
     name: 'TRX Oblique Crunch',

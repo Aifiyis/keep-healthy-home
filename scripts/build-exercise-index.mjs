@@ -76,23 +76,27 @@ const APP_MUSCLES = new Set([
  * exercise, matched by hand only where both the movement name and the
  * equipment agree. Deliberately unmapped (no equivalent, or only a
  * different-equipment lookalike): squat (sit-to-stand), heel (heel slide),
- * pushup (wall push-up), march, wc-bench-hops, heel-dig-bridge,
+ * pushup (wall push-up), wc-bench-hops, heel-dig-bridge,
  * suitcase-carry (no single-dumbbell version), band-glute-bridge-abduction,
- * marching-glute-bridge.
+ * marching-glute-bridge. Marching in place and the supported calf raise
+ * were removed from the core library on 2026-12-26 and stay unmapped.
  */
 const CORE_VIDEO_MAP = {
   press: { category: 'Dumbbells', name: 'Dumbbell Bench Press' },
-  row: { category: 'Dumbbells', name: 'Dumbbell Row Bilateral' },
+  // Chest-supported incline-bench row; the unsupported bilateral row is
+  // its own core exercise (dumbbell-bent-over-row) below.
+  row: { category: 'Dumbbells', name: 'Dumbbell Laying Incline Row' },
+  'dumbbell-bent-over-row': { category: 'Dumbbells', name: 'Dumbbell Row Bilateral' },
   bridge: { category: 'Bodyweight', name: 'Glute Bridge' },
-  calf: { category: 'Bodyweight', name: 'Calf Raises' },
   split: { category: 'Bodyweight', name: 'Split Squat' },
   bird: { category: 'Bodyweight', name: 'Bird Dog' },
   curl: { category: 'Dumbbells', name: 'Dumbbell Curl' },
   'wc-barbell-reverse-lunge': { category: 'Barbell', name: 'Barbell Reverse Lunge' },
   'wc-cable-face-pull': { category: 'Cables', name: 'Cable Rope Face Pulls' },
   'bodyweight-squat': { category: 'Bodyweight', name: 'Bodyweight Squat' },
-  // Prone, arms overhead then elbows bent into a W: same pattern as prone-w.
-  'prone-w': { category: 'Recovery', name: 'I Into W' },
+  // Prone, arms overhead in a Y then elbows bent into a W. The plain
+  // prone W raise uses an external clip (CORE_EXTERNAL_VIDEOS below).
+  'prone-yw': { category: 'Recovery', name: 'I Into W' },
   'dumbbell-wrist-extension': { category: 'Dumbbells', name: 'Dumbbell Wrist Extension' },
   'goblet-squat': { category: 'Dumbbells', name: 'Dumbbell Goblet Squat' },
   'dumbbell-romanian-deadlift': { category: 'Dumbbells', name: 'Dumbbell Romanian Deadlift' },
@@ -131,6 +135,21 @@ const CORE_VIDEO_MAP = {
   // No seated cable row in Cables; the standing row matches our sit-or-stand cue.
   'cable-row': { category: 'Cables', name: 'Cable Row Bar Standing Row' },
   'cable-triceps-pushdown': { category: 'Cables', name: 'Cable Rope Pushdown' },
+};
+
+/**
+ * Core exercises with no MuscleWiki equivalent, hotlinked from elsewhere.
+ * prone-w: 7-second demonstration clip from Rep & Range's exercise atlas
+ * (https://repandrange.com/workouts/exercise-atlas/prone-w), single
+ * camera angle, so side stays null and the player shows one view.
+ */
+const CORE_EXTERNAL_VIDEOS = {
+  'prone-w': {
+    name: 'Prone W (Rep & Range)',
+    category: 'External',
+    front: 'https://repandrange.com/video/movement/prone-w.mp4',
+    side: null,
+  },
 };
 
 const slugify = (text) =>
@@ -244,6 +263,7 @@ function renderCoreVideos(entries) {
 // Core-library exercises matched to MuscleWiki demonstration videos by name
 // and equipment. Source data: data/musclewiki-workout (2026-12-26 snapshot).
 // Videos are hotlinked; the female variant replaces "/male-" with "/female-".
+// Exception: prone-w is hotlinked from repandrange.com (single angle).
 
 export type CoreVideo = {
   name: string;
@@ -768,6 +788,14 @@ function selectPromoted(byCategoryName, coreNames, coreTargets) {
           ),
       )
       .filter((exercise) => !coreTargets.has(`${category}|${exercise.name}`))
+      // Removed from the core library on purpose (2026-12-26): do not let
+      // the imported equivalents be promoted straight back in.
+      .filter(
+        (exercise) =>
+          !['Bodyweight|Calf Raises', 'Bodyweight|Walking Calf Raises'].includes(
+            `${category}|${exercise.name}`,
+          ),
+      )
       .filter(
         (exercise) =>
           !coreNames.has(
@@ -984,6 +1012,8 @@ async function main() {
   }
   if (failures.length)
     throw new Error(`Core video mapping targets missing:\n  ${failures.join('\n  ')}`);
+  for (const [coreId, video] of Object.entries(CORE_EXTERNAL_VIDEOS))
+    coreEntries.push([coreId, video]);
   // Promote a curated slice into the core catalogue. Dedupe against the
   // hand-written 54 by their names (parsed from source) and by the
   // video-mapping targets above.

@@ -229,7 +229,13 @@ describe('core video mapping', () => {
       const urls = [video.front, video.side].filter((url) => url !== null);
       expect(urls.length, coreId).toBeGreaterThan(0);
       for (const url of urls)
-        expect(url, coreId).toMatch(/^https:\/\/media\.musclewiki\.com\/.*\.mp4$/);
+        // prone-w has no MuscleWiki equivalent; its clip is hotlinked
+        // from Rep & Range instead (see CORE_EXTERNAL_VIDEOS).
+        expect(url, coreId).toMatch(
+          coreId === 'prone-w'
+            ? /^https:\/\/repandrange\.com\/video\/movement\/prone-w\.mp4$/
+            : /^https:\/\/media\.musclewiki\.com\/.*\.mp4$/,
+        );
     }
   });
 });

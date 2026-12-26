@@ -31,11 +31,12 @@ const tags: Record<string, Tags> = {
   },
   row: {
     muscles: ['back', 'biceps'],
-    requires: [['dumbbells'], ['bench', 'incline-bench', 'chair', 'support']],
+    // Chest-supported on an incline bench (matches its demonstration
+    // video); without one the planner uses other row variants instead.
+    requires: [['dumbbells'], ['incline-bench']],
   },
   bridge: { muscles: ['glutes'] },
   heel: { muscles: ['abdominals'] },
-  calf: { muscles: ['calves'], requires: [['support', 'wall']], avoidFor: ['Ankle / foot'] },
   split: {
     muscles: ['quadriceps', 'glutes'],
     requires: [['support', 'wall']],
@@ -49,28 +50,12 @@ const tags: Record<string, Tags> = {
   bird: { muscles: ['abdominals', 'obliques'], avoidFor: ['Wrist / hand'] },
   curl: {
     muscles: ['biceps'],
-    requires: [['dumbbells'], ['bench', 'incline-bench', 'chair']],
+    requires: [['dumbbells']],
     avoidFor: ['Elbow'],
   },
 };
 
 const supplemental: CatalogExercise[] = [
-  {
-    id: 'march',
-    name: 'Marching in place',
-    group: 'Warm-up & cardio',
-    range: [20, 30],
-    equipment: 'None',
-    muscles: [],
-    cue: 'Stand tall. Easy breathing.',
-    steps: [
-      'Stand tall with feet hip width apart, near a wall or chair if you want something to touch.',
-      'March on the spot, lifting each knee to a comfortable height and swinging your arms gently.',
-      'Keep the pace conversational. Count each step with the left foot.',
-    ],
-    avoid: 'Avoid rushing or lifting your knees higher than feels easy.',
-    swap: 'Walk gently on the spot if marching bothers your hips or knees.',
-  },
   // Video IDs from Workout Cool's MIT-licensed data/sample-exercises.csv.
   {
     id: 'wc-barbell-reverse-lunge',
@@ -186,6 +171,22 @@ const supplemental: CatalogExercise[] = [
       'Pause and lower slowly.',
     ],
     avoid: 'Avoid shrugging or lifting your chest to gain height.',
+  },
+  {
+    id: 'prone-yw',
+    name: 'Prone Y to W',
+    group: 'Upper back',
+    range: [6, 10],
+    equipment: 'Floor',
+    muscles: ['back', 'traps', 'shoulders'],
+    avoidFor: ['Shoulder', 'Upper back / neck'],
+    cue: 'Reach into a Y, then pull into a W.',
+    steps: [
+      'Lie face down with arms extended overhead in a Y shape, thumbs up.',
+      'Lift your arms slightly, then bend your elbows and pull them down beside your ribs into a W, squeezing your shoulder blades.',
+      'Extend back to the Y under control, then lower and repeat.',
+    ],
+    avoid: 'Avoid shrugging towards your ears or lifting your chest off the floor.',
   },
   {
     id: 'dumbbell-wrist-extension',
@@ -356,6 +357,24 @@ const expanded: CatalogExercise[] = [
       'Pull your elbow towards your hip, then lower slowly and switch sides.',
     ],
     avoid: 'Avoid twisting your trunk or shrugging.',
+  },
+  {
+    id: 'dumbbell-bent-over-row',
+    name: 'Dumbbell bent-over row',
+    group: 'Back & arms',
+    range: [8, 12],
+    weighted: true,
+    equipment: 'Two dumbbells',
+    muscles: ['back', 'biceps', 'traps'],
+    requires: [['dumbbells']],
+    avoidFor: ['Lower back', 'Shoulder', 'Elbow'],
+    cue: 'Hinge flat. Pull both elbows back.',
+    steps: [
+      'Hold a dumbbell in each hand and hinge at the hips with a flat back, knees soft.',
+      'Let the weights hang below your shoulders, then pull both elbows back towards your hips.',
+      'Squeeze your shoulder blades, lower slowly, and keep the hinge until the set ends.',
+    ],
+    avoid: 'Avoid rounding your back, standing up to swing the weights or shrugging.',
   },
   {
     id: 'dumbbell-step-up',

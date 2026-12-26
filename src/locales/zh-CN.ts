@@ -1243,6 +1243,13 @@ const zhCN: Record<string, string> = {
     '手肘保持在躯干两侧，双手向下压。',
   'Let your hands rise slowly without your elbows drifting forwards.':
     '双手缓慢上升，避免手肘向前移。',
+  'Standing dumbbell curl': '站姿弯举',
+  'Chest-supported incline dumbbell row': '支撑划船',
+  'Dumbbell bent-over row': '双哑铃铰链划船',
+  'Prone Y to W': '俯卧YW',
+  'Bird dog': '鸟狗式',
+  'Two dumbbells + incline bench': '两只哑铃和上斜训练凳',
+  'Walk gently for 3 minutes': '轻松步行 3 分钟',
   'Supported dumbbell row': '支撑哑铃划船',
   'Two dumbbells + bench, chair or support': '两只哑铃和训练凳、椅子或支撑物',
   'Support yourself well. Elbows to hips.': '支撑稳固，肘部向髋部拉。',
@@ -1530,6 +1537,51 @@ const zhCN: Record<string, string> = {
   '{sets} sets × {count} reps': '{sets} 组 × {count} 次',
   '{sets} sets × {count} sec': '{sets} 组 × {count} 秒',
   'Source: MuscleWiki workouts': '来源：MuscleWiki 现成训练',
+  'Chest on the bench. Elbows to hips.': '胸部贴凳，肘部向髋部拉。',
+  'Set an incline bench to a low angle and lie chest-down on it with feet planted.':
+    '将上斜凳调到低角度，俯卧让胸部贴住凳面，双脚踩实。',
+  'Let light dumbbells hang below your shoulders with a long neck.':
+    '轻哑铃垂于肩下，颈部保持延展。',
+  'Pull your elbows towards your hips, squeeze your shoulder blades, then lower slowly.':
+    '肘部向髋部拉，夹紧肩胛骨，再缓慢下放。',
+  'Avoid lifting your chest off the bench, shrugging or swinging the weights.':
+    '避免胸部离开凳面、耸肩或甩动哑铃。',
+  'Hinge flat. Pull both elbows back.': '屈髋保持背平，双肘向后拉。',
+  'Hold a dumbbell in each hand and hinge at the hips with a flat back, knees soft.':
+    '双手各握一只哑铃，屈髋俯身，背部平直，膝盖微屈。',
+  'Let the weights hang below your shoulders, then pull both elbows back towards your hips.':
+    '哑铃垂于肩下，双肘向髋部方向后拉。',
+  'Squeeze your shoulder blades, lower slowly, and keep the hinge until the set ends.':
+    '夹紧肩胛骨，缓慢下放，整组保持屈髋姿势。',
+  'Avoid rounding your back, standing up to swing the weights or shrugging.':
+    '避免弓背、起身甩动哑铃或耸肩。',
+  'Reach into a Y, then pull into a W.': '先伸展成 Y，再拉成 W。',
+  'Lie face down with arms extended overhead in a Y shape, thumbs up.':
+    '俯卧，双臂向头顶方向伸展成 Y 形，拇指朝上。',
+  'Lift your arms slightly, then bend your elbows and pull them down beside your ribs into a W, squeezing your shoulder blades.':
+    '双臂微微抬起，屈肘将肘部拉到肋骨两侧成 W 形，夹紧肩胛骨。',
+  'Extend back to the Y under control, then lower and repeat.':
+    '有控制地伸展回 Y 形，再放下重复。',
+  'Avoid shrugging towards your ears or lifting your chest off the floor.':
+    '避免耸肩贴耳或让胸部离开地面。',
+  'Reach long. Keep hips level.': '向远伸展，保持双髋水平。',
+  'Gently brace your abdomen, then reach one arm forwards and the opposite leg backwards until both are level with your trunk.':
+    '轻轻收紧腹部，一侧手臂向前伸、对侧腿向后伸，直到与躯干同高。',
+  'Hold for 2–3 seconds with your pelvis steady, return to the floor, then switch sides.':
+    '保持骨盆稳定停留 2–3 秒，收回落地，再换侧。',
+  'Avoid twisting your pelvis, arching your back or lifting limbs higher than your trunk.':
+    '避免骨盆旋转、腰背拱起或把肢体抬得高于躯干。',
+  'Easier: slide the foot back along the floor first, and only lift the arm and leg once that feels steady.':
+    '降阶版：先只把脚沿地面向后滑，稳定后再抬起手臂和腿。',
+  'Stand tall. Elbows stay close.': '站直，手肘贴近身体。',
+  'Stand tall with feet hip width apart and light dumbbells by your sides, palms facing forwards.':
+    '双脚与髋同宽站直，轻哑铃放于身体两侧，掌心朝前。',
+  'Curl both weights towards your shoulders, keeping your elbows tucked by your ribs.':
+    '双手将哑铃弯举至肩部方向，手肘贴紧肋骨两侧。',
+  'Lower slowly to straight arms without rocking your trunk.':
+    '缓慢下放至手臂伸直，躯干不要晃动。',
+  'Avoid swinging the weights, leaning backwards or holding your breath.':
+    '避免甩动哑铃、身体后仰或憋气。',
 };
 
 export default zhCN;

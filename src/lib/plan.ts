@@ -234,10 +234,9 @@ export function classicPlan(): Plan {
       },
     ],
     warmup: [
-      'Walk or march gently for 3 minutes',
+      'Walk gently for 3 minutes',
       '8 comfortable sit-to-stands',
       '8 gentle wall push-ups',
-      '10 supported calf raises',
       'Practise your first exercise with no weight',
     ],
     progression:

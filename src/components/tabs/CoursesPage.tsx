@@ -12,7 +12,7 @@ const courses = [
     equipment: 'Chair and wall',
     sessions: [
       { title: 'Squat and push', ids: ['squat', 'pushup', 'bridge'] },
-      { title: 'Hips and core', ids: ['calf', 'bridge', 'heel'] },
+      { title: 'Hips and core', ids: ['single-leg-calf-raise', 'bridge', 'heel'] },
     ],
   },
   {
