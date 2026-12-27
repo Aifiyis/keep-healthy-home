@@ -317,8 +317,7 @@ async function authRequest(
       const data = (await response.json().catch(() => ({}))) as Record<string, unknown>;
       return { status: response.status, data };
     } catch {
-      if (attempt === 0)
-        await new Promise((resolve) => setTimeout(resolve, authRetryDelayMs));
+      if (attempt === 0) await new Promise((resolve) => setTimeout(resolve, authRetryDelayMs));
     }
   }
   return null;

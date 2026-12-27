@@ -493,18 +493,18 @@ export default function SetupWizard({
           )}
         </div>
         {entry === 'weekly' && (
-        <ol className="setup-progress" aria-label={t('Progress')}>
-          {STEPS.map((label, i) => (
-            <li
-              key={label}
-              aria-current={i === step ? 'step' : undefined}
-              data-state={i < step ? 'done' : i === step ? 'now' : 'todo'}
-            >
-              <span className="setup-bar" />
-              <span className="setup-step-label">{t(label)}</span>
-            </li>
-          ))}
-        </ol>
+          <ol className="setup-progress" aria-label={t('Progress')}>
+            {STEPS.map((label, i) => (
+              <li
+                key={label}
+                aria-current={i === step ? 'step' : undefined}
+                data-state={i < step ? 'done' : i === step ? 'now' : 'todo'}
+              >
+                <span className="setup-bar" />
+                <span className="setup-step-label">{t(label)}</span>
+              </li>
+            ))}
+          </ol>
         )}
       </header>
 
@@ -520,716 +520,729 @@ export default function SetupWizard({
           />
         ) : (
           <>
-        {step === 0 && (
-          <section className="setup-section">
-            <h1 id="setup-title" ref={heading} tabIndex={-1}>
-              {t("Let's build your plan.")}
-            </h1>
-            <p className="muted">
-              {t(
-                'A few questions so your programme fits your body, injuries, equipment and schedule. Your answers stay on this device until you request an AI plan.',
-              )}
-            </p>
-            {hasExistingLog && onKeepClassic && (
-              <div className="card setup-keep">
-                <div>
-                  <strong>{t('Already training here?')}</strong>
-                  <p className="small muted">
-                    {t('Keep your current programme and your logged sessions as they are.')}
-                  </p>
-                </div>
-                <button type="button" className="secondary" onClick={onKeepClassic}>
-                  {t('Keep my current programme')}
-                </button>
-              </div>
-            )}
-            <div className="setup-grid">
-              <label className="setup-wide">
-                {t('Name (optional)')}
-                <input
-                  value={name}
-                  maxLength={60}
-                  autoComplete="given-name"
-                  onChange={(e) => setName(e.target.value)}
-                />
-              </label>
-              <label>
-                {t('Age')}
-                <input
-                  inputMode="numeric"
-                  value={age}
-                  onChange={(e) => setAge(e.target.value)}
-                  placeholder={t('e.g. 42')}
-                />
-              </label>
-              <label>
-                {t('Sex (optional)')}
-                <select value={sex} onChange={(e) => setSex(e.target.value)}>
-                  <option value="">{t('Not set')}</option>
-                  <option value="female">{t('Female')}</option>
-                  <option value="male">{t('Male')}</option>
-                  <option value="other">{t('Other')}</option>
-                  <option value="unspecified">{t('Prefer not to say')}</option>
-                </select>
-              </label>
-              <label>
-                {t('Height (cm)')}
-                <input
-                  inputMode="decimal"
-                  value={height}
-                  onChange={(e) => setHeight(e.target.value)}
-                  placeholder={t('e.g. 172')}
-                />
-              </label>
-              <label>
-                {t('Weight (kg)')}
-                <input
-                  inputMode="decimal"
-                  value={weight}
-                  onChange={(e) => setWeight(e.target.value)}
-                  placeholder={t('e.g. 70')}
-                />
-              </label>
-            </div>
-            <fieldset className="setup-fieldset">
-              <legend>{t('Your training experience')}</legend>
-              <div className="setup-options">
-                {EXPERIENCE.map((o) => (
-                  <label key={o.id} className="setup-option">
-                    <input
-                      type="radio"
-                      name="experience"
-                      checked={experience === o.id}
-                      onChange={() => setExperience(o.id)}
-                    />
-                    <span>
-                      <strong>{t(o.label)}</strong>
-                      <small>{t(o.hint)}</small>
-                    </span>
-                  </label>
-                ))}
-              </div>
-            </fieldset>
-            <fieldset className="setup-fieldset">
-              <legend>{t('Goals (pick any)')}</legend>
-              <div className="setup-chips">
-                {GOALS.map((g) => (
-                  <Chip key={g} on={goals.includes(g)} onClick={() => setGoals(toggle(goals, g))}>
-                    {t(g)}
-                  </Chip>
-                ))}
-              </div>
-            </fieldset>
-          </section>
-        )}
-
-        {step === 1 && (
-          <section className="setup-section">
-            <h2 id="setup-title" ref={heading} tabIndex={-1}>
-              {t('Body photos (optional)')}
-            </h2>
-            <p className="muted">
-              {t(
-                'Up to three photos (front, side and back work well) give supported models general posture and build context. They are never required.',
-              )}
-            </p>
-            <PhotoPicker
-              label={t('Body photo')}
-              hint={t(
-                'The app resizes photos on this device and sends them only when you request a plan from a provider that supports images.',
-              )}
-              max={3}
-              photos={bodyPhotos}
-              onChange={setBodyPhotos}
-              capture
-            />
-          </section>
-        )}
-
-        {step === 2 && (
-          <section className="setup-section">
-            <h2 id="setup-title" ref={heading} tabIndex={-1}>
-              {t('Injuries and limitations')}
-            </h2>
-            <div className="setup-callout" role="note">
-              <strong>{t('Not medical advice.')}</strong>{' '}
-              {t(
-                'Get clearance from a doctor or physiotherapist before starting if you have a recent injury, surgery, pregnancy or a heart condition.',
-              )}
-            </div>
-            <fieldset className="setup-fieldset">
-              <legend>{t('Anything that bothers you? (pick any)')}</legend>
-              <div className="setup-chips">
-                {INJURY_AREAS.map((a) => (
-                  <Chip
-                    key={a}
-                    on={a in injuries}
-                    onClick={() =>
-                      setInjuries((cur) => {
-                        const { [a]: removed, ...rest } = cur;
-                        return removed === undefined ? { ...cur, [a]: '' } : rest;
-                      })
-                    }
-                  >
-                    {t(a)}
-                  </Chip>
-                ))}
-              </div>
-            </fieldset>
-            {INJURY_AREAS.filter((a) => a in injuries).map((a) => (
-              <label key={a}>
-                {a}
-                {t(': what happens, and what makes it worse?')}
-                <textarea
-                  maxLength={500}
-                  value={injuries[a]}
-                  onChange={(e) => setInjuries((cur) => ({ ...cur, [a]: e.target.value }))}
-                />
-              </label>
-            ))}
-            <label>
-              {t('Anything else we should know about your health')}
-              <textarea
-                maxLength={1000}
-                value={healthNotes}
-                onChange={(e) => setHealthNotes(e.target.value)}
-              />
-            </label>
-          </section>
-        )}
-
-        {step === 3 && (
-          <section className="setup-section">
-            <h2 id="setup-title" ref={heading} tabIndex={-1}>
-              {t('What do you have at home?')}
-            </h2>
-            <fieldset className="setup-fieldset">
-              <legend>{t('Equipment checklist')}</legend>
-              <div className="setup-chips">
-                {EQUIPMENT.map((e) => (
-                  <Chip
-                    key={e.id}
-                    on={equipment.includes(e.id)}
-                    onClick={() => setEquipment(toggle(equipment, e.id))}
-                  >
-                    <EquipmentIcon id={e.id} size={16} /> {t(e.label)}
-                  </Chip>
-                ))}
-              </div>
-              <p className="small muted">
-                {t('Floor and bodyweight exercises need nothing, so leave blank if you have none.')}
-              </p>
-            </fieldset>
-            {equipment.includes('dumbbells') && (
-              <label className="setup-narrow">
-                {t('Heaviest dumbbell (kg each)')}
-                <input
-                  inputMode="decimal"
-                  value={maxKg}
-                  onChange={(e) => setMaxKg(e.target.value)}
-                  placeholder={t('e.g. 12')}
-                />
-              </label>
-            )}
-            <label>
-              {t('Equipment notes')}
-              <textarea
-                maxLength={500}
-                value={equipmentNotes}
-                onChange={(e) => setEquipmentNotes(e.target.value)}
-                placeholder={t('Adjustable dumbbells up to 20 kg, a sofa instead of a bench…')}
-              />
-            </label>
-            <div>
-              <h3>{t('Equipment photos (optional)')}</h3>
-              <PhotoPicker
-                label={t('Equipment photo')}
-                hint={t(
-                  'Supported models use these for context. Confirm every available item in the equipment checklist.',
-                )}
-                max={4}
-                photos={equipmentPhotos}
-                onChange={setEquipmentPhotos}
-              />
-            </div>
-          </section>
-        )}
-
-        {step === 4 && (
-          <section className="setup-section">
-            <h2 id="setup-title" ref={heading} tabIndex={-1}>
-              {t('When can you train?')}
-            </h2>
-            <fieldset className="setup-fieldset">
-              <legend>{t('Training days')}</legend>
-              <div className="setup-chips">
-                {WEEK_ORDER.map((d) => (
-                  <Chip key={d} on={days.includes(d)} onClick={() => setDays(toggle(days, d))}>
-                    {t(DAY_NAMES[d])}
-                  </Chip>
-                ))}
-              </div>
-              <p className="small muted">
-                {t(
-                  'Two or three days a week is plenty to start. Leave a rest day between sessions.',
-                )}
-              </p>
-            </fieldset>
-            <label>
-              {t('Minutes per session:')} <output>{minutes}</output>
-              <input
-                type="range"
-                min={15}
-                max={90}
-                step={5}
-                value={minutes}
-                onChange={(e) => setMinutes(Number(e.target.value))}
-              />
-            </label>
-            <MusclePicker
-              selected={targetMuscles}
-              onToggle={(muscle) => setTargetMuscles(toggle(targetMuscles, muscle))}
-              profile={{
-                equipment,
-                experience: experience || 'new',
-                injuries: Object.keys(injuries).map((area) => ({ area })),
-              }}
-            />
-          </section>
-        )}
-
-        {step === 5 && (
-          <section className="setup-section">
-            <h2 id="setup-title" ref={heading} tabIndex={-1}>
-              {t('Build your plan')}
-            </h2>
-            <div className="setup-plans">
-              <article className="card setup-plan-card">
-                <div className="setup-plan-head">
-                  <Sparkles aria-hidden="true" />
-                  <h3>{t('Plan with AI')}</h3>
-                </div>
-                <p className="small muted">
+            {step === 0 && (
+              <section className="setup-section">
+                <h1 id="setup-title" ref={heading} tabIndex={-1}>
+                  {t("Let's build your plan.")}
+                </h1>
+                <p className="muted">
                   {t(
-                    'Personalised to your schedule, muscle targets, equipment and limitations. Your provider bills your account for requests.',
+                    'A few questions so your programme fits your body, injuries, equipment and schedule. Your answers stay on this device until you request an AI plan.',
                   )}
                 </p>
-                <label>
-                  {t('Model provider')}
-                  <select
-                    value={provider}
-                    onChange={(e) => chooseProvider(e.target.value as Provider)}
-                    disabled={generating}
-                  >
-                    {PROVIDER_IDS.map((id) => (
-                      <option key={id} value={id}>
-                        {t(PROVIDERS[id].label)}
-                      </option>
+                {hasExistingLog && onKeepClassic && (
+                  <div className="card setup-keep">
+                    <div>
+                      <strong>{t('Already training here?')}</strong>
+                      <p className="small muted">
+                        {t('Keep your current programme and your logged sessions as they are.')}
+                      </p>
+                    </div>
+                    <button type="button" className="secondary" onClick={onKeepClassic}>
+                      {t('Keep my current programme')}
+                    </button>
+                  </div>
+                )}
+                <div className="setup-grid">
+                  <label className="setup-wide">
+                    {t('Name (optional)')}
+                    <input
+                      value={name}
+                      maxLength={60}
+                      autoComplete="given-name"
+                      onChange={(e) => setName(e.target.value)}
+                    />
+                  </label>
+                  <label>
+                    {t('Age')}
+                    <input
+                      inputMode="numeric"
+                      value={age}
+                      onChange={(e) => setAge(e.target.value)}
+                      placeholder={t('e.g. 42')}
+                    />
+                  </label>
+                  <label>
+                    {t('Sex (optional)')}
+                    <select value={sex} onChange={(e) => setSex(e.target.value)}>
+                      <option value="">{t('Not set')}</option>
+                      <option value="female">{t('Female')}</option>
+                      <option value="male">{t('Male')}</option>
+                      <option value="other">{t('Other')}</option>
+                      <option value="unspecified">{t('Prefer not to say')}</option>
+                    </select>
+                  </label>
+                  <label>
+                    {t('Height (cm)')}
+                    <input
+                      inputMode="decimal"
+                      value={height}
+                      onChange={(e) => setHeight(e.target.value)}
+                      placeholder={t('e.g. 172')}
+                    />
+                  </label>
+                  <label>
+                    {t('Weight (kg)')}
+                    <input
+                      inputMode="decimal"
+                      value={weight}
+                      onChange={(e) => setWeight(e.target.value)}
+                      placeholder={t('e.g. 70')}
+                    />
+                  </label>
+                </div>
+                <fieldset className="setup-fieldset">
+                  <legend>{t('Your training experience')}</legend>
+                  <div className="setup-options">
+                    {EXPERIENCE.map((o) => (
+                      <label key={o.id} className="setup-option">
+                        <input
+                          type="radio"
+                          name="experience"
+                          checked={experience === o.id}
+                          onChange={() => setExperience(o.id)}
+                        />
+                        <span>
+                          <strong>{t(o.label)}</strong>
+                          <small>{t(o.hint)}</small>
+                        </span>
+                      </label>
                     ))}
-                  </select>
+                  </div>
+                </fieldset>
+                <fieldset className="setup-fieldset">
+                  <legend>{t('Goals (pick any)')}</legend>
+                  <div className="setup-chips">
+                    {GOALS.map((g) => (
+                      <Chip
+                        key={g}
+                        on={goals.includes(g)}
+                        onClick={() => setGoals(toggle(goals, g))}
+                      >
+                        {t(g)}
+                      </Chip>
+                    ))}
+                  </div>
+                </fieldset>
+              </section>
+            )}
+
+            {step === 1 && (
+              <section className="setup-section">
+                <h2 id="setup-title" ref={heading} tabIndex={-1}>
+                  {t('Body photos (optional)')}
+                </h2>
+                <p className="muted">
+                  {t(
+                    'Up to three photos (front, side and back work well) give supported models general posture and build context. They are never required.',
+                  )}
+                </p>
+                <PhotoPicker
+                  label={t('Body photo')}
+                  hint={t(
+                    'The app resizes photos on this device and sends them only when you request a plan from a provider that supports images.',
+                  )}
+                  max={3}
+                  photos={bodyPhotos}
+                  onChange={setBodyPhotos}
+                  capture
+                />
+              </section>
+            )}
+
+            {step === 2 && (
+              <section className="setup-section">
+                <h2 id="setup-title" ref={heading} tabIndex={-1}>
+                  {t('Injuries and limitations')}
+                </h2>
+                <div className="setup-callout" role="note">
+                  <strong>{t('Not medical advice.')}</strong>{' '}
+                  {t(
+                    'Get clearance from a doctor or physiotherapist before starting if you have a recent injury, surgery, pregnancy or a heart condition.',
+                  )}
+                </div>
+                <fieldset className="setup-fieldset">
+                  <legend>{t('Anything that bothers you? (pick any)')}</legend>
+                  <div className="setup-chips">
+                    {INJURY_AREAS.map((a) => (
+                      <Chip
+                        key={a}
+                        on={a in injuries}
+                        onClick={() =>
+                          setInjuries((cur) => {
+                            const { [a]: removed, ...rest } = cur;
+                            return removed === undefined ? { ...cur, [a]: '' } : rest;
+                          })
+                        }
+                      >
+                        {t(a)}
+                      </Chip>
+                    ))}
+                  </div>
+                </fieldset>
+                {INJURY_AREAS.filter((a) => a in injuries).map((a) => (
+                  <label key={a}>
+                    {a}
+                    {t(': what happens, and what makes it worse?')}
+                    <textarea
+                      maxLength={500}
+                      value={injuries[a]}
+                      onChange={(e) => setInjuries((cur) => ({ ...cur, [a]: e.target.value }))}
+                    />
+                  </label>
+                ))}
+                <label>
+                  {t('Anything else we should know about your health')}
+                  <textarea
+                    maxLength={1000}
+                    value={healthNotes}
+                    onChange={(e) => setHealthNotes(e.target.value)}
+                  />
                 </label>
-                {provider === 'openai-local' && (
-                  <label>
-                    {t('API URL')}
+              </section>
+            )}
+
+            {step === 3 && (
+              <section className="setup-section">
+                <h2 id="setup-title" ref={heading} tabIndex={-1}>
+                  {t('What do you have at home?')}
+                </h2>
+                <fieldset className="setup-fieldset">
+                  <legend>{t('Equipment checklist')}</legend>
+                  <div className="setup-chips">
+                    {EQUIPMENT.map((e) => (
+                      <Chip
+                        key={e.id}
+                        on={equipment.includes(e.id)}
+                        onClick={() => setEquipment(toggle(equipment, e.id))}
+                      >
+                        <EquipmentIcon id={e.id} size={16} /> {t(e.label)}
+                      </Chip>
+                    ))}
+                  </div>
+                  <p className="small muted">
+                    {t(
+                      'Floor and bodyweight exercises need nothing, so leave blank if you have none.',
+                    )}
+                  </p>
+                </fieldset>
+                {equipment.includes('dumbbells') && (
+                  <label className="setup-narrow">
+                    {t('Heaviest dumbbell (kg each)')}
                     <input
-                      type="url"
-                      value={localProxyUrl}
-                      onChange={(e) => setLocalProxyUrl(e.target.value)}
-                      placeholder="http://127.0.0.1:3000/v1"
-                      autoComplete="off"
-                      spellCheck={false}
-                      maxLength={500}
-                      disabled={generating}
+                      inputMode="decimal"
+                      value={maxKg}
+                      onChange={(e) => setMaxKg(e.target.value)}
+                      placeholder={t('e.g. 12')}
                     />
-                    <span className="small muted">
-                      {t(
-                        'Enter the local API base URL or the full Chat Completions URL. Keep Healthy saves the address in this browser.',
-                      )}
-                    </span>
                   </label>
                 )}
-                {provider === 'relay' && (
-                  <label>
-                    {t('Relay API URL')}
-                    <input
-                      type="url"
-                      value={relayUrl}
-                      onChange={(e) => setRelayUrlState(e.target.value)}
-                      placeholder="https://example.com/v1"
-                      autoComplete="off"
-                      spellCheck={false}
-                      maxLength={500}
-                      disabled={generating}
-                    />
-                    <span className="small muted">
+                <label>
+                  {t('Equipment notes')}
+                  <textarea
+                    maxLength={500}
+                    value={equipmentNotes}
+                    onChange={(e) => setEquipmentNotes(e.target.value)}
+                    placeholder={t('Adjustable dumbbells up to 20 kg, a sofa instead of a bench…')}
+                  />
+                </label>
+                <div>
+                  <h3>{t('Equipment photos (optional)')}</h3>
+                  <PhotoPicker
+                    label={t('Equipment photo')}
+                    hint={t(
+                      'Supported models use these for context. Confirm every available item in the equipment checklist.',
+                    )}
+                    max={4}
+                    photos={equipmentPhotos}
+                    onChange={setEquipmentPhotos}
+                  />
+                </div>
+              </section>
+            )}
+
+            {step === 4 && (
+              <section className="setup-section">
+                <h2 id="setup-title" ref={heading} tabIndex={-1}>
+                  {t('When can you train?')}
+                </h2>
+                <fieldset className="setup-fieldset">
+                  <legend>{t('Training days')}</legend>
+                  <div className="setup-chips">
+                    {WEEK_ORDER.map((d) => (
+                      <Chip key={d} on={days.includes(d)} onClick={() => setDays(toggle(days, d))}>
+                        {t(DAY_NAMES[d])}
+                      </Chip>
+                    ))}
+                  </div>
+                  <p className="small muted">
+                    {t(
+                      'Two or three days a week is plenty to start. Leave a rest day between sessions.',
+                    )}
+                  </p>
+                </fieldset>
+                <label>
+                  {t('Minutes per session:')} <output>{minutes}</output>
+                  <input
+                    type="range"
+                    min={15}
+                    max={90}
+                    step={5}
+                    value={minutes}
+                    onChange={(e) => setMinutes(Number(e.target.value))}
+                  />
+                </label>
+                <MusclePicker
+                  selected={targetMuscles}
+                  onToggle={(muscle) => setTargetMuscles(toggle(targetMuscles, muscle))}
+                  profile={{
+                    equipment,
+                    experience: experience || 'new',
+                    injuries: Object.keys(injuries).map((area) => ({ area })),
+                  }}
+                />
+              </section>
+            )}
+
+            {step === 5 && (
+              <section className="setup-section">
+                <h2 id="setup-title" ref={heading} tabIndex={-1}>
+                  {t('Build your plan')}
+                </h2>
+                <div className="setup-plans">
+                  <article className="card setup-plan-card">
+                    <div className="setup-plan-head">
+                      <Sparkles aria-hidden="true" />
+                      <h3>{t('Plan with AI')}</h3>
+                    </div>
+                    <p className="small muted">
                       {t(
-                        'Enter the OpenAI-compatible relay base URL or the full Chat Completions URL. The address and key stay in this browser and are never synced.',
+                        'Personalised to your schedule, muscle targets, equipment and limitations. Your provider bills your account for requests.',
                       )}
-                    </span>
-                  </label>
-                )}
-                {provider === 'relay' ? (
-                  <label>
-                    {t('Model ID')}
-                    <input
-                      value={model}
-                      onChange={(e) => {
-                        setModel(e.target.value);
-                        setProviderModel('relay', e.target.value);
-                      }}
-                      maxLength={160}
-                      autoComplete="off"
-                      spellCheck={false}
-                      placeholder={t('Enter the model ID from your relay provider documentation')}
-                      disabled={generating}
-                    />
-                    <span className="small muted">
-                      {t(
-                        'Relay model IDs often differ from official model names. Copy the exact ID your relay provider lists; it is remembered in this browser.',
-                      )}
-                    </span>
-                  </label>
-                ) : (
-                  <>
+                    </p>
                     <label>
-                      {t('Model')}
+                      {t('Model provider')}
                       <select
-                        value={customModel ? CUSTOM_MODEL : model}
-                        onChange={(e) => {
-                          const value = e.target.value;
-                          if (value === CUSTOM_MODEL) {
-                            setCustomModel(true);
-                            if (providerModels(provider).includes(model)) setModel('');
-                          } else {
-                            setCustomModel(false);
-                            setModel(value);
-                            setProviderModel(provider, value);
-                          }
-                        }}
+                        value={provider}
+                        onChange={(e) => chooseProvider(e.target.value as Provider)}
                         disabled={generating}
                       >
-                        {providerModels(provider).map((id) => (
+                        {PROVIDER_IDS.map((id) => (
                           <option key={id} value={id}>
-                            {id}
+                            {t(PROVIDERS[id].label)}
                           </option>
                         ))}
-                        <option value={CUSTOM_MODEL}>{t('Custom model…')}</option>
                       </select>
                     </label>
-                    {customModel && (
+                    {provider === 'openai-local' && (
                       <label>
-                        {t('Custom model ID')}
+                        {t('API URL')}
                         <input
-                          value={model}
-                          onChange={(e) => setModel(e.target.value)}
-                          maxLength={160}
+                          type="url"
+                          value={localProxyUrl}
+                          onChange={(e) => setLocalProxyUrl(e.target.value)}
+                          placeholder="http://127.0.0.1:3000/v1"
+                          autoComplete="off"
                           spellCheck={false}
-                          placeholder={t('Enter the model ID your provider uses')}
+                          maxLength={500}
                           disabled={generating}
                         />
+                        <span className="small muted">
+                          {t(
+                            'Enter the local API base URL or the full Chat Completions URL. Keep Healthy saves the address in this browser.',
+                          )}
+                        </span>
                       </label>
                     )}
-                  </>
-                )}
-                <label>
-                  {t('API key')}
-                  <span className="setup-key">
-                    <input
-                      type={showKey ? 'text' : 'password'}
-                      value={key}
-                      onChange={(e) => setKey(e.target.value)}
-                      autoComplete="off"
-                      spellCheck={false}
-                      placeholder={t(
-                        provider === 'openai-local'
-                          ? 'Paste the key configured in your proxy'
+                    {provider === 'relay' && (
+                      <label>
+                        {t('Relay API URL')}
+                        <input
+                          type="url"
+                          value={relayUrl}
+                          onChange={(e) => setRelayUrlState(e.target.value)}
+                          placeholder="https://example.com/v1"
+                          autoComplete="off"
+                          spellCheck={false}
+                          maxLength={500}
+                          disabled={generating}
+                        />
+                        <span className="small muted">
+                          {t(
+                            'Enter the OpenAI-compatible relay base URL or the full Chat Completions URL. The address and key stay in this browser and are never synced.',
+                          )}
+                        </span>
+                      </label>
+                    )}
+                    {provider === 'relay' ? (
+                      <label>
+                        {t('Model ID')}
+                        <input
+                          value={model}
+                          onChange={(e) => {
+                            setModel(e.target.value);
+                            setProviderModel('relay', e.target.value);
+                          }}
+                          maxLength={160}
+                          autoComplete="off"
+                          spellCheck={false}
+                          placeholder={t(
+                            'Enter the model ID from your relay provider documentation',
+                          )}
+                          disabled={generating}
+                        />
+                        <span className="small muted">
+                          {t(
+                            'Relay model IDs often differ from official model names. Copy the exact ID your relay provider lists; it is remembered in this browser.',
+                          )}
+                        </span>
+                      </label>
+                    ) : (
+                      <>
+                        <label>
+                          {t('Model')}
+                          <select
+                            value={customModel ? CUSTOM_MODEL : model}
+                            onChange={(e) => {
+                              const value = e.target.value;
+                              if (value === CUSTOM_MODEL) {
+                                setCustomModel(true);
+                                if (providerModels(provider).includes(model)) setModel('');
+                              } else {
+                                setCustomModel(false);
+                                setModel(value);
+                                setProviderModel(provider, value);
+                              }
+                            }}
+                            disabled={generating}
+                          >
+                            {providerModels(provider).map((id) => (
+                              <option key={id} value={id}>
+                                {id}
+                              </option>
+                            ))}
+                            <option value={CUSTOM_MODEL}>{t('Custom model…')}</option>
+                          </select>
+                        </label>
+                        {customModel && (
+                          <label>
+                            {t('Custom model ID')}
+                            <input
+                              value={model}
+                              onChange={(e) => setModel(e.target.value)}
+                              maxLength={160}
+                              spellCheck={false}
+                              placeholder={t('Enter the model ID your provider uses')}
+                              disabled={generating}
+                            />
+                          </label>
+                        )}
+                      </>
+                    )}
+                    <label>
+                      {t('API key')}
+                      <span className="setup-key">
+                        <input
+                          type={showKey ? 'text' : 'password'}
+                          value={key}
+                          onChange={(e) => setKey(e.target.value)}
+                          autoComplete="off"
+                          spellCheck={false}
+                          placeholder={t(
+                            provider === 'openai-local'
+                              ? 'Paste the key configured in your proxy'
+                              : provider === 'relay'
+                                ? 'Paste the relay API key'
+                                : 'Paste your API key',
+                          )}
+                          disabled={generating}
+                        />
+                        <button
+                          type="button"
+                          className="secondary"
+                          aria-label={t(showKey ? 'Hide API key' : 'Show API key')}
+                          aria-pressed={showKey}
+                          onClick={() => setShowKey(!showKey)}
+                        >
+                          {showKey ? (
+                            <EyeOff size={16} aria-hidden="true" />
+                          ) : (
+                            <Eye size={16} aria-hidden="true" />
+                          )}
+                        </button>
+                      </span>
+                    </label>
+                    {PROVIDERS[provider].keys && (
+                      <a
+                        href={PROVIDERS[provider].keys}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="small"
+                      >
+                        {t('Get a key from')} {t(PROVIDERS[provider].label)}
+                      </a>
+                    )}
+                    <p className="small muted">
+                      {t(
+                        'Your key is kept only in this browser on this device. It is never saved on our server or synced with your training data to other devices, so you will need to enter it again on a new device.',
+                      )}{' '}
+                      {t(
+                        provider === 'anthropic'
+                          ? 'When generating a plan, your browser sends the key directly to Anthropic.'
                           : provider === 'relay'
-                            ? 'Paste the relay API key'
-                            : 'Paste your API key',
+                            ? 'When generating a plan, our server forwards the key with the request to the relay address you entered; it is not stored or logged.'
+                            : 'When generating a plan, our server forwards the key with the request to the selected provider; it is not stored or logged.',
+                      )}{' '}
+                      {t("Do not save your key on someone else's device.")}
+                    </p>
+                    <label className="setup-check">
+                      <input
+                        type="checkbox"
+                        checked={remember}
+                        onChange={(e) => setRemember(e.target.checked)}
+                        disabled={generating}
+                      />
+                      {t('Remember on this device')}
+                    </label>
+                    <details className="setup-disclosure">
+                      <summary>{t('What gets sent')}</summary>
+                      <p className="small muted">
+                        {t('Your setup details go to')} {t(PROVIDERS[provider].label)}{' '}
+                        {t('using your key.')}{' '}
+                        {t(
+                          PROVIDERS[provider].photos
+                            ? 'This provider receives any photos you added.'
+                            : 'This provider receives text only.',
+                        )}{' '}
+                        {t(
+                          provider === 'anthropic'
+                            ? 'The browser makes the request directly.'
+                            : 'Keep Healthy forwards the request through its API relay.',
+                        )}{' '}
+                        {t('Remembered keys are stored in this browser, outside training backups.')}
+                      </p>
+                    </details>
+                    {generating ? (
+                      <div className="setup-loading">
+                        <p aria-live="polite">
+                          <Loader2 className="setup-spin" aria-hidden="true" />{' '}
+                          {t(PROGRESS[progress])}
+                        </p>
+                        <p className="small muted">{t('This can take a minute or two.')}</p>
+                        <button type="button" className="secondary" onClick={cancelGenerate}>
+                          {t('Cancel')}
+                        </button>
+                      </div>
+                    ) : (
+                      <button type="button" className="primary" onClick={useAi}>
+                        {t('Generate AI plan')}
+                        <Sparkles size={16} aria-hidden="true" />
+                      </button>
+                    )}
+                  </article>
+                  <article className="card setup-plan-card">
+                    <h3>{t('Use the built-in planner (no AI setup needed)')}</h3>
+                    <p className="small muted">
+                      {t(
+                        'Works offline and uses no account. Picks proven beginner exercises for your equipment and limitations. Photos are not used.',
                       )}
-                      disabled={generating}
-                    />
+                    </p>
                     <button
                       type="button"
                       className="secondary"
-                      aria-label={t(showKey ? 'Hide API key' : 'Show API key')}
-                      aria-pressed={showKey}
-                      onClick={() => setShowKey(!showKey)}
+                      onClick={useBuiltin}
+                      disabled={generating}
                     >
-                      {showKey ? (
-                        <EyeOff size={16} aria-hidden="true" />
-                      ) : (
-                        <Eye size={16} aria-hidden="true" />
-                      )}
+                      {t('Use the built-in planner (no AI setup needed)')}
                     </button>
-                  </span>
-                </label>
-                {PROVIDERS[provider].keys && (
-                  <a
-                    href={PROVIDERS[provider].keys}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="small"
-                  >
-                    {t('Get a key from')} {t(PROVIDERS[provider].label)}
-                  </a>
-                )}
-                <p className="small muted">
-                  {t(
-                    'Your key is kept only in this browser on this device. It is never saved on our server or synced with your training data to other devices, so you will need to enter it again on a new device.',
-                  )}{' '}
-                  {t(
-                    provider === 'anthropic'
-                      ? 'When generating a plan, your browser sends the key directly to Anthropic.'
-                      : provider === 'relay'
-                        ? 'When generating a plan, our server forwards the key with the request to the relay address you entered; it is not stored or logged.'
-                        : 'When generating a plan, our server forwards the key with the request to the selected provider; it is not stored or logged.',
-                  )}{' '}
-                  {t("Do not save your key on someone else's device.")}
+                  </article>
+                </div>
+              </section>
+            )}
+
+            {step === 6 && plan && (
+              <section className="setup-section">
+                <span className="eyebrow">
+                  {t(plan.provider ? PROVIDERS[plan.provider].label : 'Built-in planner')}
+                </span>
+                <h2 id="setup-title" ref={heading} tabIndex={-1}>
+                  {t(plan.title)}
+                </h2>
+                <p>
+                  {locale === 'zh-CN' && plan.source === 'builtin' && reviewProfile
+                    ? describeBuiltinPlan(reviewProfile, plan.days, t)
+                    : t(plan.summary)}
                 </p>
-                <label className="setup-check">
-                  <input
-                    type="checkbox"
-                    checked={remember}
-                    onChange={(e) => setRemember(e.target.checked)}
-                    disabled={generating}
-                  />
-                  {t('Remember on this device')}
-                </label>
-                <details className="setup-disclosure">
-                  <summary>{t('What gets sent')}</summary>
-                  <p className="small muted">
-                    {t('Your setup details go to')} {t(PROVIDERS[provider].label)}{' '}
-                    {t('using your key.')}{' '}
-                    {t(
-                      PROVIDERS[provider].photos
-                        ? 'This provider receives any photos you added.'
-                        : 'This provider receives text only.',
-                    )}{' '}
-                    {t(
-                      provider === 'anthropic'
-                        ? 'The browser makes the request directly.'
-                        : 'Keep Healthy forwards the request through its API relay.',
-                    )}{' '}
-                    {t('Remembered keys are stored in this browser, outside training backups.')}
+                <p className="small muted">
+                  {plan.weeks} {t('weeks ·')} {plan.days.map((d) => t(DAY_NAMES[d])).join(t(', '))}{' '}
+                  {t('· about')} {plan.minutes} {t('minutes')}
+                </p>
+                {!!targetMuscles.length && (
+                  <p className="small">
+                    {t('Targets covered:')}{' '}
+                    {muscleNames(
+                      targetMuscles.filter((muscle) => covered?.has(muscle)),
+                      t,
+                    )}
                   </p>
-                </details>
-                {generating ? (
-                  <div className="setup-loading">
-                    <p aria-live="polite">
-                      <Loader2 className="setup-spin" aria-hidden="true" /> {t(PROGRESS[progress])}
-                    </p>
-                    <p className="small muted">{t('This can take a minute or two.')}</p>
-                    <button type="button" className="secondary" onClick={cancelGenerate}>
-                      {t('Cancel')}
-                    </button>
-                  </div>
-                ) : (
-                  <button type="button" className="primary" onClick={useAi}>
-                    {t('Generate AI plan')}
-                    <Sparkles size={16} aria-hidden="true" />
-                  </button>
                 )}
-              </article>
-              <article className="card setup-plan-card">
-                <h3>{t('Use the built-in planner (no AI setup needed)')}</h3>
-                <p className="small muted">
-                  {t(
-                    'Works offline and uses no account. Picks proven beginner exercises for your equipment and limitations. Photos are not used.',
-                  )}
+                <p className="small">
+                  {t('Muscles covered:')} {covered ? muscleNames([...covered], t) : ''}
                 </p>
-                <button
-                  type="button"
-                  className="secondary"
-                  onClick={useBuiltin}
-                  disabled={generating}
-                >
-                  {t('Use the built-in planner (no AI setup needed)')}
-                </button>
-              </article>
-            </div>
-          </section>
-        )}
-
-        {step === 6 && plan && (
-          <section className="setup-section">
-            <span className="eyebrow">
-              {t(plan.provider ? PROVIDERS[plan.provider].label : 'Built-in planner')}
-            </span>
-            <h2 id="setup-title" ref={heading} tabIndex={-1}>
-              {t(plan.title)}
-            </h2>
-            <p>
-              {locale === 'zh-CN' && plan.source === 'builtin' && reviewProfile
-                ? describeBuiltinPlan(reviewProfile, plan.days, t)
-                : t(plan.summary)}
-            </p>
-            <p className="small muted">
-              {plan.weeks} {t('weeks ·')} {plan.days.map((d) => t(DAY_NAMES[d])).join(t(', '))}{' '}
-              {t('· about')} {plan.minutes} {t('minutes')}
-            </p>
-            {!!targetMuscles.length && (
-              <p className="small">
-                {t('Targets covered:')}{' '}
-                {muscleNames(
-                  targetMuscles.filter((muscle) => covered?.has(muscle)),
-                  t,
-                )}
-              </p>
-            )}
-            <p className="small">
-              {t('Muscles covered:')} {covered ? muscleNames([...covered], t) : ''}
-            </p>
-            <p className="small">
-              {t('Equipment used:')}{' '}
-              {[...new Set(plan.exercises.map((e) => t(e.equipment)))].join(t(', '))}
-            </p>
-            {plan.workouts.map((w) => (
-              <article key={w.id} className="card setup-workout">
-                <h3>{t(w.name)}</h3>
-                {w.focus && <p className="small muted">{t(w.focus)}</p>}
-                <ul>
-                  {workoutExercises(plan, w).map((e) => (
-                    <li key={e.id}>
-                      {t(e.name)}
-                      <span className="small muted">
-                        {' '}
-                        · {e.sets.start}–{e.sets.max} ×{' '}
-                        {e.reps[0] === e.reps[1] ? e.reps[0] : `${e.reps[0]}–${e.reps[1]}`}
-                      </span>
-                      {e.demo && <span className="setup-badge">{t('3D demo')}</span>}
-                      {e.catalogId && catalogExercise(e.catalogId)?.videoId && (
-                        <span className="setup-badge">{t('Video')}</span>
-                      )}
-                      <button
-                        type="button"
-                        className="secondary setup-replace-btn"
-                        onClick={() => openReplace(e.id)}
-                      >
-                        {t('Replace')}
-                      </button>
-                      {replacingId === e.id && (
-                        <span className="replace-panel">
-                          {exerciseCatalog
-                            .filter((c) => {
-                              const muscles = catalogExercise(e.catalogId ?? e.id)?.muscles ?? [];
-                              const eligible = reviewProfile
-                                ? matchingExercises(reviewProfile).some((m) => m.id === c.id)
-                                : true;
-                              return (
-                                c.id !== e.id &&
-                                eligible &&
-                                c.muscles.some((m) => muscles.includes(m)) &&
-                                !plan.exercises.some((x) => x.id === c.id)
-                              );
-                            })
-                            .slice(0, 6)
-                            .map((c) => (
-                              <button
-                                key={c.id}
-                                type="button"
-                                className="setup-chip"
-                                onClick={() =>
-                                  replaceExercise(e.id, coreToPlanExercise(c, e.sets.start))
-                                }
-                              >
-                                {t(c.name)} · {t(c.equipment)}
-                              </button>
-                            ))}
-                          {filterImported(replaceLibrary, {
-                            equipmentIds: reviewProfile?.equipment,
-                            muscle: (catalogExercise(e.catalogId ?? e.id)?.muscles ?? [])[0],
-                          })
-                            .filter((x) => !plan.exercises.some((p) => p.id === x.id))
-                            .slice(0, 6)
-                            .map((x) => (
-                              <button
-                                key={x.id}
-                                type="button"
-                                className="setup-chip"
-                                onClick={() =>
-                                  replaceExercise(
-                                    e.id,
-                                    builderItem(importedToPlanExercise(x), x.muscles, e.sets.start)
-                                      .exercise,
-                                  )
-                                }
-                              >
-                                {x.name} · {t(x.category)}
-                              </button>
-                            ))}
+                <p className="small">
+                  {t('Equipment used:')}{' '}
+                  {[...new Set(plan.exercises.map((e) => t(e.equipment)))].join(t(', '))}
+                </p>
+                {plan.workouts.map((w) => (
+                  <article key={w.id} className="card setup-workout">
+                    <h3>{t(w.name)}</h3>
+                    {w.focus && <p className="small muted">{t(w.focus)}</p>}
+                    <ul>
+                      {workoutExercises(plan, w).map((e) => (
+                        <li key={e.id}>
+                          {t(e.name)}
                           <span className="small muted">
-                            {t('Same muscle and your equipment first.')}
+                            {' '}
+                            · {e.sets.start}–{e.sets.max} ×{' '}
+                            {e.reps[0] === e.reps[1] ? e.reps[0] : `${e.reps[0]}–${e.reps[1]}`}
                           </span>
-                        </span>
-                      )}
-                    </li>
-                  ))}
-                </ul>
-              </article>
-            ))}
-            {plan.safety.length > 0 && (
-              <div className="setup-callout" role="note">
-                <strong>{t('Safety notes')}</strong>
-                <ul>
-                  {plan.safety.map((s) => (
-                    <li key={s}>{t(s)}</li>
-                  ))}
-                </ul>
-              </div>
+                          {e.demo && <span className="setup-badge">{t('3D demo')}</span>}
+                          {e.catalogId && catalogExercise(e.catalogId)?.videoId && (
+                            <span className="setup-badge">{t('Video')}</span>
+                          )}
+                          <button
+                            type="button"
+                            className="secondary setup-replace-btn"
+                            onClick={() => openReplace(e.id)}
+                          >
+                            {t('Replace')}
+                          </button>
+                          {replacingId === e.id && (
+                            <span className="replace-panel">
+                              {exerciseCatalog
+                                .filter((c) => {
+                                  const muscles =
+                                    catalogExercise(e.catalogId ?? e.id)?.muscles ?? [];
+                                  const eligible = reviewProfile
+                                    ? matchingExercises(reviewProfile).some((m) => m.id === c.id)
+                                    : true;
+                                  return (
+                                    c.id !== e.id &&
+                                    eligible &&
+                                    c.muscles.some((m) => muscles.includes(m)) &&
+                                    !plan.exercises.some((x) => x.id === c.id)
+                                  );
+                                })
+                                .slice(0, 6)
+                                .map((c) => (
+                                  <button
+                                    key={c.id}
+                                    type="button"
+                                    className="setup-chip"
+                                    onClick={() =>
+                                      replaceExercise(e.id, coreToPlanExercise(c, e.sets.start))
+                                    }
+                                  >
+                                    {t(c.name)} · {t(c.equipment)}
+                                  </button>
+                                ))}
+                              {filterImported(replaceLibrary, {
+                                equipmentIds: reviewProfile?.equipment,
+                                muscle: (catalogExercise(e.catalogId ?? e.id)?.muscles ?? [])[0],
+                              })
+                                .filter((x) => !plan.exercises.some((p) => p.id === x.id))
+                                .slice(0, 6)
+                                .map((x) => (
+                                  <button
+                                    key={x.id}
+                                    type="button"
+                                    className="setup-chip"
+                                    onClick={() =>
+                                      replaceExercise(
+                                        e.id,
+                                        builderItem(
+                                          importedToPlanExercise(x),
+                                          x.muscles,
+                                          e.sets.start,
+                                        ).exercise,
+                                      )
+                                    }
+                                  >
+                                    {x.name} · {t(x.category)}
+                                  </button>
+                                ))}
+                              <span className="small muted">
+                                {t('Same muscle and your equipment first.')}
+                              </span>
+                            </span>
+                          )}
+                        </li>
+                      ))}
+                    </ul>
+                  </article>
+                ))}
+                {plan.safety.length > 0 && (
+                  <div className="setup-callout" role="note">
+                    <strong>{t('Safety notes')}</strong>
+                    <ul>
+                      {plan.safety.map((s) => (
+                        <li key={s}>{t(s)}</li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
+              </section>
             )}
-          </section>
-        )}
 
-        <p className="setup-error" role="alert" aria-live="assertive">
-          {t(error)}
-        </p>
+            <p className="setup-error" role="alert" aria-live="assertive">
+              {t(error)}
+            </p>
           </>
         )}
       </main>
 
       {entry === 'weekly' && (
-      <footer className="setup-foot">
-        <div className="setup-foot-inner">
-          {step === 6 ? (
-            <>
-              <button type="button" className="secondary" onClick={() => go(5)}>
-                <ArrowLeft size={16} aria-hidden="true" /> {t('Back to adjust')}
-              </button>
-              <button
-                type="button"
-                className="primary"
-                disabled={!plan || !reviewProfile}
-                onClick={() => plan && reviewProfile && onComplete(reviewProfile, plan)}
-              >
-                {t('Start this plan')} <ArrowRight size={16} aria-hidden="true" />
-              </button>
-            </>
-          ) : (
-            <>
-              <button
-                type="button"
-                className="secondary"
-                disabled={step === 0 || generating}
-                onClick={() => go(step - 1)}
-              >
-                <ArrowLeft size={16} aria-hidden="true" /> {t('Go back')}
-              </button>
-              {step === 1 && bodyPhotos.length === 0 ? (
-                <button type="button" className="primary" onClick={next}>
-                  {t('Skip')} <ArrowRight size={16} aria-hidden="true" />
+        <footer className="setup-foot">
+          <div className="setup-foot-inner">
+            {step === 6 ? (
+              <>
+                <button type="button" className="secondary" onClick={() => go(5)}>
+                  <ArrowLeft size={16} aria-hidden="true" /> {t('Back to adjust')}
                 </button>
-              ) : (
-                step < 5 && (
+                <button
+                  type="button"
+                  className="primary"
+                  disabled={!plan || !reviewProfile}
+                  onClick={() => plan && reviewProfile && onComplete(reviewProfile, plan)}
+                >
+                  {t('Start this plan')} <ArrowRight size={16} aria-hidden="true" />
+                </button>
+              </>
+            ) : (
+              <>
+                <button
+                  type="button"
+                  className="secondary"
+                  disabled={step === 0 || generating}
+                  onClick={() => go(step - 1)}
+                >
+                  <ArrowLeft size={16} aria-hidden="true" /> {t('Go back')}
+                </button>
+                {step === 1 && bodyPhotos.length === 0 ? (
                   <button type="button" className="primary" onClick={next}>
-                    {t('Next')} <ArrowRight size={16} aria-hidden="true" />
+                    {t('Skip')} <ArrowRight size={16} aria-hidden="true" />
                   </button>
-                )
-              )}
-            </>
-          )}
-        </div>
-      </footer>
+                ) : (
+                  step < 5 && (
+                    <button type="button" className="primary" onClick={next}>
+                      {t('Next')} <ArrowRight size={16} aria-hidden="true" />
+                    </button>
+                  )
+                )}
+              </>
+            )}
+          </div>
+        </footer>
       )}
     </div>
   );

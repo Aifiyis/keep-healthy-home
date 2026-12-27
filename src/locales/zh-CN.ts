@@ -1560,8 +1560,7 @@ const zhCN: Record<string, string> = {
     '俯卧，双臂向头顶方向伸展成 Y 形，拇指朝上。',
   'Lift your arms slightly, then bend your elbows and pull them down beside your ribs into a W, squeezing your shoulder blades.':
     '双臂微微抬起，屈肘将肘部拉到肋骨两侧成 W 形，夹紧肩胛骨。',
-  'Extend back to the Y under control, then lower and repeat.':
-    '有控制地伸展回 Y 形，再放下重复。',
+  'Extend back to the Y under control, then lower and repeat.': '有控制地伸展回 Y 形，再放下重复。',
   'Avoid shrugging towards your ears or lifting your chest off the floor.':
     '避免耸肩贴耳或让胸部离开地面。',
   'Reach long. Keep hips level.': '向远伸展，保持双髋水平。',
@@ -1578,8 +1577,7 @@ const zhCN: Record<string, string> = {
     '双脚与髋同宽站直，轻哑铃放于身体两侧，掌心朝前。',
   'Curl both weights towards your shoulders, keeping your elbows tucked by your ribs.':
     '双手将哑铃弯举至肩部方向，手肘贴紧肋骨两侧。',
-  'Lower slowly to straight arms without rocking your trunk.':
-    '缓慢下放至手臂伸直，躯干不要晃动。',
+  'Lower slowly to straight arms without rocking your trunk.': '缓慢下放至手臂伸直，躯干不要晃动。',
   'Avoid swinging the weights, leaning backwards or holding your breath.':
     '避免甩动哑铃、身体后仰或憋气。',
 };
